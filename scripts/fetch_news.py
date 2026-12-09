@@ -5,9 +5,8 @@ import re
 import tempfile
 from collections import Counter
 from datetime import datetime, timezone, timedelta
-from urllib.parse import urlparse
+from urllib.parse import urljoin, urlparse
 import requests
-import feedparser
 from bs4 import BeautifulSoup
 
 TW_TZ = timezone(timedelta(hours=8))
@@ -45,6 +44,10 @@ INDUSTRY_PATTERNS = {
 # 擷取括號內的四碼台股代碼，相容 (2330)、(2330-TW)、(2330.TW)、(3363-TWO)，且不誤抓 (NVDA-US) 等外股格式
 STOCK_CODE_RE = re.compile(r"[\(（](\d{4})(?:\s*[-.]\s*TWO?)?[\)）]", re.IGNORECASE)
 LABEL_CODE_RE = re.compile(r"[\(（](\d{4})(?:\s*[-.]\s*TWO?)?[\)）]\s*$", re.IGNORECASE)
+
+# TrendForce 新聞中心文章連結格式：/presscenter/news/YYYYMMDD-NNNNN.html
+TRENDFORCE_NEWS_URL = "https://www.trendforce.com.tw/presscenter/news"
+TRENDFORCE_LINK_RE = re.compile(r"/presscenter/news/(\d{8})-\d+\.html$", re.IGNORECASE)
 
 
 def sanitize_url(url):
@@ -137,35 +140,67 @@ def fetch_cnyes_news():
     return items
 
 
-def fetch_trendforce_news():
-    """抓取 TrendForce 科技產業新聞 RSS（透過 requests 加上明確 timeout）"""
-    url = "https://www.trendforce.com.tw/news/rss"
-    headers = {"User-Agent": "Mozilla/5.0"}
+def parse_trendforce_html(html_text, base_url=TRENDFORCE_NEWS_URL):
+    """解析 TrendForce 新聞中心頁面，擷取新聞稿標題、網址、日期與摘要"""
+    soup = BeautifulSoup(html_text, "html.parser")
     items = []
-    resp = requests.get(url, headers=headers, timeout=15)
-    resp.raise_for_status()
-    feed = feedparser.parse(resp.content)
-    for entry in feed.entries[:15]:
-        title = strip_html(entry.get("title", ""))
-        safe_link = sanitize_url(entry.get("link", ""))
-        if not (title and safe_link):
+    seen_urls = set()
+
+    for a in soup.find_all("a", href=True):
+        full_url = sanitize_url(urljoin(base_url, a["href"]))
+        if not full_url or full_url in seen_urls:
             continue
-        published = entry.get("published_parsed")
-        if published:
-            dt = datetime(*published[:6], tzinfo=timezone.utc).astimezone(TW_TZ)
-        else:
+        m = TRENDFORCE_LINK_RE.search(urlparse(full_url).path)
+        if not m:
+            continue
+
+        title = a.get_text(" ", strip=True)
+        if len(title) < 6:
+            # 某些卡片圖片連結本身無文字，略過待同一文章的文字標題連結處理
+            continue
+
+        seen_urls.add(full_url)
+        ymd = m.group(1)
+        try:
+            dt = datetime(
+                int(ymd[:4]), int(ymd[4:6]), int(ymd[6:8]),
+                9, 0, 0, tzinfo=TW_TZ,
+            )
+        except ValueError:
             dt = datetime.now(TW_TZ)
-        ts = int(dt.timestamp())
+
+        # 嘗試從所屬卡片區塊抓取簡短摘要，供題材關鍵字比對
+        summary = ""
+        parent = a.find_parent(["li", "article", "div"])
+        if parent:
+            parent_text = parent.get_text(" ", strip=True)
+            if len(parent_text) > len(title) + 10:
+                summary = parent_text.replace(title, "", 1).strip()[:300]
+
         items.append({
-            "id": stable_id("tf", safe_link),
+            "id": stable_id("tf", full_url),
             "title": title,
             "source": "TrendForce",
-            "url": safe_link,
-            "published_ts": ts,
+            "url": full_url,
+            "published_ts": int(dt.timestamp()),
             "published_str": dt.strftime("%Y/%m/%d %H:%M:%S"),
-            "_summary": strip_html(entry.get("summary", "")),
+            "_summary": summary,
         })
+        if len(items) >= 15:
+            break
+
     return items
+
+
+def fetch_trendforce_news():
+    """直接抓取 TrendForce 新聞中心頁面（取代已 404 的舊版 /news/rss）"""
+    headers = {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+        "Accept-Language": "zh-TW,zh;q=0.9,en;q=0.8",
+    }
+    resp = requests.get(TRENDFORCE_NEWS_URL, headers=headers, timeout=15)
+    resp.raise_for_status()
+    return parse_trendforce_html(resp.text, base_url=TRENDFORCE_NEWS_URL)
 
 
 def extract_industries(text):

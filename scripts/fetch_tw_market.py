@@ -16,14 +16,17 @@ os.makedirs(DATA_DIR, exist_ok=True)
 # 排除 6 碼數字的權證等商品，避免污染成交值排行與強勢股清單。
 STOCK_CODE_VALID_RE = re.compile(r"^(\d{4}|00\d{3,4}[A-Z]?)$")
 
-TWSE_URL = "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL"
-# 櫃買中心 OpenAPI：上櫃股票日收盤行情（欄位已做多組別名容錯）
+# 證交所主站 RWD 端點於收盤後即更新當日資料；OpenAPI 端點常延遲數小時至半天，保留作為備援。
+TWSE_RWD_URL = "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY_ALL?response=json"
+TWSE_OPENAPI_URL = "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL"
+# 櫃買中心 OpenAPI：上櫃股票日收盤行情與櫃買指數歷史資料
 TPEX_URL = "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes"
+TPEX_INDEX_URL = "https://www.tpex.org.tw/openapi/v1/tpex_index"
 HTTP_HEADERS = {"User-Agent": "Mozilla/5.0"}
 
-INDEX_TICKERS = [
+INDEX_ORDER = ["加權指數", "櫃買指數", "日經225"]
+YF_INDEX_TICKERS = [
     {"symbol": "^TWII", "name": "加權指數"},
-    {"symbol": "^TWOII", "name": "櫃買指數"},
     {"symbol": "^N225", "name": "日經225"},
 ]
 
@@ -125,36 +128,6 @@ def dominant_date(rows, *date_keys):
     return counter.most_common(1)[0][0] if counter else None
 
 
-def fetch_indices():
-    """抓取加權指數、櫃買指數、日經225，回傳 (成功清單, 失敗名稱清單)"""
-    results = []
-    failed = []
-    for item in INDEX_TICKERS:
-        try:
-            t = yf.Ticker(item["symbol"])
-            hist = t.history(period="5d")
-            closes = hist["Close"].dropna()
-            if len(closes) >= 2:
-                close = float(closes.iloc[-1])
-                prev = float(closes.iloc[-2])
-                if is_valid_num(close) and is_valid_num(prev) and prev > 0:
-                    diff = close - prev
-                    pct = (diff / prev) * 100
-                    results.append({
-                        "name": item["name"],
-                        "price": round(close, 2),
-                        "change": round(diff, 2),
-                        "change_pct": round(pct, 2),
-                    })
-                    continue
-            print(f"[WARN] Index {item['symbol']} returned insufficient data")
-            failed.append(item["name"])
-        except Exception as e:
-            print(f"[WARN] Index {item['symbol']} failed: {e}")
-            failed.append(item["name"])
-    return results, failed
-
-
 def parse_twse_float(raw):
     """解析證交所／櫃買數值欄位；遇 '---'、'除息'、'除權' 等非數值標記時回傳 None 而非拋錯"""
     cleaned = str(raw or "").strip().replace(",", "").replace("+", "").replace("X", "")
@@ -165,6 +138,79 @@ def parse_twse_float(raw):
     except ValueError:
         return None
     return val if math.isfinite(val) else None
+
+
+def fetch_tpex_index():
+    """直接從櫃買中心 OpenAPI 抓取櫃買指數收盤價與漲跌（取代已失效的 Yahoo ^TWOII）"""
+    resp = requests.get(TPEX_INDEX_URL, headers=HTTP_HEADERS, timeout=20)
+    resp.raise_for_status()
+    rows = resp.json()
+    if not isinstance(rows, list):
+        raise ValueError("Unexpected TPEx index response format")
+
+    points = []
+    for r in rows:
+        if not isinstance(r, dict):
+            continue
+        dt = parse_market_date(pick(r, "Date", "date", "日期"))
+        close = parse_twse_float(pick(r, "Close", "ClosingIndex", "close", "收盤指數"))
+        if dt and close is not None and close > 0:
+            points.append((dt, close))
+
+    if len(points) < 2:
+        raise ValueError("TPEx index returned fewer than 2 valid trading days")
+
+    # 依日期排序後取最後兩筆計算漲跌與漲跌幅
+    points.sort(key=lambda x: x[0])
+    _, prev = points[-2]
+    _, close = points[-1]
+    diff = close - prev
+    pct = (diff / prev) * 100
+    return {
+        "name": "櫃買指數",
+        "price": round(close, 2),
+        "change": round(diff, 2),
+        "change_pct": round(pct, 2),
+    }
+
+
+def fetch_indices():
+    """抓取加權指數、櫃買指數、日經225，回傳 (成功清單, 失敗名稱清單)"""
+    results_map = {}
+    failed = []
+
+    for item in YF_INDEX_TICKERS:
+        try:
+            t = yf.Ticker(item["symbol"])
+            hist = t.history(period="5d")
+            closes = hist["Close"].dropna()
+            if len(closes) >= 2:
+                close = float(closes.iloc[-1])
+                prev = float(closes.iloc[-2])
+                if is_valid_num(close) and is_valid_num(prev) and prev > 0:
+                    diff = close - prev
+                    pct = (diff / prev) * 100
+                    results_map[item["name"]] = {
+                        "name": item["name"],
+                        "price": round(close, 2),
+                        "change": round(diff, 2),
+                        "change_pct": round(pct, 2),
+                    }
+                    continue
+            print(f"[WARN] Index {item['symbol']} returned insufficient data")
+            failed.append(item["name"])
+        except Exception as e:
+            print(f"[WARN] Index {item['symbol']} failed: {e}")
+            failed.append(item["name"])
+
+    try:
+        results_map["櫃買指數"] = fetch_tpex_index()
+    except Exception as e:
+        print(f"[WARN] Index TPEx OpenAPI failed: {e}")
+        failed.append("櫃買指數")
+
+    ordered = [results_map[name] for name in INDEX_ORDER if name in results_map]
+    return ordered, failed
 
 
 def build_stock(code, name, market, close_raw, change_raw, value_raw, volume_raw):
@@ -196,13 +242,49 @@ def build_stock(code, name, market, close_raw, change_raw, value_raw, volume_raw
     }
 
 
-def fetch_twse_all():
-    """從證交所 OpenAPI 取得上市個股日成交資訊（收盤後資料）。回傳 (stocks, data_date)"""
-    resp = requests.get(TWSE_URL, headers=HTTP_HEADERS, timeout=20)
+def _fetch_twse_rwd():
+    """優先抓取證交所主站 RWD STOCK_DAY_ALL（收盤當日即更新，與櫃買日期同步）"""
+    resp = requests.get(TWSE_RWD_URL, headers=HTTP_HEADERS, timeout=20)
+    resp.raise_for_status()
+    payload = resp.json()
+    if not isinstance(payload, dict) or payload.get("stat") != "OK":
+        raise ValueError(f"Unexpected TWSE RWD response: {payload.get('stat') if isinstance(payload, dict) else type(payload)}")
+
+    rows = payload.get("data") or []
+    fields = payload.get("fields") or []
+    col = {str(name).strip(): idx for idx, name in enumerate(fields)}
+
+    idx_code = col.get("證券代號", 0)
+    idx_name = col.get("證券名稱", 1)
+    idx_vol = col.get("成交股數", 2)
+    idx_val = col.get("成交金額", 3)
+    idx_close = col.get("收盤價", 7)
+    idx_chg = col.get("漲跌價差", col.get("漲跌", 8))
+    min_len = max(idx_code, idx_name, idx_vol, idx_val, idx_close, idx_chg) + 1
+
+    stocks = []
+    for r in rows:
+        if not isinstance(r, list) or len(r) < min_len:
+            continue
+        code = str(r[idx_code] or "").strip()
+        name = str(r[idx_name] or "").strip()
+        if not name or not STOCK_CODE_VALID_RE.match(code):
+            continue
+        s = build_stock(code, name, "上市", r[idx_close], r[idx_chg], r[idx_val], r[idx_vol])
+        if s:
+            stocks.append(s)
+
+    data_date = parse_market_date(payload.get("date"))
+    return stocks, data_date
+
+
+def _fetch_twse_openapi():
+    """備援端點：證交所 OpenAPI（更新時間可能較主站晚）"""
+    resp = requests.get(TWSE_OPENAPI_URL, headers=HTTP_HEADERS, timeout=20)
     resp.raise_for_status()
     rows = resp.json()
     if not isinstance(rows, list):
-        raise ValueError("Unexpected TWSE response format")
+        raise ValueError("Unexpected TWSE OpenAPI response format")
 
     stocks = []
     for r in rows:
@@ -220,6 +302,19 @@ def fetch_twse_all():
         if s:
             stocks.append(s)
     return stocks, dominant_date(rows, "Date", "date")
+
+
+def fetch_twse_all():
+    """取得上市個股日成交資訊：優先主站 RWD，失敗或為空時自動退回 OpenAPI"""
+    try:
+        stocks, data_date = _fetch_twse_rwd()
+        if stocks:
+            return stocks, data_date
+        print("[WARN] TWSE RWD returned no valid rows; falling back to OpenAPI.")
+    except Exception as e:
+        print(f"[WARN] TWSE RWD failed ({e}); falling back to OpenAPI.")
+
+    return _fetch_twse_openapi()
 
 
 def fetch_tpex_all():
@@ -371,7 +466,7 @@ def run():
     try:
         twse, twse_date = fetch_twse_all()
     except Exception as e:
-        raise RuntimeError(f"TWSE OpenAPI failed: {e}") from e
+        raise RuntimeError(f"TWSE fetch failed: {e}") from e
     if not twse:
         raise RuntimeError("TWSE returned no valid rows; keep previous data untouched.")
 
@@ -406,14 +501,13 @@ def run():
         if isinstance(x, dict) and x.get("name")
     }
     indices = []
-    for item in INDEX_TICKERS:
-        name = item["name"]
+    for name in INDEX_ORDER:
         if name in fresh_idx_map:
             indices.append(fresh_idx_map[name])
         elif name in prev_idx_map:
             indices.append(prev_idx_map[name])
     if failed_indices:
-        if len(failed_indices) >= len(INDEX_TICKERS):
+        if len(failed_indices) >= len(INDEX_ORDER):
             stale_intraday.append("指數")
         else:
             stale_intraday.append("指數(" + "/".join(failed_indices) + ")")
