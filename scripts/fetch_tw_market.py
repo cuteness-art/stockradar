@@ -16,13 +16,25 @@ os.makedirs(DATA_DIR, exist_ok=True)
 # 排除 6 碼數字的權證等商品，避免污染成交值排行與強勢股清單。
 STOCK_CODE_VALID_RE = re.compile(r"^(\d{4}|00\d{3,4}[A-Z]?)$")
 
-# 證交所主站 RWD 端點於收盤後即更新當日資料；OpenAPI 端點常延遲數小時至半天，保留作為備援。
-TWSE_RWD_URL = "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY_ALL?response=json"
+# 證交所當日盤後端點（多組依序嘗試，皆失敗才退回延遲約半天的 OpenAPI）
+TWSE_MI_INDEX_URL = "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX"
+TWSE_RWD_DAY_ALL_URL = "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY_ALL"
+TWSE_CLASSIC_DAY_ALL_URL = "https://www.twse.com.tw/exchangeReport/STOCK_DAY_ALL?response=json"
 TWSE_OPENAPI_URL = "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL"
+
 # 櫃買中心 OpenAPI：上櫃股票日收盤行情與櫃買指數歷史資料
 TPEX_URL = "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes"
 TPEX_INDEX_URL = "https://www.tpex.org.tw/openapi/v1/tpex_index"
-HTTP_HEADERS = {"User-Agent": "Mozilla/5.0"}
+
+HTTP_HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+    "Accept": "application/json, text/javascript, */*; q=0.01",
+    "Accept-Language": "zh-TW,zh;q=0.9,en;q=0.8",
+}
+TWSE_SITE_HEADERS = {
+    **HTTP_HEADERS,
+    "Referer": "https://www.twse.com.tw/zh/trading/historical/mi-index.html",
+}
 
 INDEX_ORDER = ["加權指數", "櫃買指數", "日經225"]
 YF_INDEX_TICKERS = [
@@ -140,11 +152,21 @@ def parse_twse_float(raw):
     return val if math.isfinite(val) else None
 
 
+def _get_json_with_diag(url, headers=None, params=None, timeout=20):
+    """發送 GET 並解析 JSON；若伺服器回傳空內容或 HTML（如 WAF 攔截），附帶診斷摘要拋錯"""
+    resp = requests.get(url, headers=headers or HTTP_HEADERS, params=params, timeout=timeout)
+    resp.raise_for_status()
+    try:
+        return resp.json()
+    except ValueError as e:
+        ctype = resp.headers.get("Content-Type", "")
+        snippet = re.sub(r"\s+", " ", (resp.text or "")[:120]).strip()
+        raise ValueError(f"Non-JSON response (HTTP {resp.status_code}, {ctype!r}, body={snippet!r})") from e
+
+
 def fetch_tpex_index():
     """直接從櫃買中心 OpenAPI 抓取櫃買指數收盤價與漲跌（取代已失效的 Yahoo ^TWOII）"""
-    resp = requests.get(TPEX_INDEX_URL, headers=HTTP_HEADERS, timeout=20)
-    resp.raise_for_status()
-    rows = resp.json()
+    rows = _get_json_with_diag(TPEX_INDEX_URL)
     if not isinstance(rows, list):
         raise ValueError("Unexpected TPEx index response format")
 
@@ -160,7 +182,6 @@ def fetch_tpex_index():
     if len(points) < 2:
         raise ValueError("TPEx index returned fewer than 2 valid trading days")
 
-    # 依日期排序後取最後兩筆計算漲跌與漲跌幅
     points.sort(key=lambda x: x[0])
     _, prev = points[-2]
     _, close = points[-1]
@@ -242,13 +263,76 @@ def build_stock(code, name, market, close_raw, change_raw, value_raw, volume_raw
     }
 
 
-def _fetch_twse_rwd():
-    """優先抓取證交所主站 RWD STOCK_DAY_ALL（收盤當日即更新，與櫃買日期同步）"""
-    resp = requests.get(TWSE_RWD_URL, headers=HTTP_HEADERS, timeout=20)
-    resp.raise_for_status()
-    payload = resp.json()
+def _combine_mi_index_change(dir_raw, diff_raw):
+    """合併 MI_INDEX 的「漲跌(+/-)」HTML 符號與「漲跌價差」數值"""
+    dir_txt = re.sub(r"<[^>]+>", "", str(dir_raw or "")).strip()
+    if "X" in dir_txt.upper() or "除" in dir_txt:
+        return None
+    mag = parse_twse_float(diff_raw)
+    if mag is None:
+        return None
+    if "-" in dir_txt:
+        return -abs(mag)
+    if "+" in dir_txt:
+        return abs(mag)
+    return mag
+
+
+def _parse_twse_mi_index_payload(payload):
+    """解析證交所 MI_INDEX JSON 回應"""
     if not isinstance(payload, dict) or payload.get("stat") != "OK":
-        raise ValueError(f"Unexpected TWSE RWD response: {payload.get('stat') if isinstance(payload, dict) else type(payload)}")
+        stat = payload.get("stat") if isinstance(payload, dict) else type(payload).__name__
+        raise ValueError(f"MI_INDEX stat={stat!r}")
+
+    target_table = None
+    for tbl in payload.get("tables") or []:
+        if not isinstance(tbl, dict):
+            continue
+        fields = [str(f).strip() for f in (tbl.get("fields") or [])]
+        if "證券代號" in fields and "收盤價" in fields and "成交金額" in fields:
+            target_table = tbl
+            break
+    if not target_table:
+        raise ValueError("MI_INDEX response missing daily quote table")
+
+    fields = [str(f).strip() for f in target_table.get("fields", [])]
+    col = {name: idx for idx, name in enumerate(fields)}
+    idx_code = col["證券代號"]
+    idx_name = col["證券名稱"]
+    idx_vol = col["成交股數"]
+    idx_val = col["成交金額"]
+    idx_close = col["收盤價"]
+    idx_dir = col.get("漲跌(+/-)")
+    idx_chg = col.get("漲跌價差")
+    req_indices = [i for i in (idx_code, idx_name, idx_vol, idx_val, idx_close, idx_dir, idx_chg) if i is not None]
+    min_len = max(req_indices) + 1
+
+    stocks = []
+    for r in target_table.get("data") or []:
+        if not isinstance(r, list) or len(r) < min_len:
+            continue
+        code = str(r[idx_code] or "").strip()
+        name = str(r[idx_name] or "").strip()
+        if not name or not STOCK_CODE_VALID_RE.match(code):
+            continue
+        if idx_dir is not None and idx_chg is not None:
+            chg_val = _combine_mi_index_change(r[idx_dir], r[idx_chg])
+        elif idx_chg is not None:
+            chg_val = r[idx_chg]
+        else:
+            chg_val = None
+        s = build_stock(code, name, "上市", r[idx_close], chg_val, r[idx_val], r[idx_vol])
+        if s:
+            stocks.append(s)
+
+    return stocks, parse_market_date(payload.get("date"))
+
+
+def _parse_twse_day_all_payload(payload):
+    """解析證交所 STOCK_DAY_ALL (RWD / 舊版 JSON) 回應"""
+    if not isinstance(payload, dict) or payload.get("stat") != "OK":
+        stat = payload.get("stat") if isinstance(payload, dict) else type(payload).__name__
+        raise ValueError(f"STOCK_DAY_ALL stat={stat!r}")
 
     rows = payload.get("data") or []
     fields = payload.get("fields") or []
@@ -274,15 +358,12 @@ def _fetch_twse_rwd():
         if s:
             stocks.append(s)
 
-    data_date = parse_market_date(payload.get("date"))
-    return stocks, data_date
+    return stocks, parse_market_date(payload.get("date"))
 
 
 def _fetch_twse_openapi():
-    """備援端點：證交所 OpenAPI（更新時間可能較主站晚）"""
-    resp = requests.get(TWSE_OPENAPI_URL, headers=HTTP_HEADERS, timeout=20)
-    resp.raise_for_status()
-    rows = resp.json()
+    """最終備援：證交所 OpenAPI（從美國機房最穩定，但通常比主站晚約半天更新）"""
+    rows = _get_json_with_diag(TWSE_OPENAPI_URL)
     if not isinstance(rows, list):
         raise ValueError("Unexpected TWSE OpenAPI response format")
 
@@ -304,24 +385,55 @@ def _fetch_twse_openapi():
     return stocks, dominant_date(rows, "Date", "date")
 
 
-def fetch_twse_all():
-    """取得上市個股日成交資訊：優先主站 RWD，失敗或為空時自動退回 OpenAPI"""
-    try:
-        stocks, data_date = _fetch_twse_rwd()
-        if stocks:
-            return stocks, data_date
-        print("[WARN] TWSE RWD returned no valid rows; falling back to OpenAPI.")
-    except Exception as e:
-        print(f"[WARN] TWSE RWD failed ({e}); falling back to OpenAPI.")
+def fetch_twse_all(hint_yyyymmdd=None):
+    """依序嘗試證交所主站當日盤後端點，失敗時退回 OpenAPI"""
+    mi_params = {"response": "json", "type": "ALLBUT0999"}
+    if hint_yyyymmdd:
+        mi_params["date"] = hint_yyyymmdd
 
-    return _fetch_twse_openapi()
+    rwd_params = {"response": "json"}
+    if hint_yyyymmdd:
+        rwd_params["date"] = hint_yyyymmdd
+
+    candidates = [
+        (
+            "TWSE MI_INDEX",
+            lambda: _parse_twse_mi_index_payload(
+                _get_json_with_diag(TWSE_MI_INDEX_URL, headers=TWSE_SITE_HEADERS, params=mi_params)
+            ),
+        ),
+        (
+            "TWSE Classic STOCK_DAY_ALL",
+            lambda: _parse_twse_day_all_payload(
+                _get_json_with_diag(TWSE_CLASSIC_DAY_ALL_URL, headers=TWSE_SITE_HEADERS)
+            ),
+        ),
+        (
+            "TWSE RWD STOCK_DAY_ALL",
+            lambda: _parse_twse_day_all_payload(
+                _get_json_with_diag(TWSE_RWD_DAY_ALL_URL, headers=TWSE_SITE_HEADERS, params=rwd_params)
+            ),
+        ),
+    ]
+
+    for label, fn in candidates:
+        try:
+            stocks, data_date = fn()
+            if stocks:
+                print(f"[INFO] TWSE loaded via {label}: {len(stocks)} rows (date={data_date})")
+                return stocks, data_date
+            print(f"[WARN] {label} returned no valid rows; trying next source.")
+        except Exception as e:
+            print(f"[WARN] {label} failed ({e}); trying next source.")
+
+    stocks, data_date = _fetch_twse_openapi()
+    print(f"[INFO] TWSE loaded via OpenAPI fallback: {len(stocks)} rows (date={data_date})")
+    return stocks, data_date
 
 
 def fetch_tpex_all():
     """從櫃買中心 OpenAPI 取得上櫃個股日收盤行情。回傳 (stocks, data_date)"""
-    resp = requests.get(TPEX_URL, headers=HTTP_HEADERS, timeout=20)
-    resp.raise_for_status()
-    rows = resp.json()
+    rows = _get_json_with_diag(TPEX_URL)
     if not isinstance(rows, list):
         raise ValueError("Unexpected TPEx response format")
 
@@ -462,9 +574,19 @@ def run():
     stale_intraday = []
     stale_after_hours = []
 
-    # 1. 上市資料：失敗就丟出例外，讓 workflow 變紅，而不是靜默沿用舊資料
+    # 1. 先抓上櫃以取得最新交易日作為提示（上櫃失敗不阻擋上市）
+    tpex, tpex_date, tpex_err = [], None, None
     try:
-        twse, twse_date = fetch_twse_all()
+        tpex, tpex_date = fetch_tpex_all()
+    except Exception as e:
+        tpex_err = e
+        print(f"[WARN] TPEx fetch failed, OTC excluded: {e}")
+
+    hint_yyyymmdd = tpex_date.replace("/", "") if tpex_date else None
+
+    # 2. 上市資料：失敗就丟出例外，讓 workflow 變紅，而不是靜默沿用舊資料
+    try:
+        twse, twse_date = fetch_twse_all(hint_yyyymmdd=hint_yyyymmdd)
     except Exception as e:
         raise RuntimeError(f"TWSE fetch failed: {e}") from e
     if not twse:
@@ -475,25 +597,22 @@ def run():
     coverage_note = ""
     data_as_of = twse_date
 
-    # 2. 上櫃資料：失敗不阻擋上市資料，但會在 coverage 與前端明確標示原因
-    try:
-        tpex, tpex_date = fetch_tpex_all()
-        if not tpex:
-            print("[WARN] TPEx returned no valid rows; OTC excluded.")
-            coverage_note = "上櫃資料本次為空，僅顯示上市股票。"
-        elif twse_date and tpex_date and twse_date != tpex_date:
-            print(f"[WARN] TPEx date {tpex_date} != TWSE date {twse_date}; OTC excluded to avoid mixing days.")
-            coverage_note = f"上櫃資料日期（{tpex_date}）與上市（{twse_date}）不同，已略過上櫃以避免混日。"
-        else:
-            seen = {s["code"] for s in all_tw}
-            all_tw.extend(s for s in tpex if s["code"] not in seen)
-            coverage.append("上櫃")
-            data_as_of = data_as_of or tpex_date
-    except Exception as e:
-        print(f"[WARN] TPEx fetch failed, OTC excluded: {e}")
+    # 3. 合併上櫃資料（嚴格比對交易日，避免混日）
+    if tpex_err is not None:
         coverage_note = "上櫃資料抓取失敗，本次僅含上市股票。"
+    elif not tpex:
+        print("[WARN] TPEx returned no valid rows; OTC excluded.")
+        coverage_note = "上櫃資料本次為空，僅顯示上市股票。"
+    elif twse_date and tpex_date and twse_date != tpex_date:
+        print(f"[WARN] TPEx date {tpex_date} != TWSE date {twse_date}; OTC excluded to avoid mixing days.")
+        coverage_note = f"上櫃資料日期（{tpex_date}）與上市（{twse_date}）不同，已略過上櫃以避免混日。"
+    else:
+        seen = {s["code"] for s in all_tw}
+        all_tw.extend(s for s in tpex if s["code"] not in seen)
+        coverage.append("上櫃")
+        data_as_of = data_as_of or tpex_date
 
-    # 3. 指數：逐檔容錯，部分或全部失敗時沿用舊值並標記過期
+    # 4. 指數：逐檔容錯，部分或全部失敗時沿用舊值並標記過期
     fresh_indices, failed_indices = fetch_indices()
     fresh_idx_map = {x["name"]: x for x in fresh_indices}
     prev_idx_map = {
