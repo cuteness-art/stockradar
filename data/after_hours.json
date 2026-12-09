@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/09 19:16:51",
+  "updated_at": "2026/12/09 19:43:39",
   "data_as_of": "2026/12/08",
   "coverage": [
     "上市"
@@ -297,9 +297,9 @@
       "market": "韓股",
       "price": 1229000.0,
       "change_pct": -3.23,
-      "turnover_yi": 28366.8,
+      "turnover_yi": 29450.2,
       "turnover_unit": "億韓元",
-      "volume_lots": 2308121
+      "volume_lots": 2396270
     },
     {
       "code": "005930",
@@ -307,9 +307,9 @@
       "market": "韓股",
       "price": 182400.0,
       "change_pct": -2.46,
-      "turnover_yi": 23310.1,
+      "turnover_yi": 23865.7,
       "turnover_unit": "億韓元",
-      "volume_lots": 12779682
+      "volume_lots": 13084241
     },
     {
       "code": "005380",
@@ -317,9 +317,9 @@
       "market": "韓股",
       "price": 274500.0,
       "change_pct": 1.48,
-      "turnover_yi": 1729.3,
+      "turnover_yi": 1734.4,
       "turnover_unit": "億韓元",
-      "volume_lots": 629975
+      "volume_lots": 631845
     },
     {
       "code": "373220",
@@ -327,9 +327,9 @@
       "market": "韓股",
       "price": 332500.0,
       "change_pct": 1.99,
-      "turnover_yi": 1094.6,
+      "turnover_yi": 1153.4,
       "turnover_unit": "億韓元",
-      "volume_lots": 329194
+      "volume_lots": 346875
     },
     {
       "code": "068270",
@@ -337,9 +337,9 @@
       "market": "韓股",
       "price": 222000.0,
       "change_pct": 1.14,
-      "turnover_yi": 811.7,
+      "turnover_yi": 814.5,
       "turnover_unit": "億韓元",
-      "volume_lots": 365616
+      "volume_lots": 366907
     },
     {
       "code": "035420",
@@ -347,9 +347,9 @@
       "market": "韓股",
       "price": 163700.0,
       "change_pct": 0.49,
-      "turnover_yi": 716.4,
+      "turnover_yi": 720.3,
       "turnover_unit": "億韓元",
-      "volume_lots": 437639
+      "volume_lots": 440022
     }
   ],
   "watch_next_day": [

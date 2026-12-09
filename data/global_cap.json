@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/09 19:17:01",
+  "updated_at": "2026/12/09 19:43:46",
   "items": [
     {
       "symbol": "AAPL",
@@ -77,11 +77,11 @@
       "symbol": "2222.SR",
       "name": "Saudi Aramco",
       "domain": "aramco.com",
-      "market_cap_usd": 1721604893612.52,
-      "perf_1m": 3.69,
-      "perf_3m": 3.93,
-      "perf_6m": 1.98,
-      "perf_ytd": 17.96,
+      "market_cap_usd": 1720316360560.71,
+      "perf_1m": 3.61,
+      "perf_3m": 3.85,
+      "perf_6m": 1.9,
+      "perf_ytd": 17.87,
       "detail_url": "https://finance.yahoo.com/quote/2222.SR",
       "rank": 7
     },
@@ -161,7 +161,7 @@
       "symbol": "005930.KS",
       "name": "Samsung",
       "domain": "samsung.com",
-      "market_cap_usd": 899169260524.79,
+      "market_cap_usd": 899162415898.73,
       "perf_1m": -8.3,
       "perf_3m": -31.27,
       "perf_6m": -37.13,
@@ -209,7 +209,7 @@
       "symbol": "0700.HK",
       "name": "Tencent 騰訊",
       "domain": "tencent.com",
-      "market_cap_usd": 399887777378.67,
+      "market_cap_usd": 399882180499.56,
       "perf_1m": -16.8,
       "perf_3m": -19.91,
       "perf_6m": -25.34,

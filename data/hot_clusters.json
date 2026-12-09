@@ -1,17 +1,94 @@
 {
-  "updated_at": "2026/12/09 19:17:02",
+  "updated_at": "2026/12/09 19:43:48",
   "fetch_status": {
     "鉅亨網": 30,
-    "TrendForce": 0
+    "TrendForce": 5
   },
-  "failed_sources": [
-    "TrendForce"
-  ],
+  "failed_sources": [],
   "industry_stats": {
-    "1w": [],
-    "1m": [],
-    "3m": []
+    "1w": [
+      {
+        "name": "記憶體",
+        "count": 3,
+        "latest": "12/09"
+      }
+    ],
+    "1m": [
+      {
+        "name": "記憶體",
+        "count": 4,
+        "latest": "12/09"
+      }
+    ],
+    "3m": [
+      {
+        "name": "記憶體",
+        "count": 4,
+        "latest": "12/09"
+      }
+    ]
   },
   "top_stocks": [],
-  "items": []
+  "items": [
+    {
+      "id": "cnyes_6686511",
+      "title": "IC通路｜記憶體漲勢放緩至上、擎亞11月營收月減逾三成",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6686511",
+      "published_ts": 1796815836,
+      "published_str": "2026/12/09 19:30:36",
+      "date_tag": "2026/12/09",
+      "industries": [
+        "記憶體"
+      ],
+      "lead_codes": [],
+      "lead_stocks": [],
+      "is_valid_theme": false
+    },
+    {
+      "id": "tf_daba44068846b1ff",
+      "title": "TrendForce: 2025年全球通路SSD出貨量年減19%，前十大模組廠囊括95%市場",
+      "source": "TrendForce",
+      "url": "https://www.trendforce.com.tw/presscenter/news/20261209-13346.html",
+      "published_ts": 1796778000,
+      "published_str": "2026/12/09 09:00:00",
+      "date_tag": "2026/12/09",
+      "industries": [
+        "記憶體"
+      ],
+      "lead_codes": [],
+      "lead_stocks": [],
+      "is_valid_theme": false
+    },
+    {
+      "id": "tf_25a67590979383b1",
+      "title": "TrendForce: 北美訂單支撐，3Q26全球前五大Enterprise SSD品牌營收季增48.2%",
+      "source": "TrendForce",
+      "url": "https://www.trendforce.com.tw/presscenter/news/20261207-13340.html",
+      "published_ts": 1796605200,
+      "published_str": "2026/12/07 09:00:00",
+      "date_tag": "2026/12/07",
+      "industries": [
+        "記憶體"
+      ],
+      "lead_codes": [],
+      "lead_stocks": [],
+      "is_valid_theme": false
+    },
+    {
+      "id": "tf_a856fda3688f95ba",
+      "title": "TrendForce: 3Q26全球前五大NAND Flash品牌營收季增25.2%，全產品漲價助Kioxia重回第三名",
+      "source": "TrendForce",
+      "url": "https://www.trendforce.com.tw/presscenter/news/20261202-13334.html",
+      "published_ts": 1796173200,
+      "published_str": "2026/12/02 09:00:00",
+      "date_tag": "2026/12/02",
+      "industries": [
+        "記憶體"
+      ],
+      "lead_codes": [],
+      "lead_stocks": [],
+      "is_valid_theme": false
+    }
+  ]
 }

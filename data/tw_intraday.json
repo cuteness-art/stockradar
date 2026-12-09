@@ -1,19 +1,23 @@
 {
-  "updated_at": "2026/12/09 19:16:49",
+  "updated_at": "2026/12/09 19:43:37",
   "data_as_of": "2026/12/08",
   "coverage": [
     "上市"
   ],
   "coverage_note": "上櫃資料日期（2026/12/09）與上市（2026/12/08）不同，已略過上櫃以避免混日。",
-  "stale_sections": [
-    "指數(櫃買指數)"
-  ],
+  "stale_sections": [],
   "indices": [
     {
       "name": "加權指數",
       "price": 38633.29,
       "change": -343.52,
       "change_pct": -0.88
+    },
+    {
+      "name": "櫃買指數",
+      "price": 302.13,
+      "change": -2.26,
+      "change_pct": -0.74
     },
     {
       "name": "日經225",
