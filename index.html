@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="no-referrer" />
+  <!--
+    CSP 說明：因採零建置純靜態架構，Vue 3 瀏覽器端範本編譯與 Tailwind Play CDN
+    需要 'unsafe-inline' 與 'unsafe-eval'；同時封鎖 object/base/form 注入並限制連線僅限同源。
+  -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.tailwindcss.com https://unpkg.com; style-src 'self' 'unsafe-inline'; img-src 'self' https://www.google.com https://*.gstatic.com data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none';" />
+  <title>強勢股新聞雷達 (自用免費版)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/vue@3.5.13/dist/vue.global.prod.js"></script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", sans-serif; background-color: #f8fafc; }
+    .tw-up { color: #e11d48; }
+    .tw-down { color: #059669; }
+    .tw-flat { color: #64748b; }
+    .intl-up { color: #059669; }
+    .intl-down { color: #e11d48; }
+    .intl-flat { color: #64748b; }
+    [v-cloak] { display: none; }
+  </style>
+</head>
+<body class="text-slate-800">
+<div id="app" v-cloak class="min-h-screen flex flex-col md:flex-row">
+
+  <!-- 手機版頂部列 -->
+  <header class="md:hidden bg-white border-b border-slate-200 px-4 py-3 flex items-center justify-between sticky top-0 z-30">
+    <div class="flex items-center gap-2 font-bold text-slate-900">
+      <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-rose-600 text-white text-xs">雷</span>
+      <span>強勢股新聞雷達</span>
+    </div>
+    <button @click="mobileMenu = !mobileMenu" class="p-2 rounded-lg border border-slate-200 text-slate-600 text-sm">
+      {{ mobileMenu ? '關閉選單' : '☰ 選單' }}
+    </button>
+  </header>
+
+  <!-- 左側固定導航欄 -->
+  <aside :class="mobileMenu ? 'block' : 'hidden md:flex'" class="w-full md:w-56 bg-white border-r border-slate-200 flex-col justify-between md:sticky md:top-0 md:h-screen shrink-0 z-20">
+    <div class="p-4">
+      <div class="hidden md:flex items-center gap-2.5 mb-6 px-1">
+        <div class="w-9 h-9 rounded-full bg-gradient-to-br from-rose-500 to-red-700 text-white flex items-center justify-center font-black shadow-sm">雷</div>
+        <div>
+          <div class="font-extrabold text-sm tracking-tight text-slate-900">強勢股<span class="text-rose-600">新聞雷達</span></div>
+          <div class="text-[10px] text-slate-400 tracking-widest">STOCK RADAR</div>
+        </div>
+      </div>
+
+      <div class="space-y-5 text-sm">
+        <div>
+          <div class="text-xs font-semibold text-slate-400 px-2 mb-1.5">台灣市場</div>
+          <button v-for="nav in navGroups.tw" :key="nav.id" @click="switchTab(nav.id)"
+            :class="tab === nav.id ? 'bg-rose-50 text-rose-600 font-semibold' : 'text-slate-600 hover:bg-slate-50'"
+            class="w-full flex items-center gap-2.5 px-3 py-2 rounded-lg transition text-left mb-0.5">
+            <span>{{ nav.icon }}</span><span>{{ nav.label }}</span>
+          </button>
+        </div>
+
+        <div>
+          <div class="text-xs font-semibold text-slate-400 px-2 mb-1.5">國際市場</div>
+          <button v-for="nav in navGroups.intl" :key="nav.id" @click="switchTab(nav.id)"
+            :class="tab === nav.id ? 'bg-blue-50 text-blue-600 font-semibold' : 'text-slate-600 hover:bg-slate-50'"
+            class="w-full flex items-center gap-2.5 px-3 py-2 rounded-lg transition text-left mb-0.5">
+            <span>{{ nav.icon }}</span><span>{{ nav.label }}</span>
+          </button>
+        </div>
+
+        <div>
+          <div class="text-xs font-semibold text-slate-400 px-2 mb-1.5">其他</div>
+          <button v-for="nav in navGroups.other" :key="nav.id" @click="switchTab(nav.id)"
+            :class="tab === nav.id ? 'bg-emerald-50 text-emerald-700 font-semibold' : 'text-slate-600 hover:bg-slate-50'"
+            class="w-full flex items-center gap-2.5 px-3 py-2 rounded-lg transition text-left mb-0.5">
+            <span>{{ nav.icon }}</span><span>{{ nav.label }}</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="p-4 border-t border-slate-100 text-[11px] text-slate-400">
+      自用免費架構 · GitHub Actions + Pages
+    </div>
+  </aside>
+
+  <!-- 右側主內容區 -->
+  <main class="flex-1 p-4 md:p-6 max-w-6xl mx-auto w-full">
+
+    <!-- 本機 file:// 協議開啟提醒 -->
+    <div v-if="isFileProtocol" class="mb-4 bg-amber-50 border border-amber-200 text-amber-800 rounded-xl px-4 py-3 text-xs">
+      偵測到您正以本機檔案（<code>file://</code>）直接開啟頁面，瀏覽器會阻擋讀取 <code>data/*.json</code>。請在專案目錄執行
+      <code class="bg-amber-100 px-1.5 py-0.5 rounded">python -m http.server 8000 --bind 127.0.0.1</code> 後開啟 <code>http://localhost:8000</code>，或直接部署至 GitHub Pages。
+    </div>
+
+    <!-- 1. 收盤強勢股 -->
+    <section v-if="tab === 'intraday'">
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+        <div class="flex flex-wrap items-center gap-3">
+          <h1 class="text-lg font-bold flex items-center gap-2">
+            📡 收盤強勢股
+            <span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-rose-100 text-rose-600">{{ filteredAlerts.length }} 支</span>
+          </h1>
+          <div class="flex flex-wrap gap-2 text-xs">
+            <span v-for="idx in intraday.indices" :key="idx.name" class="bg-white border border-slate-200 px-2.5 py-1 rounded-md shadow-sm">
+              <span class="font-semibold text-slate-700 mr-1">{{ idx.name }}</span>
+              <span class="font-mono font-bold mr-1">{{ fmtLocale(idx.price) }}</span>
+              <span :class="pctClass(idx.change_pct)" class="font-mono font-semibold">
+                {{ fmtSigned(idx.change) }} ({{ fmtSigned(idx.change_pct) }}%)
+              </span>
+            </span>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <input v-model="searchQuery" type="text" placeholder="搜尋股票代碼或名稱..." class="text-xs bg-white border border-slate-200 rounded-lg px-3 py-1.5 w-44 focus:outline-none focus:ring-2 focus:ring-rose-200" />
+          <button @click="loadAllData" :disabled="isLoading" class="text-xs bg-white hover:bg-slate-50 disabled:opacity-50 border border-slate-200 px-3 py-1.5 rounded-lg font-medium shadow-sm">
+            {{ isLoading ? '更新中...' : '↻ 重新整理' }}
+          </button>
+        </div>
+      </div>
+
+      <!-- 資料範圍與時效提示 -->
+      <div class="mb-3 text-xs text-slate-500 flex flex-wrap items-center gap-x-4 gap-y-1">
+        <span>資料日期：<span class="font-mono font-semibold text-slate-700">{{ intraday.data_as_of || '-' }}</span>（收盤後資料，每個交易日 15:45 更新）</span>
+        <span>涵蓋：<span class="font-semibold text-slate-700">{{ coverageText(intraday) }}</span></span>
+      </div>
+      <div v-if="staleText(intraday)" class="mb-3 bg-amber-50 border border-amber-200 text-amber-800 rounded-lg px-3 py-2 text-xs">
+        {{ staleText(intraday) }}
+      </div>
+
+      <!-- 成交值前 100 漲跌分佈 -->
+      <div class="bg-white border border-slate-200 rounded-xl p-4 mb-4 shadow-sm">
+        <div class="flex justify-between items-center mb-3">
+          <span class="text-sm font-bold text-slate-800">成交值前 100 漲跌分佈</span>
+          <span class="text-xs text-slate-400">更新：{{ intraday.updated_at }}</span>
+        </div>
+        <div class="grid grid-cols-11 gap-1.5 text-center mb-3">
+          <div v-for="b in intraday.distribution" :key="b.label" class="flex flex-col items-center">
+            <span class="text-[10px] text-slate-400 mb-1">{{ b.label }}</span>
+            <div class="w-full h-2 rounded-full"
+              :class="b.type === 'up' ? 'bg-rose-500' : (b.type === 'down' ? 'bg-emerald-500' : 'bg-slate-300')"
+              :style="{ opacity: b.count > 0 ? Math.min(1, 0.25 + b.count / 20) : 0.15 }"></div>
+            <span class="text-xs font-mono font-semibold mt-1 text-slate-700">{{ b.count }}</span>
+          </div>
+        </div>
+        <div class="w-full h-3 rounded-full overflow-hidden flex bg-slate-100 text-[10px] font-bold text-white">
+          <div class="bg-rose-500 flex items-center justify-center" :style="{ width: upRatio + '%' }">{{ intraday.up_count }}</div>
+          <div class="bg-emerald-500 flex items-center justify-center" :style="{ width: (100 - upRatio) + '%' }">{{ intraday.down_count }}</div>
+        </div>
+        <div class="text-center text-[11px] text-slate-400 mt-1">成交值前 100 漲跌家數（紅漲 {{ intraday.up_count }} / 綠跌 {{ intraday.down_count }}）</div>
+      </div>
+
+      <!-- 排序與篩選列 -->
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-3 text-xs">
+        <div class="flex items-center gap-1.5">
+          <span class="text-slate-400">排序：</span>
+          <button v-for="s in [{k:'default',l:'預設'},{k:'change_pct',l:'漲幅'},{k:'volume',l:'成交量'}]" :key="s.k"
+            @click="alertSort = s.k"
+            :class="alertSort === s.k ? 'bg-slate-800 text-white' : 'bg-white text-slate-600 border border-slate-200'"
+            class="px-2.5 py-1 rounded-md font-medium">{{ s.l }}</button>
+        </div>
+        <button @click="onlyVolSurge = !onlyVolSurge"
+          :class="onlyVolSurge ? 'bg-blue-600 text-white' : 'bg-blue-50 text-blue-600 border border-blue-200'"
+          class="px-3 py-1 rounded-md font-semibold">爆量（≥1萬張且≥7%）</button>
+      </div>
+
+      <!-- 警示清單表格 -->
+      <div class="bg-white border border-slate-200 rounded-xl overflow-x-auto shadow-sm">
+        <table class="w-full text-sm text-left">
+          <thead class="bg-slate-50 text-xs text-slate-500 border-b border-slate-200">
+            <tr>
+              <th class="py-2.5 px-4">代碼</th>
+              <th class="py-2.5 px-4">名稱</th>
+              <th class="py-2.5 px-4 text-right">最新價</th>
+              <th class="py-2.5 px-4 text-right">漲幅</th>
+              <th class="py-2.5 px-4 text-right">成交量(張)</th>
+              <th class="py-2.5 px-4 text-center">爆量</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-100">
+            <tr v-for="row in filteredAlerts" :key="row.code" class="hover:bg-slate-50">
+              <td class="py-3 px-4 font-mono font-semibold text-blue-600">
+                <a :href="safeUrl('https://tw.stock.yahoo.com/quote/' + encodeURIComponent(row.code) + (row.market === '上櫃' ? '.TWO' : '.TW'))" target="_blank" rel="noopener noreferrer" class="hover:underline">{{ row.code }}</a>
+              </td>
+              <td class="py-3 px-4 font-medium">{{ row.name }} <span v-if="row.market" class="text-[10px] text-slate-400 font-normal">{{ row.market }}</span></td>
+              <td class="py-3 px-4 text-right font-mono font-semibold">{{ fmtNum(row.price) }}</td>
+              <td class="py-3 px-4 text-right font-mono font-bold" :class="pctClass(row.change_pct)">
+                {{ fmtSigned(row.change_pct) }}%
+              </td>
+              <td class="py-3 px-4 text-right font-mono text-slate-600">{{ fmtLocale(row.volume) }}</td>
+              <td class="py-3 px-4 text-center">
+                <span v-if="isVolSurge(row)" class="text-xs px-2 py-0.5 rounded bg-emerald-50 text-emerald-600 font-semibold">✓ 爆量</span>
+                <span v-else class="text-xs px-2 py-0.5 rounded bg-slate-100 text-slate-400">—</span>
+              </td>
+            </tr>
+            <tr v-if="!filteredAlerts.length">
+              <td colspan="6" class="py-8 text-center text-slate-400 text-xs">目前無符合條件的強勢股（漲幅 ≥ 5% 且成交量 ≥ 3000 張）</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 2. 盤後追蹤 -->
+    <section v-if="tab === 'after_hours'">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+        <h1 class="text-lg font-bold flex items-center gap-2">
+          🌙 盤後追蹤
+          <span class="text-xs px-2 py-0.5 rounded-full bg-purple-100 text-purple-700">{{ currentAfterHoursList.length }} 支</span>
+        </h1>
+        <div class="flex items-center gap-2 text-xs text-slate-400">
+          <span>更新：{{ afterHours.updated_at }}</span>
+          <button @click="loadAllData" :disabled="isLoading" class="bg-white border border-slate-200 text-slate-700 px-3 py-1.5 rounded-lg">
+            {{ isLoading ? '更新中...' : '↻ 重新整理' }}
+          </button>
+        </div>
+      </div>
+
+      <div class="mb-3 text-xs text-slate-500 flex flex-wrap items-center gap-x-4 gap-y-1">
+        <span>台股資料日期：<span class="font-mono font-semibold text-slate-700">{{ afterHours.data_as_of || '-' }}</span></span>
+        <span>涵蓋：<span class="font-semibold text-slate-700">{{ coverageText(afterHours) }}</span></span>
+      </div>
+      <div v-if="staleText(afterHours)" class="mb-3 bg-amber-50 border border-amber-200 text-amber-800 rounded-lg px-3 py-2 text-xs">
+        {{ staleText(afterHours) }}
+      </div>
+
+      <div class="flex gap-2 mb-4 text-xs">
+        <button v-for="m in [{k:'tw',l:'台股成交值'},{k:'jp',l:'日股成交值'},{k:'kr',l:'韓股成交值'}]" :key="m.k"
+          @click="ahMarket = m.k; ahSubView = null"
+          :class="ahMarket === m.k && !ahSubView ? 'bg-purple-600 text-white' : 'bg-white border border-slate-200 text-slate-600'"
+          class="px-3.5 py-1.5 rounded-lg font-semibold">{{ m.l }}</button>
+      </div>
+
+      <!-- 快捷看板 -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-3 mb-4">
+        <div @click="ahSubView = ahSubView === 'watch' ? null : 'watch'" class="cursor-pointer bg-purple-50/70 hover:bg-purple-50 border border-purple-100 rounded-xl p-4 flex items-center justify-between">
+          <div>
+            <div class="font-bold text-sm text-purple-900">📈 隔天量增觀察名單</div>
+            <div class="text-xs text-purple-600/80 mt-0.5">收盤後彙整高成交值且強勢收紅之延續觀察清單</div>
+          </div>
+          <span class="text-xs font-bold text-purple-700 shrink-0 ml-2">{{ ahSubView === 'watch' ? '返回排行' : '查看名單 →' }}</span>
+        </div>
+        <div @click="ahSubView = ahSubView === 'rs' ? null : 'rs'" class="cursor-pointer bg-rose-50/70 hover:bg-rose-50 border border-rose-100 rounded-xl p-4 flex items-center justify-between">
+          <div>
+            <div class="font-bold text-sm text-rose-900">📊 與大盤相對強弱排行</div>
+            <div class="text-xs text-rose-600/80 mt-0.5">每日 15:45 後更新成交值前 150 之強弱表現</div>
+          </div>
+          <span class="text-xs font-bold text-rose-700 shrink-0 ml-2">{{ ahSubView === 'rs' ? '返回排行' : '查看排行 →' }}</span>
+        </div>
+      </div>
+
+      <!-- 排行卡片列表 -->
+      <div class="space-y-2">
+        <div v-for="(item, idx) in currentAfterHoursList" :key="item.code"
+          class="bg-white border border-slate-200 rounded-xl p-3.5 flex items-center justify-between shadow-sm hover:border-purple-200 transition">
+          <div class="flex items-center gap-3">
+            <span class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-bold"
+              :class="idx === 0 ? 'bg-amber-100 text-amber-700' : (idx < 3 ? 'bg-slate-200 text-slate-700' : 'bg-slate-100 text-slate-500')">
+              {{ idx + 1 }}
+            </span>
+            <div>
+              <div class="flex items-center gap-2">
+                <span class="font-bold text-slate-900">{{ item.name }}</span>
+                <span class="text-xs font-mono px-1.5 py-0.5 rounded bg-slate-100 text-slate-500">{{ item.code }}</span>
+              </div>
+              <div class="text-[11px] text-slate-400">{{ item.market }}</div>
+            </div>
+          </div>
+          <div class="flex items-center gap-6 text-right">
+            <div>
+              <div class="font-mono font-bold text-slate-900">{{ fmtNum(item.price) }}</div>
+              <div class="font-mono text-xs font-bold" :class="pctClass(item.change_pct)">
+                {{ fmtSigned(item.change_pct) }}%
+              </div>
+            </div>
+            <div class="min-w-[90px]">
+              <div class="font-mono font-bold text-purple-700">{{ fmtLocale(item.turnover_yi) }} {{ item.turnover_unit || '億' }}</div>
+              <div class="text-[11px] font-mono text-slate-400">{{ fmtLocale(item.volume_lots) }} {{ (ahSubView || ahMarket === 'tw') ? '張' : '股' }}</div>
+            </div>
+          </div>
+        </div>
+        <div v-if="!currentAfterHoursList.length" class="bg-white border border-slate-200 rounded-xl p-8 text-center text-xs text-slate-400">
+          目前尚無盤後資料，請待排程或手動執行資料更新腳本。
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 熱門族群 -->
+    <section v-if="tab === 'hot_clusters'">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+        <div class="flex items-center gap-2">
+          <h1 class="text-lg font-bold">🔥 熱門族群</h1>
+          <span class="text-xs px-2 py-0.5 rounded-full bg-amber-100 text-amber-700">永久保存</span>
+          <span class="text-xs text-slate-400 hidden sm:inline">更新：{{ hotClusters.updated_at }}</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <input v-model="hcSearch" type="text" placeholder="搜尋指標主流股或題材..." class="text-xs bg-white border border-slate-200 rounded-lg px-3 py-1.5 w-56" />
+          <button v-if="hcSearch" @click="hcSearch = ''" class="text-xs text-slate-500 hover:text-slate-800 px-2 py-1 border border-slate-200 rounded-lg bg-white">✕ 清除</button>
+        </div>
+      </div>
+
+      <div v-if="newsStatusText(hotClusters)" class="mb-3 bg-amber-50 border border-amber-200 text-amber-800 rounded-lg px-3 py-2 text-xs">
+        {{ newsStatusText(hotClusters) }}
+      </div>
+
+      <!-- 子產業提及排行 -->
+      <div class="bg-white border border-slate-200 rounded-xl p-4 mb-4 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+          <div>
+            <div class="font-bold text-sm">📊 子產業提及排行</div>
+            <div class="text-xs text-slate-400">依新聞關鍵字自動統計上榜題材</div>
+          </div>
+          <div class="flex gap-1 text-xs">
+            <button v-for="w in [{k:'1w',l:'一週'},{k:'1m',l:'一個月'},{k:'3m',l:'三個月'}]" :key="w.k"
+              @click="hcWindow = w.k"
+              :class="hcWindow === w.k ? 'bg-blue-600 text-white' : 'bg-slate-100 text-slate-600'"
+              class="px-2.5 py-1 rounded-md font-medium">{{ w.l }}</button>
+          </div>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-5 gap-2">
+          <div v-for="ind in ((hotClusters.industry_stats && hotClusters.industry_stats[hcWindow]) || []).slice(0, 5)" :key="ind.name"
+            @click="hcSearch = ind.name"
+            class="cursor-pointer border border-slate-200 hover:border-blue-300 rounded-lg p-2.5 bg-slate-50/50">
+            <div class="font-bold text-xs text-slate-800 truncate">{{ ind.name }}</div>
+            <div class="text-[11px] text-slate-400 mt-1">最新 {{ ind.latest }} · <span class="text-blue-600 font-bold">{{ ind.count }} 次</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 題材新聞流 -->
+      <div class="space-y-2.5">
+        <div v-for="item in filteredHotClusters" :key="item.id" class="bg-white border border-slate-200 rounded-xl p-4 shadow-sm">
+          <div v-if="item.is_valid_theme" class="flex items-center gap-2 mb-1.5 text-[11px]">
+            <span class="px-2 py-0.5 rounded bg-indigo-100 text-indigo-700 font-semibold">⚡ 有效題材</span>
+            <span class="px-2 py-0.5 rounded bg-purple-50 text-purple-600">{{ item.date_tag }} 入選</span>
+          </div>
+          <a v-if="safeUrl(item.url)" :href="safeUrl(item.url)" target="_blank" rel="noopener noreferrer" class="font-bold text-slate-900 hover:text-blue-600 text-sm block mb-2">{{ item.title }}</a>
+          <div v-else class="font-bold text-slate-900 text-sm mb-2">{{ item.title }}</div>
+          <div class="flex flex-wrap gap-1.5 mb-2">
+            <span v-for="ind in item.industries" :key="ind" class="text-[11px] px-2 py-0.5 rounded bg-orange-50 text-orange-600 font-medium">🔥 {{ ind }}</span>
+          </div>
+          <div v-if="item.lead_stocks && item.lead_stocks.length" class="bg-indigo-50/60 rounded-lg px-3 py-1.5 mb-2 flex flex-wrap items-center gap-1.5 text-xs">
+            <span class="font-semibold text-indigo-700">🎯 指標主流股：</span>
+            <span v-for="st in item.lead_stocks" :key="st" class="px-2 py-0.5 rounded bg-white border border-indigo-200 text-indigo-700 font-mono text-[11px]">{{ st }}</span>
+          </div>
+          <div class="text-[11px] text-slate-400">📰 {{ item.source }} · 🕒 {{ item.published_str }}</div>
+        </div>
+        <div v-if="!filteredHotClusters.length" class="bg-white border border-slate-200 rounded-xl p-8 text-center text-xs text-slate-400">
+          目前無符合條件的熱門族群新聞。
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 美股排行 -->
+    <section v-if="tab === 'us'">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+        <h1 class="text-lg font-bold flex items-center gap-2">
+          🇺🇸 美股排行
+          <span class="text-xs px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700">{{ usRank.items.length }} 支</span>
+          <span class="text-[11px] font-normal text-slate-400">（美股慣例：綠漲紅跌）</span>
+        </h1>
+        <div class="flex items-center gap-2 text-xs text-slate-400">
+          <span>更新：{{ usRank.updated_at }}</span>
+          <button @click="loadAllData" :disabled="isLoading" class="bg-white border border-slate-200 text-slate-700 px-3 py-1.5 rounded-lg">
+            {{ isLoading ? '更新中...' : '↻ 重新整理' }}
+          </button>
+        </div>
+      </div>
+      <div class="mb-3 text-xs text-slate-500">僅在下列固定追蹤清單（約 30 檔）內依預估成交值排序，並非全市場排行。</div>
+      <div class="space-y-2.5">
+        <div v-for="(item, idx) in usRank.items" :key="item.symbol"
+          class="bg-white border border-slate-200 rounded-xl p-4 flex items-center justify-between shadow-sm">
+          <div class="flex items-center gap-3">
+            <span class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-bold"
+              :class="idx === 0 ? 'bg-amber-100 text-amber-700' : 'bg-slate-100 text-slate-600'">{{ item.rank || (idx + 1) }}</span>
+            <div>
+              <div class="flex items-center gap-2">
+                <span class="font-bold text-slate-900">{{ item.zh_name }}</span>
+                <span class="text-xs font-mono px-1.5 py-0.5 rounded bg-slate-100 text-slate-600">{{ item.symbol }}</span>
+              </div>
+              <div class="text-xs text-slate-400">{{ item.en_name }}</div>
+              <div class="mt-1 font-mono text-sm font-bold">
+                ${{ fmtNum(item.price) }}
+                <span :class="intlPctClass(item.change_pct)" class="text-xs ml-1.5">
+                  {{ Number(item.change_pct) >= 0 ? '↗ ' : '↘ ' }}{{ fmtSigned(item.change_pct) }}%
+                </span>
+              </div>
+            </div>
+          </div>
+          <div class="text-right">
+            <div class="text-[11px] text-slate-400">預估成交值</div>
+            <div class="font-mono font-extrabold text-emerald-600 text-base">${{ fmtNum(item.est_value_b) }}B</div>
+            <div class="text-[11px] font-mono text-slate-400">{{ fmtNum(item.volume_m) }}M 股</div>
+          </div>
+        </div>
+        <div v-if="!usRank.items.length" class="bg-white border border-slate-200 rounded-xl p-8 text-center text-xs text-slate-400">
+          目前尚無美股排行資料，請待排程或手動執行資料更新腳本。
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 全球市值 -->
+    <section v-if="tab === 'global'">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+        <div class="flex flex-wrap items-center gap-2">
+          <h1 class="text-lg font-bold">🌐 全球市值</h1>
+          <span class="text-xs px-2 py-0.5 rounded-full bg-blue-100 text-blue-700">每日 07:00 更新</span>
+          <span class="text-[11px] text-slate-400">（國際慣例：綠漲紅跌）</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <input v-model="globalSearch" type="text" placeholder="搜尋企業..." class="text-xs bg-white border border-slate-200 rounded-lg px-3 py-1.5 w-44" />
+          <span class="text-xs text-slate-400 hidden sm:inline">{{ globalCap.updated_at }}</span>
+        </div>
+      </div>
+
+      <div class="bg-white border border-slate-200 rounded-xl overflow-x-auto shadow-sm">
+        <table class="w-full text-sm text-left">
+          <thead class="bg-slate-50 text-xs text-slate-500 border-b border-slate-200">
+            <tr>
+              <th class="py-3 px-4">RANK</th>
+              <th class="py-3 px-4">COMPANY</th>
+              <th class="py-3 px-4 text-right">MARKET CAP</th>
+              <th class="py-3 px-4 text-center">PERFORMANCE (1M / 3M / 6M / YTD)</th>
+              <th class="py-3 px-4 text-center">DETAIL</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-100">
+            <tr v-for="c in filteredGlobal" :key="c.symbol" class="hover:bg-slate-50">
+              <td class="py-3 px-4 font-mono font-bold text-slate-500">{{ c._rank }}</td>
+              <td class="py-3 px-4">
+                <div class="flex items-center gap-2.5">
+                  <img v-if="safeFavicon(c.domain)" :src="safeFavicon(c.domain)" class="w-6 h-6 rounded" alt="" loading="lazy" />
+                  <div>
+                    <div class="font-bold text-slate-900">{{ c.name }}</div>
+                    <div class="text-[11px] font-mono text-slate-400">{{ c.symbol }}</div>
+                  </div>
+                </div>
+              </td>
+              <td class="py-3 px-4 text-right font-mono font-bold text-slate-900">{{ formatCap(c.market_cap_usd) }}</td>
+              <td class="py-3 px-4">
+                <div class="grid grid-cols-4 gap-2 text-center font-mono text-xs">
+                  <div v-for="p in [{l:'1M',v:c.perf_1m},{l:'3M',v:c.perf_3m},{l:'6M',v:c.perf_6m},{l:'YTD',v:c.perf_ytd}]" :key="p.l">
+                    <div class="text-[10px] text-slate-400">{{ p.l }}</div>
+                    <div :class="intlPctClass(p.v)" class="font-semibold">{{ fmtSigned(p.v) }}%</div>
+                  </div>
+                </div>
+              </td>
+              <td class="py-3 px-4 text-center">
+                <a v-if="safeUrl(c.detail_url)" :href="safeUrl(c.detail_url)" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-blue-600">↗</a>
+              </td>
+            </tr>
+            <tr v-if="!filteredGlobal.length">
+              <td colspan="5" class="py-8 text-center text-slate-400 text-xs">目前尚無符合條件的企業市值資料。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 6. 台股新聞 -->
+    <section v-if="tab === 'news'">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+        <div class="flex items-center gap-2">
+          <h1 class="text-lg font-bold">📰 台股新聞</h1>
+          <span class="text-xs px-2 py-0.5 rounded-full bg-teal-100 text-teal-700">保存 15 天</span>
+          <span class="text-xs text-slate-400 hidden sm:inline">更新：{{ twNews.updated_at }}</span>
+        </div>
+        <div class="flex items-center gap-2 text-xs">
+          <button v-for="src in ['全部', '鉅亨網', 'TrendForce']" :key="src" @click="newsSource = src"
+            :class="newsSource === src ? 'bg-blue-600 text-white' : 'bg-white border border-slate-200 text-slate-600'"
+            class="px-3 py-1.5 rounded-lg font-medium">{{ src }}</button>
+          <button @click="loadAllData" :disabled="isLoading" class="bg-white border border-slate-200 text-slate-700 px-3 py-1.5 rounded-lg">
+            {{ isLoading ? '更新中...' : '↻ 重新整理' }}
+          </button>
+        </div>
+      </div>
+
+      <div v-if="newsStatusText(twNews)" class="mb-3 bg-amber-50 border border-amber-200 text-amber-800 rounded-lg px-3 py-2 text-xs">
+        {{ newsStatusText(twNews) }}
+      </div>
+
+      <div class="space-y-2">
+        <template v-for="n in filteredNews" :key="n.id">
+          <a v-if="safeUrl(n.url)" :href="safeUrl(n.url)" target="_blank" rel="noopener noreferrer"
+            class="block bg-white border border-slate-200 hover:border-blue-300 rounded-xl p-4 shadow-sm transition">
+            <div class="font-semibold text-sm text-slate-900 mb-1.5">🕒 {{ n.title }}</div>
+            <div class="text-xs text-slate-400">📰 {{ n.source }} · {{ n.published_str }}</div>
+          </a>
+          <div v-else class="block bg-white border border-slate-200 rounded-xl p-4 shadow-sm">
+            <div class="font-semibold text-sm text-slate-900 mb-1.5">🕒 {{ n.title }}</div>
+            <div class="text-xs text-slate-400">📰 {{ n.source }} · {{ n.published_str }}</div>
+          </div>
+        </template>
+        <div v-if="!filteredNews.length" class="bg-white border border-slate-200 rounded-xl p-8 text-center text-xs text-slate-400">
+          目前尚無台股新聞資料。
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. 網站說明 -->
+    <section v-if="tab === 'about'" class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm space-y-3 text-sm text-slate-600">
+      <h1 class="text-lg font-bold text-slate-900">📖 網站說明</h1>
+      <p>本網站為個人自用之台美股市場儀表板，完全採用免費開源架構建置：</p>
+      <ul class="list-disc pl-5 space-y-1">
+        <li><strong>前端託管</strong>：GitHub Pages / Cloudflare Pages（純靜態 HTML + Vue 3 + Tailwind CSS）。</li>
+        <li><strong>資料排程</strong>：GitHub Actions 定時執行 Python 腳本，自動抓取證交所與櫃買中心 OpenAPI、Yahoo Finance、鉅亨網與 TrendForce 資料並輸出至 <code>data/*.json</code>。</li>
+        <li><strong>資料時效</strong>：台股資料為證交所／櫃買中心收盤後公開資料，每個交易日 15:45 更新一次，並非即時盤中報價；頁面上的「資料日期」才是實際交易日。</li>
+        <li><strong>色碼慣例</strong>：台灣與日韓市場採紅漲綠跌；國際市場（美股排行、全球市值）採綠漲紅跌。</li>
+        <li><strong>本機更新</strong>：可於個人電腦執行 <code>python scripts/run_all.py --task all</code> 更新本機資料。</li>
+      </ul>
+      <p class="text-xs text-slate-400 pt-2">本網站內容僅供個人市場資訊整理與研究參考，不構成任何投資建議。</p>
+    </section>
+
+    <footer class="mt-8 text-center text-[11px] text-slate-400 pb-6">
+      本網站內容僅供市場資訊整理與研究參考，不構成任何投資建議、買賣推薦或報酬保證，投資人應自行判斷並承擔投資風險。
+    </footer>
+  </main>
+</div>
+
+<script>
+const { createApp } = Vue;
+
+createApp({
+  data() {
+    return {
+      tab: 'intraday',
+      mobileMenu: false,
+      isFileProtocol: window.location.protocol === 'file:',
+      isLoading: false,
+      timer: null,
+      searchQuery: '',
+      alertSort: 'default',
+      onlyVolSurge: false,
+      ahMarket: 'tw',
+      ahSubView: null,
+      hcWindow: '3m',
+      hcSearch: '',
+      globalSearch: '',
+      newsSource: '全部',
+      refreshMs: 300000,
+      navGroups: {
+        tw: [
+          { id: 'intraday', icon: '📡', label: '收盤強勢股' },
+          { id: 'after_hours', icon: '🌙', label: '盤後追蹤' },
+          { id: 'hot_clusters', icon: '🔥', label: '熱門族群' },
+        ],
+        intl: [
+          { id: 'us', icon: '📊', label: '美股排行' },
+          { id: 'global', icon: '🌐', label: '全球市值' },
+        ],
+        other: [
+          { id: 'news', icon: '📰', label: '台股新聞' },
+          { id: 'about', icon: '📖', label: '網站說明' },
+        ],
+      },
+      intraday: { updated_at: '-', data_as_of: null, coverage: [], coverage_note: '', stale_sections: [], indices: [], distribution: [], up_count: 0, down_count: 0, alerts: [] },
+      afterHours: { updated_at: '-', data_as_of: null, coverage: [], coverage_note: '', stale_sections: [], tw: [], jp: [], kr: [], watch_next_day: [], rs_rank: [] },
+      hotClusters: { updated_at: '-', fetch_status: {}, failed_sources: [], industry_stats: { '1w': [], '1m': [], '3m': [] }, top_stocks: [], items: [] },
+      usRank: { updated_at: '-', items: [] },
+      globalCap: { updated_at: '-', items: [] },
+      twNews: { updated_at: '-', fetch_status: {}, failed_sources: [], items: [] },
+    };
+  },
+  computed: {
+    upRatio() {
+      const up = Number(this.intraday.up_count) || 0;
+      const down = Number(this.intraday.down_count) || 0;
+      const total = up + down;
+      return total ? Math.round((up / total) * 100) : 50;
+    },
+    filteredAlerts() {
+      let list = [...(this.intraday.alerts || [])];
+      if (this.onlyVolSurge) list = list.filter(x => this.isVolSurge(x));
+      if (this.searchQuery.trim()) {
+        const q = this.searchQuery.trim().toLowerCase();
+        list = list.filter(x =>
+          String(x.code || '').toLowerCase().includes(q) ||
+          String(x.name || '').toLowerCase().includes(q)
+        );
+      }
+      if (this.alertSort === 'change_pct') list.sort((a, b) => (b.change_pct || 0) - (a.change_pct || 0));
+      else if (this.alertSort === 'volume') list.sort((a, b) => (b.volume || 0) - (a.volume || 0));
+      return list;
+    },
+    currentAfterHoursList() {
+      if (this.ahSubView === 'watch') return this.afterHours.watch_next_day || [];
+      if (this.ahSubView === 'rs') return this.afterHours.rs_rank || [];
+      return this.afterHours[this.ahMarket] || [];
+    },
+    filteredHotClusters() {
+      let list = this.hotClusters.items || [];
+      if (this.hcSearch.trim()) {
+        const q = this.hcSearch.trim().toLowerCase();
+        list = list.filter(x =>
+          String(x.title || '').toLowerCase().includes(q) ||
+          (x.industries || []).some(i => String(i).toLowerCase().includes(q)) ||
+          (x.lead_stocks || []).some(s => String(s).toLowerCase().includes(q))
+        );
+      }
+      return list;
+    },
+    filteredGlobal() {
+      let list = (this.globalCap.items || []).map((item, idx) => ({
+        ...item,
+        _rank: item.rank || (idx + 1),
+      }));
+      if (this.globalSearch.trim()) {
+        const q = this.globalSearch.trim().toLowerCase();
+        list = list.filter(x =>
+          String(x.name || '').toLowerCase().includes(q) ||
+          String(x.symbol || '').toLowerCase().includes(q)
+        );
+      }
+      return list;
+    },
+    filteredNews() {
+      let list = this.twNews.items || [];
+      if (this.newsSource !== '全部') list = list.filter(x => x.source === this.newsSource);
+      return list;
+    },
+  },
+  methods: {
+    isVolSurge(row) {
+      return Boolean(row && (row.vol_surge ?? row.buy_vol_surge));
+    },
+    safeUrl(url) {
+      if (typeof url !== 'string' || !url.trim()) return null;
+      try {
+        const parsed = new URL(url.trim());
+        return (parsed.protocol === 'https:' || parsed.protocol === 'http:') ? parsed.href : null;
+      } catch {
+        return null;
+      }
+    },
+    coverageText(obj) {
+      const c = (obj && Array.isArray(obj.coverage)) ? obj.coverage : [];
+      if (c.length) return c.join('＋');
+      return (obj && obj.updated_at && obj.updated_at !== '-') ? '上市' : '-';
+    },
+    staleText(obj) {
+      if (!obj || !obj.updated_at || obj.updated_at === '-') return '';
+      const parts = [];
+      const st = Array.isArray(obj.stale_sections) ? obj.stale_sections : [];
+      if (st.length) parts.push('部分項目本次抓取失敗，沿用上次結果或暫缺：' + st.join('、') + '。');
+      if (obj.coverage_note) {
+        parts.push(obj.coverage_note);
+      } else {
+        const c = Array.isArray(obj.coverage) ? obj.coverage : [];
+        if (c.length === 1 && c[0] === '上市') parts.push('本次僅含上市股票（上櫃資料未取得）。');
+      }
+      return parts.join(' ');
+    },
+    newsStatusText(obj) {
+      if (!obj || !obj.updated_at || obj.updated_at === '-') return '';
+      const failed = Array.isArray(obj.failed_sources) ? obj.failed_sources : [];
+      if (failed.length) {
+        return '本次部分新聞來源未成功更新：' + failed.join('、') + '（其餘來源已正常更新）。';
+      }
+      const fs = obj.fetch_status;
+      if (fs && typeof fs === 'object') {
+        const zero = Object.entries(fs).filter(([, cnt]) => Number(cnt) === 0).map(([k]) => k);
+        if (zero.length) return '本次以下新聞來源未取得新資料：' + zero.join('、') + '。';
+      }
+      return '';
+    },
+    safeFavicon(domain) {
+      if (typeof domain !== 'string' || !/^[a-zA-Z0-9.-]+$/.test(domain.trim())) return null;
+      return 'https://www.google.com/s2/favicons?domain=' + encodeURIComponent(domain.trim()) + '&sz=64';
+    },
+    fmtNum(val, digits = 2) {
+      const n = Number(val);
+      return Number.isFinite(n) ? n.toFixed(digits) : '-';
+    },
+    fmtSigned(val, digits = 2) {
+      const n = Number(val);
+      if (!Number.isFinite(n)) return '-';
+      return (n >= 0 ? '+' : '') + n.toFixed(digits);
+    },
+    fmtLocale(val) {
+      const n = Number(val);
+      return Number.isFinite(n) ? n.toLocaleString() : '-';
+    },
+    switchTab(id) {
+      this.tab = id;
+      this.mobileMenu = false;
+    },
+    pctClass(v) {
+      const n = Number(v);
+      if (!Number.isFinite(n) || n === 0) return 'tw-flat';
+      return n > 0 ? 'tw-up' : 'tw-down';
+    },
+    intlPctClass(v) {
+      const n = Number(v);
+      if (!Number.isFinite(n) || n === 0) return 'intl-flat';
+      return n > 0 ? 'intl-up' : 'intl-down';
+    },
+    formatCap(val) {
+      const n = Number(val);
+      if (!Number.isFinite(n)) return '-';
+      if (n >= 1e12) return '$' + (n / 1e12).toFixed(3) + ' T';
+      if (n >= 1e9) return '$' + (n / 1e9).toFixed(2) + ' B';
+      return '$' + n.toLocaleString();
+    },
+    async fetchJson(file, targetKey) {
+      try {
+        const res = await fetch(`./data/${file}?t=${Date.now()}`, { cache: 'no-store' });
+        if (res.ok) {
+          const data = await res.json();
+          if (data && typeof data === 'object') this[targetKey] = data;
+        }
+      } catch (e) {
+        console.warn('Load failed:', file, e);
+      }
+    },
+    async loadAllData() {
+      if (this.isLoading) return;
+      this.isLoading = true;
+      try {
+        await Promise.all([
+          this.fetchJson('tw_intraday.json', 'intraday'),
+          this.fetchJson('after_hours.json', 'afterHours'),
+          this.fetchJson('hot_clusters.json', 'hotClusters'),
+          this.fetchJson('us_rank.json', 'usRank'),
+          this.fetchJson('global_cap.json', 'globalCap'),
+          this.fetchJson('tw_news.json', 'twNews'),
+        ]);
+      } finally {
+        this.isLoading = false;
+      }
+    },
+  },
+  mounted() {
+    this.loadAllData();
+    this.timer = setInterval(() => {
+      if (!document.hidden) this.loadAllData();
+    }, this.refreshMs);
+  },
+  beforeUnmount() {
+    if (this.timer) clearInterval(this.timer);
+  },
+}).mount('#app');
+</script>
+</body>
+</html>

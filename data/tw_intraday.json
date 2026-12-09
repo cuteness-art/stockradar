@@ -1,0 +1,68 @@
+{
+  "updated_at": "-",
+  "data_as_of": null,
+  "coverage": [],
+  "coverage_note": "",
+  "stale_sections": [],
+  "indices": [],
+  "distribution": [
+    {
+      "label": ">5%",
+      "count": 0,
+      "type": "up"
+    },
+    {
+      "label": "3~5%",
+      "count": 0,
+      "type": "up"
+    },
+    {
+      "label": "2~3%",
+      "count": 0,
+      "type": "up"
+    },
+    {
+      "label": "1~2%",
+      "count": 0,
+      "type": "up"
+    },
+    {
+      "label": "0~1%",
+      "count": 0,
+      "type": "up"
+    },
+    {
+      "label": "0%",
+      "count": 0,
+      "type": "flat"
+    },
+    {
+      "label": "0~-1%",
+      "count": 0,
+      "type": "down"
+    },
+    {
+      "label": "-1~-2%",
+      "count": 0,
+      "type": "down"
+    },
+    {
+      "label": "-2~-3%",
+      "count": 0,
+      "type": "down"
+    },
+    {
+      "label": "-3~-5%",
+      "count": 0,
+      "type": "down"
+    },
+    {
+      "label": "<-5%",
+      "count": 0,
+      "type": "down"
+    }
+  ],
+  "up_count": 0,
+  "down_count": 0,
+  "alerts": []
+}

@@ -1,0 +1,86 @@
+name: Update StockRadar Data
+
+on:
+  workflow_dispatch:
+    inputs:
+      task:
+        description: "選擇要執行的資料抓取任務"
+        required: true
+        default: "all"
+        type: choice
+        options:
+          - all
+          - tw
+          - us_global
+          - news
+  schedule:
+    # 1. 每日早上 07:00 (UTC 23:00) 更新全球市值與美股排行
+    - cron: "0 23 * * *"
+    # 2. 週一至週五 15:45 (UTC 07:45) 更新台日韓盤後追蹤（錯開新聞排程，並留時間給櫃買中心更新）
+    - cron: "45 7 * * 1-5"
+    # 3. 每 30 分鐘更新台股新聞與熱門族群（台股盤中與新聞時段 08:00~22:00 CST = 00:00~14:00 UTC）
+    - cron: "*/30 0-14 * * 1-5"
+
+# 預設移除所有權限，僅在需要的 job 中最小化授權
+permissions: {}
+
+# 避免手動與排程重疊執行造成 git push 衝突
+concurrency:
+  group: update-stockradar-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run data scripts
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          EVENT_SCHEDULE: ${{ github.event.schedule }}
+          INPUT_TASK: ${{ github.event.inputs.task }}
+        run: |
+          set -euo pipefail
+          if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
+            case "$INPUT_TASK" in
+              all|tw|us_global|news) TASK="$INPUT_TASK" ;;
+              *) echo "Invalid task: $INPUT_TASK" >&2; exit 1 ;;
+            esac
+          elif [ "$EVENT_SCHEDULE" = "0 23 * * *" ]; then
+            TASK="us_global"
+          elif [ "$EVENT_SCHEDULE" = "45 7 * * 1-5" ]; then
+            TASK="tw"
+          else
+            TASK="news"
+          fi
+          python scripts/run_all.py --task "$TASK"
+
+      # 即使上一步失敗（有任務出錯）也提交已成功更新的檔案；整體 job 仍會顯示失敗
+      - name: Commit and push updated JSON data
+        if: ${{ !cancelled() }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- data/
+          if git diff --staged --quiet; then
+            echo "No data changes to commit."
+          else
+            git commit -m "chore(data): auto-update market data"
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME:-main}"
+            git push
+          fi
