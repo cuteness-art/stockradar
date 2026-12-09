@@ -1,12 +1,659 @@
 {
-  "updated_at": "-",
-  "data_as_of": null,
-  "coverage": [],
-  "coverage_note": "",
+  "updated_at": "2026/12/09 19:16:51",
+  "data_as_of": "2026/12/08",
+  "coverage": [
+    "上市"
+  ],
+  "coverage_note": "上櫃資料日期（2026/12/09）與上市（2026/12/08）不同，已略過上櫃以避免混日。",
   "stale_sections": [],
-  "tw": [],
-  "jp": [],
-  "kr": [],
-  "watch_next_day": [],
-  "rs_rank": []
+  "tw": [
+    {
+      "code": "2330",
+      "name": "台積電",
+      "market": "上市",
+      "price": 2130.0,
+      "change": -10.0,
+      "change_pct": -0.47,
+      "turnover_yi": 832.9,
+      "volume_lots": 39129
+    },
+    {
+      "code": "2454",
+      "name": "聯發科",
+      "market": "上市",
+      "price": 3775.0,
+      "change": 50.0,
+      "change_pct": 1.34,
+      "turnover_yi": 326.4,
+      "volume_lots": 8641
+    },
+    {
+      "code": "3037",
+      "name": "欣興",
+      "market": "上市",
+      "price": 677.0,
+      "change": -33.0,
+      "change_pct": -4.65,
+      "turnover_yi": 217.9,
+      "volume_lots": 32307
+    },
+    {
+      "code": "2383",
+      "name": "台光電",
+      "market": "上市",
+      "price": 3980.0,
+      "change": -45.0,
+      "change_pct": -1.12,
+      "turnover_yi": 184.7,
+      "volume_lots": 4613
+    },
+    {
+      "code": "2308",
+      "name": "台達電",
+      "market": "上市",
+      "price": 1075.0,
+      "change": -5.0,
+      "change_pct": -0.46,
+      "turnover_yi": 164.1,
+      "volume_lots": 15580
+    },
+    {
+      "code": "3661",
+      "name": "世芯-KY",
+      "market": "上市",
+      "price": 4150.0,
+      "change": 65.0,
+      "change_pct": 1.59,
+      "turnover_yi": 154.2,
+      "volume_lots": 3763
+    },
+    {
+      "code": "1303",
+      "name": "南亞",
+      "market": "上市",
+      "price": 233.5,
+      "change": -3.5,
+      "change_pct": -1.48,
+      "turnover_yi": 148.0,
+      "volume_lots": 62533
+    },
+    {
+      "code": "3443",
+      "name": "創意",
+      "market": "上市",
+      "price": 6390.0,
+      "change": -70.0,
+      "change_pct": -1.08,
+      "turnover_yi": 145.3,
+      "volume_lots": 2254
+    },
+    {
+      "code": "2327",
+      "name": "國巨*",
+      "market": "上市",
+      "price": 358.0,
+      "change": -2.5,
+      "change_pct": -0.69,
+      "turnover_yi": 141.6,
+      "volume_lots": 39063
+    },
+    {
+      "code": "2408",
+      "name": "南亞科",
+      "market": "上市",
+      "price": 328.5,
+      "change": -5.5,
+      "change_pct": -1.65,
+      "turnover_yi": 113.9,
+      "volume_lots": 34756
+    },
+    {
+      "code": "3189",
+      "name": "景碩",
+      "market": "上市",
+      "price": 500.0,
+      "change": -20.0,
+      "change_pct": -3.85,
+      "turnover_yi": 113.7,
+      "volume_lots": 23027
+    },
+    {
+      "code": "0050",
+      "name": "元大台灣50",
+      "market": "上市",
+      "price": 91.3,
+      "change": -0.35,
+      "change_pct": -0.38,
+      "turnover_yi": 113.5,
+      "volume_lots": 124681
+    },
+    {
+      "code": "2368",
+      "name": "金像電",
+      "market": "上市",
+      "price": 787.0,
+      "change": 5.0,
+      "change_pct": 0.64,
+      "turnover_yi": 99.3,
+      "volume_lots": 12722
+    },
+    {
+      "code": "00631L",
+      "name": "元大台灣50正2",
+      "market": "上市",
+      "price": 24.68,
+      "change": -0.02,
+      "change_pct": -0.08,
+      "turnover_yi": 90.0,
+      "volume_lots": 366340
+    },
+    {
+      "code": "3711",
+      "name": "日月光投控",
+      "market": "上市",
+      "price": 538.0,
+      "change": -4.0,
+      "change_pct": -0.74,
+      "turnover_yi": 88.8,
+      "volume_lots": 16687
+    },
+    {
+      "code": "3017",
+      "name": "奇鋐",
+      "market": "上市",
+      "price": 2615.0,
+      "change": 45.0,
+      "change_pct": 1.75,
+      "turnover_yi": 88.0,
+      "volume_lots": 3408
+    },
+    {
+      "code": "8046",
+      "name": "南電",
+      "market": "上市",
+      "price": 663.0,
+      "change": -12.0,
+      "change_pct": -1.78,
+      "turnover_yi": 77.2,
+      "volume_lots": 11724
+    },
+    {
+      "code": "2355",
+      "name": "敬鵬",
+      "market": "上市",
+      "price": 67.6,
+      "change": 0.6,
+      "change_pct": 0.9,
+      "turnover_yi": 76.7,
+      "volume_lots": 112354
+    },
+    {
+      "code": "2344",
+      "name": "華邦電",
+      "market": "上市",
+      "price": 111.0,
+      "change": -5.0,
+      "change_pct": -4.31,
+      "turnover_yi": 76.1,
+      "volume_lots": 68789
+    },
+    {
+      "code": "3665",
+      "name": "貿聯-KY",
+      "market": "上市",
+      "price": 1440.0,
+      "change": -60.0,
+      "change_pct": -4.0,
+      "turnover_yi": 74.0,
+      "volume_lots": 5164
+    }
+  ],
+  "jp": [
+    {
+      "code": "6857",
+      "name": "Advantest 愛德萬",
+      "market": "東證",
+      "price": 26760.0,
+      "change_pct": -4.55,
+      "turnover_yi": 4602.0,
+      "turnover_unit": "億日圓",
+      "volume_lots": 17197300
+    },
+    {
+      "code": "9984",
+      "name": "SoftBank 軟銀集團",
+      "market": "東證",
+      "price": 3300.0,
+      "change_pct": -1.84,
+      "turnover_yi": 2552.8,
+      "turnover_unit": "億日圓",
+      "volume_lots": 77357600
+    },
+    {
+      "code": "8035",
+      "name": "Tokyo Electron 東京威力",
+      "market": "東證",
+      "price": 8078.0,
+      "change_pct": -8.03,
+      "turnover_yi": 1981.0,
+      "turnover_unit": "億日圓",
+      "volume_lots": 24523000
+    },
+    {
+      "code": "8306",
+      "name": "MUFG 三菱日聯",
+      "market": "東證",
+      "price": 3167.0,
+      "change_pct": -2.76,
+      "turnover_yi": 984.1,
+      "turnover_unit": "億日圓",
+      "volume_lots": 31072900
+    },
+    {
+      "code": "9983",
+      "name": "Fast Retailing 迅銷",
+      "market": "東證",
+      "price": 78810.0,
+      "change_pct": 0.65,
+      "turnover_yi": 622.8,
+      "turnover_unit": "億日圓",
+      "volume_lots": 790300
+    },
+    {
+      "code": "6758",
+      "name": "Sony 索尼",
+      "market": "東證",
+      "price": 4200.0,
+      "change_pct": 0.33,
+      "turnover_yi": 606.7,
+      "turnover_unit": "億日圓",
+      "volume_lots": 14444800
+    },
+    {
+      "code": "7203",
+      "name": "Toyota 豐田汽車",
+      "market": "東證",
+      "price": 3368.0,
+      "change_pct": -1.49,
+      "turnover_yi": 502.2,
+      "turnover_unit": "億日圓",
+      "volume_lots": 14909900
+    },
+    {
+      "code": "7011",
+      "name": "三菱重工",
+      "market": "東證",
+      "price": 3031.0,
+      "change_pct": 0.8,
+      "turnover_yi": 467.0,
+      "turnover_unit": "億日圓",
+      "volume_lots": 15407300
+    }
+  ],
+  "kr": [
+    {
+      "code": "000660",
+      "name": "SK Hynix SK海力士",
+      "market": "韓股",
+      "price": 1229000.0,
+      "change_pct": -3.23,
+      "turnover_yi": 28366.8,
+      "turnover_unit": "億韓元",
+      "volume_lots": 2308121
+    },
+    {
+      "code": "005930",
+      "name": "Samsung 三星電子",
+      "market": "韓股",
+      "price": 182400.0,
+      "change_pct": -2.46,
+      "turnover_yi": 23310.1,
+      "turnover_unit": "億韓元",
+      "volume_lots": 12779682
+    },
+    {
+      "code": "005380",
+      "name": "Hyundai 現代汽車",
+      "market": "韓股",
+      "price": 274500.0,
+      "change_pct": 1.48,
+      "turnover_yi": 1729.3,
+      "turnover_unit": "億韓元",
+      "volume_lots": 629975
+    },
+    {
+      "code": "373220",
+      "name": "LG Energy Solution",
+      "market": "韓股",
+      "price": 332500.0,
+      "change_pct": 1.99,
+      "turnover_yi": 1094.6,
+      "turnover_unit": "億韓元",
+      "volume_lots": 329194
+    },
+    {
+      "code": "068270",
+      "name": "Celltrion",
+      "market": "韓股",
+      "price": 222000.0,
+      "change_pct": 1.14,
+      "turnover_yi": 811.7,
+      "turnover_unit": "億韓元",
+      "volume_lots": 365616
+    },
+    {
+      "code": "035420",
+      "name": "NAVER",
+      "market": "韓股",
+      "price": 163700.0,
+      "change_pct": 0.49,
+      "turnover_yi": 716.4,
+      "turnover_unit": "億韓元",
+      "volume_lots": 437639
+    }
+  ],
+  "watch_next_day": [
+    {
+      "code": "3008",
+      "name": "大立光",
+      "market": "上市",
+      "price": 4230.0,
+      "change": 125.0,
+      "change_pct": 3.05,
+      "turnover_yi": 57.5,
+      "volume_lots": 1370
+    },
+    {
+      "code": "2345",
+      "name": "智邦",
+      "market": "上市",
+      "price": 1510.0,
+      "change": 55.0,
+      "change_pct": 3.78,
+      "turnover_yi": 55.0,
+      "volume_lots": 3685
+    },
+    {
+      "code": "6669",
+      "name": "緯穎",
+      "market": "上市",
+      "price": 1505.0,
+      "change": 65.0,
+      "change_pct": 4.51,
+      "turnover_yi": 53.7,
+      "volume_lots": 3618
+    },
+    {
+      "code": "6446",
+      "name": "藥華藥",
+      "market": "上市",
+      "price": 1315.0,
+      "change": 75.0,
+      "change_pct": 6.05,
+      "turnover_yi": 43.0,
+      "volume_lots": 3301
+    },
+    {
+      "code": "2455",
+      "name": "全新",
+      "market": "上市",
+      "price": 332.5,
+      "change": 19.0,
+      "change_pct": 6.06,
+      "turnover_yi": 33.3,
+      "volume_lots": 10226
+    },
+    {
+      "code": "3653",
+      "name": "健策",
+      "market": "上市",
+      "price": 4880.0,
+      "change": 290.0,
+      "change_pct": 6.32,
+      "turnover_yi": 32.6,
+      "volume_lots": 711
+    },
+    {
+      "code": "3481",
+      "name": "群創",
+      "market": "上市",
+      "price": 34.05,
+      "change": 1.15,
+      "change_pct": 3.5,
+      "turnover_yi": 27.3,
+      "volume_lots": 80697
+    },
+    {
+      "code": "4916",
+      "name": "事欣科",
+      "market": "上市",
+      "price": 107.5,
+      "change": 4.5,
+      "change_pct": 4.37,
+      "turnover_yi": 26.6,
+      "volume_lots": 24924
+    },
+    {
+      "code": "2313",
+      "name": "華通",
+      "market": "上市",
+      "price": 224.0,
+      "change": 7.0,
+      "change_pct": 3.23,
+      "turnover_yi": 26.5,
+      "volume_lots": 12070
+    },
+    {
+      "code": "2379",
+      "name": "瑞昱",
+      "market": "上市",
+      "price": 724.0,
+      "change": 32.0,
+      "change_pct": 4.62,
+      "turnover_yi": 25.3,
+      "volume_lots": 3525
+    },
+    {
+      "code": "2395",
+      "name": "研華",
+      "market": "上市",
+      "price": 654.0,
+      "change": 49.0,
+      "change_pct": 8.1,
+      "turnover_yi": 24.2,
+      "volume_lots": 3751
+    },
+    {
+      "code": "6770",
+      "name": "力積電",
+      "market": "上市",
+      "price": 51.2,
+      "change": 1.65,
+      "change_pct": 3.33,
+      "turnover_yi": 21.9,
+      "volume_lots": 43648
+    },
+    {
+      "code": "1476",
+      "name": "儒鴻",
+      "market": "上市",
+      "price": 401.5,
+      "change": 36.5,
+      "change_pct": 10.0,
+      "turnover_yi": 16.8,
+      "volume_lots": 4261
+    },
+    {
+      "code": "4576",
+      "name": "大銀微系統",
+      "market": "上市",
+      "price": 232.5,
+      "change": 8.0,
+      "change_pct": 3.56,
+      "turnover_yi": 14.4,
+      "volume_lots": 6373
+    },
+    {
+      "code": "3450",
+      "name": "聯鈞",
+      "market": "上市",
+      "price": 290.0,
+      "change": 9.0,
+      "change_pct": 3.2,
+      "turnover_yi": 14.0,
+      "volume_lots": 4915
+    }
+  ],
+  "rs_rank": [
+    {
+      "code": "1476",
+      "name": "儒鴻",
+      "market": "上市",
+      "price": 401.5,
+      "change": 36.5,
+      "change_pct": 10.0,
+      "turnover_yi": 16.8,
+      "volume_lots": 4261
+    },
+    {
+      "code": "6919",
+      "name": "康霈*",
+      "market": "上市",
+      "price": 75.9,
+      "change": 6.9,
+      "change_pct": 10.0,
+      "turnover_yi": 8.6,
+      "volume_lots": 11600
+    },
+    {
+      "code": "3701",
+      "name": "大眾控",
+      "market": "上市",
+      "price": 64.1,
+      "change": 5.8,
+      "change_pct": 9.95,
+      "turnover_yi": 8.4,
+      "volume_lots": 13623
+    },
+    {
+      "code": "6691",
+      "name": "洋基工程",
+      "market": "上市",
+      "price": 588.0,
+      "change": 53.0,
+      "change_pct": 9.91,
+      "turnover_yi": 5.7,
+      "volume_lots": 988
+    },
+    {
+      "code": "1477",
+      "name": "聚陽",
+      "market": "上市",
+      "price": 274.0,
+      "change": 24.5,
+      "change_pct": 9.82,
+      "turnover_yi": 10.7,
+      "volume_lots": 3991
+    },
+    {
+      "code": "2395",
+      "name": "研華",
+      "market": "上市",
+      "price": 654.0,
+      "change": 49.0,
+      "change_pct": 8.1,
+      "turnover_yi": 24.2,
+      "volume_lots": 3751
+    },
+    {
+      "code": "2359",
+      "name": "所羅門",
+      "market": "上市",
+      "price": 95.3,
+      "change": 6.9,
+      "change_pct": 7.81,
+      "turnover_yi": 5.9,
+      "volume_lots": 6251
+    },
+    {
+      "code": "2377",
+      "name": "微星",
+      "market": "上市",
+      "price": 130.5,
+      "change": 8.0,
+      "change_pct": 6.53,
+      "turnover_yi": 6.9,
+      "volume_lots": 5361
+    },
+    {
+      "code": "3653",
+      "name": "健策",
+      "market": "上市",
+      "price": 4880.0,
+      "change": 290.0,
+      "change_pct": 6.32,
+      "turnover_yi": 32.6,
+      "volume_lots": 711
+    },
+    {
+      "code": "2484",
+      "name": "希華",
+      "market": "上市",
+      "price": 59.7,
+      "change": 3.5,
+      "change_pct": 6.23,
+      "turnover_yi": 5.7,
+      "volume_lots": 9576
+    },
+    {
+      "code": "2455",
+      "name": "全新",
+      "market": "上市",
+      "price": 332.5,
+      "change": 19.0,
+      "change_pct": 6.06,
+      "turnover_yi": 33.3,
+      "volume_lots": 10226
+    },
+    {
+      "code": "6446",
+      "name": "藥華藥",
+      "market": "上市",
+      "price": 1315.0,
+      "change": 75.0,
+      "change_pct": 6.05,
+      "turnover_yi": 43.0,
+      "volume_lots": 3301
+    },
+    {
+      "code": "2465",
+      "name": "麗臺",
+      "market": "上市",
+      "price": 123.0,
+      "change": 6.5,
+      "change_pct": 5.58,
+      "turnover_yi": 6.4,
+      "volume_lots": 5461
+    },
+    {
+      "code": "2413",
+      "name": "環科",
+      "market": "上市",
+      "price": 58.0,
+      "change": 3.0,
+      "change_pct": 5.45,
+      "turnover_yi": 9.4,
+      "volume_lots": 16521
+    },
+    {
+      "code": "7799",
+      "name": "禾榮科",
+      "market": "上市",
+      "price": 477.0,
+      "change": 21.5,
+      "change_pct": 4.72,
+      "turnover_yi": 7.6,
+      "volume_lots": 1574
+    }
+  ]
 }

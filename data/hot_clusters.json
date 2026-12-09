@@ -1,7 +1,12 @@
 {
-  "updated_at": "-",
-  "fetch_status": {},
-  "failed_sources": [],
+  "updated_at": "2026/12/09 19:17:02",
+  "fetch_status": {
+    "鉅亨網": 30,
+    "TrendForce": 0
+  },
+  "failed_sources": [
+    "TrendForce"
+  ],
   "industry_stats": {
     "1w": [],
     "1m": [],

@@ -1,7 +1,253 @@
 {
-  "updated_at": "-",
+  "updated_at": "2026/12/09 19:17:02",
   "retention_days": 15,
-  "fetch_status": {},
-  "failed_sources": [],
-  "items": []
+  "fetch_status": {
+    "鉅亨網": 30,
+    "TrendForce": 0
+  },
+  "failed_sources": [
+    "TrendForce"
+  ],
+  "items": [
+    {
+      "id": "cnyes_6686453",
+      "title": "汎瑋受惠AI伺服器與機器人新單放量 前11月營收創近4年新高",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6686453",
+      "published_ts": 1796814716,
+      "published_str": "2026/12/09 19:11:56"
+    },
+    {
+      "id": "cnyes_6685937",
+      "title": "彰銀前11月獲利破200億元創歷史新高 每股賺1.7元",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6685937",
+      "published_ts": 1796813660,
+      "published_str": "2026/12/09 18:54:20"
+    },
+    {
+      "id": "cnyes_6676788",
+      "title": "喬山前11月營收513億元年增逾1成 旺季加成全年營收戰新高",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6676788",
+      "published_ts": 1796812564,
+      "published_str": "2026/12/09 18:36:04"
+    },
+    {
+      "id": "cnyes_6686406",
+      "title": "營收速報  - 錸寶(8104)11月營收2.87億元年增率高達51.37％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6686406",
+      "published_ts": 1796811796,
+      "published_str": "2026/12/09 18:23:16"
+    },
+    {
+      "id": "cnyes_6686405",
+      "title": "營收速報  - 佑華(8024)11月營收2,597萬元年增率高達160.38％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6686405",
+      "published_ts": 1796811795,
+      "published_str": "2026/12/09 18:23:15"
+    },
+    {
+      "id": "cnyes_6686404",
+      "title": "營收速報  - 神數(7821)11月營收11.00億元年增率高達52.67％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6686404",
+      "published_ts": 1796811791,
+      "published_str": "2026/12/09 18:23:11"
+    },
+    {
+      "id": "cnyes_6686403",
+      "title": "營收速報  - 艾瑪斯-KY(6933)11月營收14.91億元年增率高達179.89％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6686403",
+      "published_ts": 1796811789,
+      "published_str": "2026/12/09 18:23:09"
+    },
+    {
+      "id": "cnyes_6686402",
+      "title": "營收速報  - 朋億(6613)11月營收24.11億元年增率高達170.71％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6686402",
+      "published_ts": 1796811786,
+      "published_str": "2026/12/09 18:23:06"
+    },
+    {
+      "id": "cnyes_6686401",
+      "title": "營收速報  - 保瑞(6472)11月營收20.72億元年增率高達38.05％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6686401",
+      "published_ts": 1796811786,
+      "published_str": "2026/12/09 18:23:06"
+    },
+    {
+      "id": "cnyes_6686400",
+      "title": "營收速報  - 高僑(6234)11月營收1.23億元年增率高達135.14％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6686400",
+      "published_ts": 1796811785,
+      "published_str": "2026/12/09 18:23:05"
+    },
+    {
+      "id": "cnyes_6686399",
+      "title": "營收速報  - 昱泉(6169)11月營收252萬元年增率高達769.31％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6686399",
+      "published_ts": 1796811783,
+      "published_str": "2026/12/09 18:23:03"
+    },
+    {
+      "id": "cnyes_6686398",
+      "title": "營收速報  - 遠雄港(5607)11月營收5.26億元年增率高達41.74％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6686398",
+      "published_ts": 1796811782,
+      "published_str": "2026/12/09 18:23:02"
+    },
+    {
+      "id": "cnyes_6686397",
+      "title": "營收速報  - 聰泰(5474)11月營收2.09億元年增率高達115.38％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6686397",
+      "published_ts": 1796811781,
+      "published_str": "2026/12/09 18:23:01"
+    },
+    {
+      "id": "cnyes_6686396",
+      "title": "營收速報  - 富驊(5465)11月營收5.04億元年增率高達33.27％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6686396",
+      "published_ts": 1796811780,
+      "published_str": "2026/12/09 18:23:00"
+    },
+    {
+      "id": "cnyes_6686395",
+      "title": "營收速報  - 建榮(5340)11月營收3.32億元年增率高達63.79％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6686395",
+      "published_ts": 1796811779,
+      "published_str": "2026/12/09 18:22:59"
+    },
+    {
+      "id": "cnyes_6686394",
+      "title": "營收速報  - 榮科(4989)11月營收3.29億元年增率高達43.56％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6686394",
+      "published_ts": 1796811777,
+      "published_str": "2026/12/09 18:22:57"
+    },
+    {
+      "id": "cnyes_6686393",
+      "title": "營收速報  - 華星光(4979)11月營收5.72億元年增率高達37.88％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6686393",
+      "published_ts": 1796811776,
+      "published_str": "2026/12/09 18:22:56"
+    },
+    {
+      "id": "cnyes_6686392",
+      "title": "營收速報  - 穎漢(4562)11月營收5,925萬元年增率高達73.45％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6686392",
+      "published_ts": 1796811775,
+      "published_str": "2026/12/09 18:22:55"
+    },
+    {
+      "id": "cnyes_6686391",
+      "title": "營收速報  - 晟德(4123)11月營收1.55億元年增率高達34.64％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6686391",
+      "published_ts": 1796811773,
+      "published_str": "2026/12/09 18:22:53"
+    },
+    {
+      "id": "cnyes_6686390",
+      "title": "營收速報  - 聯上(4113)11月營收3.13億元年增率高達381936.59％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6686390",
+      "published_ts": 1796811772,
+      "published_str": "2026/12/09 18:22:52"
+    },
+    {
+      "id": "cnyes_6686389",
+      "title": "營收速報  - 台航(2617)11月營收4.89億元年增率高達31.64％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6686389",
+      "published_ts": 1796811768,
+      "published_str": "2026/12/09 18:22:48"
+    },
+    {
+      "id": "cnyes_6686388",
+      "title": "營收速報  - 萬海(2615)11月營收231.32億元年增率高達113.09％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6686388",
+      "published_ts": 1796811768,
+      "published_str": "2026/12/09 18:22:48"
+    },
+    {
+      "id": "cnyes_6686387",
+      "title": "營收速報  - 國揚(2505)11月營收1.72億元年增率高達144.04％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6686387",
+      "published_ts": 1796811767,
+      "published_str": "2026/12/09 18:22:47"
+    },
+    {
+      "id": "cnyes_6686386",
+      "title": "營收速報  - 瑞軒(2489)11月營收28.48億元年增率高達48.47％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6686386",
+      "published_ts": 1796811766,
+      "published_str": "2026/12/09 18:22:46"
+    },
+    {
+      "id": "cnyes_6686385",
+      "title": "營收速報  - 順德(2351)11月營收14.41億元年增率高達64.07％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6686385",
+      "published_ts": 1796811765,
+      "published_str": "2026/12/09 18:22:45"
+    },
+    {
+      "id": "cnyes_6686384",
+      "title": "營收速報  - 楠梓電(2316)11月營收5.78億元年增率高達50.81％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6686384",
+      "published_ts": 1796811763,
+      "published_str": "2026/12/09 18:22:43"
+    },
+    {
+      "id": "cnyes_6686383",
+      "title": "營收速報  - 高興昌(2008)11月營收1.66億元年增率高達63.38％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6686383",
+      "published_ts": 1796811760,
+      "published_str": "2026/12/09 18:22:40"
+    },
+    {
+      "id": "cnyes_6686382",
+      "title": "營收速報  - 偉全(1465)11月營收2,864萬元年增率高達59.27％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6686382",
+      "published_ts": 1796811758,
+      "published_str": "2026/12/09 18:22:38"
+    },
+    {
+      "id": "cnyes_6686381",
+      "title": "營收速報  - 利華(1423)11月營收933萬元年增率高達106.1％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6686381",
+      "published_ts": 1796811756,
+      "published_str": "2026/12/09 18:22:36"
+    },
+    {
+      "id": "cnyes_6686380",
+      "title": "營收速報  - 宏洲(1413)11月營收2.18億元年增率高達41.87％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6686380",
+      "published_ts": 1796811755,
+      "published_str": "2026/12/09 18:22:35"
+    }
+  ]
 }
