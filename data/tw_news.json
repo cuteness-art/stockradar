@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/10 09:42:05",
+  "updated_at": "2026/12/10 11:22:47",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,62 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6687630",
+      "title": "〈焦點股〉00981A強彈稱霸主動式ETF、狠甩正2 除息倒數掀搶息潮",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6687630",
+      "published_ts": 1796872076,
+      "published_str": "2026/12/10 11:07:56"
+    },
+    {
+      "id": "cnyes_6687856",
+      "title": "國產11月營收18.17億元月增2% 掌握全台逾5成科技建廠商機",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6687856",
+      "published_ts": 1796871952,
+      "published_str": "2026/12/10 11:05:52"
+    },
+    {
+      "id": "cnyes_6687861",
+      "title": "〈房產〉黑色11月利空罩頂  市調：北台灣新建案全年推案量可能跌破兆元",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6687861",
+      "published_ts": 1796870891,
+      "published_str": "2026/12/10 10:48:11"
+    },
+    {
+      "id": "cnyes_6684028",
+      "title": "〈焦點股〉勤誠出貨回穩11月營收25億元創同期高 走揚收復5日線",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6684028",
+      "published_ts": 1796870300,
+      "published_str": "2026/12/10 10:38:20"
+    },
+    {
+      "id": "cnyes_6687825",
+      "title": "鉅亨速報 - Factset 最新調查：環宇-KY(4991-TW)目標價調升至545元，幅度約11.22%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6687825",
+      "published_ts": 1796868622,
+      "published_str": "2026/12/10 10:10:22"
+    },
+    {
+      "id": "cnyes_6687796",
+      "title": "〈房產〉高雄台積電熱區小宅交易受寵  楠梓區買氣強占比逆勢衝破7成",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6687796",
+      "published_ts": 1796867920,
+      "published_str": "2026/12/10 09:58:40"
+    },
+    {
+      "id": "cnyes_6687785",
+      "title": "〈台股開盤〉輝達壓線交財報、台積電秒填息 一度漲逾900點遇月線反壓震盪",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6687785",
+      "published_ts": 1796867371,
+      "published_str": "2026/12/10 09:49:31"
+    },
     {
       "id": "cnyes_6687773",
       "title": "快訊／台股早盤大漲逾700點聯發科漲4.4%",
