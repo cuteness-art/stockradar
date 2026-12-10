@@ -285,17 +285,21 @@
       </div>
     </section>
 
-    <!-- 3. 熱門族群 -->
+    <!-- 3. 熱門族群（富聯網《熱門族群》專區） -->
     <section v-if="tab === 'hot_clusters'">
       <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
-        <div class="flex items-center gap-2">
+        <div class="flex flex-wrap items-center gap-2">
           <h1 class="text-lg font-bold">🔥 熱門族群</h1>
+          <span class="text-xs px-2 py-0.5 rounded-full bg-rose-100 text-rose-700 font-semibold">富聯網《熱門族群》</span>
           <span class="text-xs px-2 py-0.5 rounded-full bg-amber-100 text-amber-700">永久保存</span>
           <span class="text-xs text-slate-400 hidden sm:inline">更新：{{ hotClusters.updated_at }}</span>
         </div>
         <div class="flex items-center gap-2">
-          <input v-model="hcSearch" type="text" placeholder="搜尋指標主流股或題材..." class="text-xs bg-white border border-slate-200 rounded-lg px-3 py-1.5 w-56" />
-          <button v-if="hcSearch" @click="hcSearch = ''" class="text-xs text-slate-500 hover:text-slate-800 px-2 py-1 border border-slate-200 rounded-lg bg-white">✕ 清除</button>
+          <input v-model="hcSearch" type="text" placeholder="搜尋標題、題材或個股..." class="text-xs bg-white border border-slate-200 rounded-lg px-3 py-1.5 w-52" />
+          <button v-if="hcSearch" @click="hcSearch = ''" class="text-xs text-slate-500 hover:text-slate-800 px-2 py-1.5 border border-slate-200 rounded-lg bg-white">✕ 清除</button>
+          <button @click="loadAllData" :disabled="isLoading" class="text-xs bg-white hover:bg-slate-50 disabled:opacity-50 border border-slate-200 text-slate-700 px-3 py-1.5 rounded-lg font-medium shadow-sm">
+            {{ isLoading ? '更新中...' : '↻ 重新整理' }}
+          </button>
         </div>
       </div>
 
@@ -303,12 +307,12 @@
         {{ newsStatusText(hotClusters) }}
       </div>
 
-      <!-- 子產業提及排行 -->
-      <div class="bg-white border border-slate-200 rounded-xl p-4 mb-4 shadow-sm">
+      <!-- 子產業提及排行（有上榜題材時自動顯示） -->
+      <div v-if="currentIndustryStats.length" class="bg-white border border-slate-200 rounded-xl p-4 mb-4 shadow-sm">
         <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
           <div>
-            <div class="font-bold text-sm">📊 子產業提及排行</div>
-            <div class="text-xs text-slate-400">依新聞關鍵字自動統計上榜題材</div>
+            <div class="font-bold text-sm">📊 熱門題材統計</div>
+            <div class="text-xs text-slate-400">依富聯網《熱門族群》報導關鍵字統計（點擊可篩選）</div>
           </div>
           <div class="flex gap-1 text-xs">
             <button v-for="w in [{k:'1w',l:'一週'},{k:'1m',l:'一個月'},{k:'3m',l:'三個月'}]" :key="w.k"
@@ -318,35 +322,37 @@
           </div>
         </div>
         <div class="grid grid-cols-2 md:grid-cols-5 gap-2">
-          <div v-for="ind in ((hotClusters.industry_stats && hotClusters.industry_stats[hcWindow]) || []).slice(0, 5)" :key="ind.name"
-            @click="hcSearch = ind.name"
-            class="cursor-pointer border border-slate-200 hover:border-blue-300 rounded-lg p-2.5 bg-slate-50/50">
+          <div v-for="ind in currentIndustryStats.slice(0, 5)" :key="ind.name"
+            @click="hcSearch = hcSearch === ind.name ? '' : ind.name"
+            :class="hcSearch === ind.name ? 'border-blue-500 bg-blue-50/60' : 'border-slate-200 hover:border-blue-300 bg-slate-50/50'"
+            class="cursor-pointer border rounded-lg p-2.5 transition">
             <div class="font-bold text-xs text-slate-800 truncate">{{ ind.name }}</div>
             <div class="text-[11px] text-slate-400 mt-1">最新 {{ ind.latest }} · <span class="text-blue-600 font-bold">{{ ind.count }} 次</span></div>
           </div>
         </div>
       </div>
 
-      <!-- 題材新聞流 -->
+      <!-- 富聯網《熱門族群》新聞流 -->
       <div class="space-y-2.5">
-        <div v-for="item in filteredHotClusters" :key="item.id" class="bg-white border border-slate-200 rounded-xl p-4 shadow-sm">
-          <div v-if="item.is_valid_theme" class="flex items-center gap-2 mb-1.5 text-[11px]">
-            <span class="px-2 py-0.5 rounded bg-indigo-100 text-indigo-700 font-semibold">⚡ 有效題材</span>
-            <span class="px-2 py-0.5 rounded bg-purple-50 text-purple-600">{{ item.date_tag }} 入選</span>
-          </div>
-          <a v-if="safeUrl(item.url)" :href="safeUrl(item.url)" target="_blank" rel="noopener noreferrer" class="font-bold text-slate-900 hover:text-blue-600 text-sm block mb-2">{{ item.title }}</a>
+        <div v-for="item in filteredHotClusters" :key="item.id" class="bg-white border border-slate-200 hover:border-rose-200 rounded-xl p-4 shadow-sm transition">
+          <a v-if="safeUrl(item.url)" :href="safeUrl(item.url)" target="_blank" rel="noopener noreferrer" class="font-bold text-slate-900 hover:text-rose-600 text-sm block mb-2">
+            {{ item.title }}
+          </a>
           <div v-else class="font-bold text-slate-900 text-sm mb-2">{{ item.title }}</div>
-          <div class="flex flex-wrap gap-1.5 mb-2">
+
+          <div v-if="item.industries && item.industries.length" class="flex flex-wrap gap-1.5 mb-2">
             <span v-for="ind in item.industries" :key="ind" class="text-[11px] px-2 py-0.5 rounded bg-orange-50 text-orange-600 font-medium">🔥 {{ ind }}</span>
           </div>
+
           <div v-if="item.lead_stocks && item.lead_stocks.length" class="bg-indigo-50/60 rounded-lg px-3 py-1.5 mb-2 flex flex-wrap items-center gap-1.5 text-xs">
-            <span class="font-semibold text-indigo-700">🎯 指標主流股：</span>
+            <span class="font-semibold text-indigo-700">🎯 提及個股：</span>
             <span v-for="st in item.lead_stocks" :key="st" class="px-2 py-0.5 rounded bg-white border border-indigo-200 text-indigo-700 font-mono text-[11px]">{{ st }}</span>
           </div>
-          <div class="text-[11px] text-slate-400">📰 {{ item.source }} · 🕒 {{ item.published_str }}</div>
+
+          <div class="text-[11px] text-slate-400">📰 {{ item.source || '富聯網' }} · 🕒 {{ item.published_str }}</div>
         </div>
         <div v-if="!filteredHotClusters.length" class="bg-white border border-slate-200 rounded-xl p-8 text-center text-xs text-slate-400">
-          目前無符合條件的熱門族群新聞。
+          目前尚無標題包含《熱門族群》的新聞資料，請執行 <code>python scripts/fetch_news.py</code> 更新。
         </div>
       </div>
     </section>
@@ -503,7 +509,7 @@
       <p>本網站為個人自用之台美股市場儀表板，完全採用免費開源架構建置：</p>
       <ul class="list-disc pl-5 space-y-1">
         <li><strong>前端託管</strong>：GitHub Pages / Cloudflare Pages（純靜態 HTML + Vue 3 + Tailwind CSS）。</li>
-        <li><strong>資料排程</strong>：GitHub Actions 定時執行 Python 腳本，自動抓取證交所與櫃買中心 OpenAPI、Yahoo Finance、鉅亨網與 TrendForce 資料並輸出至 <code>data/*.json</code>。</li>
+        <li><strong>資料排程</strong>：GitHub Actions 定時執行 Python 腳本，自動抓取證交所與櫃買中心 OpenAPI、Yahoo Finance、富聯網《熱門族群》、鉅亨網與 TrendForce 資料並輸出至 <code>data/*.json</code>。</li>
         <li><strong>資料時效</strong>：台股資料為證交所／櫃買中心收盤後公開資料，每個交易日 15:45 更新一次，並非即時盤中報價；頁面上的「資料日期」才是實際交易日。</li>
         <li><strong>色碼慣例</strong>：台灣與日韓市場採紅漲綠跌；國際市場（美股排行、全球市值）採綠漲紅跌。</li>
         <li><strong>本機更新</strong>：可於個人電腦執行 <code>python scripts/run_all.py --task all</code> 更新本機資料。</li>
@@ -587,8 +593,15 @@ createApp({
       if (this.ahSubView === 'rs') return this.afterHours.rs_rank || [];
       return this.afterHours[this.ahMarket] || [];
     },
+    currentIndustryStats() {
+      const stats = this.hotClusters && this.hotClusters.industry_stats;
+      return (stats && Array.isArray(stats[this.hcWindow])) ? stats[this.hcWindow] : [];
+    },
     filteredHotClusters() {
-      let list = this.hotClusters.items || [];
+      // 嚴格確保只顯示標題包含《熱門族群》的新聞
+      let list = (this.hotClusters.items || []).filter(x =>
+        String(x && x.title || '').includes('《熱門族群》')
+      );
       if (this.hcSearch.trim()) {
         const q = this.hcSearch.trim().toLowerCase();
         list = list.filter(x =>
