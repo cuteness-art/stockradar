@@ -4,8 +4,10 @@ import os
 import re
 import tempfile
 import time
+import xml.etree.ElementTree as ET
 from collections import Counter
 from datetime import datetime, timezone, timedelta
+from email.utils import parsedate_to_datetime
 from urllib.parse import parse_qs, urljoin, urlparse
 import requests
 from bs4 import BeautifulSoup
@@ -60,9 +62,15 @@ TRENDFORCE_LINK_RE = re.compile(r"/presscenter/news/(\d{8})-\d+\.html$", re.IGNO
 MONEYLINK_LIST_URL = "https://ww2.money-link.com.tw/realtimenews/Index.aspx"
 MONEYLINK_LINK_RE = re.compile(r"/realtimenews/NewsContent\.aspx", re.IGNORECASE)
 MONEYLINK_DATE_RE = re.compile(r"(\d{4}/\d{2}/\d{2})\s+(\d{2}:\d{2})")
-MONEYLINK_MAX_PAGES = 15
+# 雙分類掃描：0002=台股新聞（最多 30 頁，防月初營收洗版）、0031=頭條新聞（最多 10 頁）
+MONEYLINK_CATEGORIES = (("0002", 30), ("0031", 10))
 HOT_CLUSTER_KEYWORD = "《熱門族群》"
 HOT_CLUSTER_RETENTION_DAYS = 90
+
+# Google News RSS 關鍵字補漏（與富聯網站內 Google 自訂搜尋同源）
+GOOGLE_NEWS_RSS_URL = "https://news.google.com/rss/search"
+GOOGLE_NEWS_QUERY = 'site:ww2.money-link.com.tw "熱門族群"'
+GOOGLE_TITLE_SUFFIX_RE = re.compile(r"\s*[-–—]\s*(?:富聯網|Money[- ]?Link).*$", re.IGNORECASE)
 
 BROWSER_HEADERS = {
     "User-Agent": (
@@ -96,6 +104,11 @@ def stable_id(prefix, key_text):
     """使用 SHA-256 產生跨執行一致的固定 ID，避免 Python hash() 隨機化造成重複寫入"""
     digest = hashlib.sha256(key_text.encode("utf-8")).hexdigest()[:16]
     return f"{prefix}_{digest}"
+
+
+def normalize_title(title):
+    """正規化標題用於跨軌道去重（忽略空白與標點差異）"""
+    return re.sub(r"[\s\u3000\-–—·•,，、。!！?？:：;；()（）\[\]【】《》]+", "", str(title or "")).lower()
 
 
 def now_str():
@@ -133,6 +146,7 @@ ALLOWED_HOSTS = {
     "www.trendforce.com.tw",
     "news.cnyes.com",
     "api.cnyes.com",
+    "news.google.com",
 }
 MAX_REDIRECT_HOPS = 3
 MONEYLINK_TIME_BUDGET_SEC = 150  # 富聯網爬取總時間上限，避免拖到 workflow 逾時
@@ -268,51 +282,117 @@ def fetch_moneylink_detail_text(session, url):
 
 
 def fetch_moneylink_hot_clusters(existing_ids=None):
-    """直接從富聯網台股即時新聞抓取標題包含《熱門族群》的文章"""
+    """第一軌：直接從富聯網台股與頭條即時新聞列表抓取標題包含《熱門族群》的文章"""
     existing_ids = existing_ids or set()
     session = requests.Session()
     collected = {}
     cutoff_ts = int((datetime.now(TW_TZ) - timedelta(days=5)).timestamp())
     fetched_pages = 0
     deadline = time.monotonic() + MONEYLINK_TIME_BUDGET_SEC
+    any_category_ok = False
 
-    for page in range(1, MONEYLINK_MAX_PAGES + 1):
-        if page > 1 and time.monotonic() > deadline:
-            print("[WARN] Money-Link time budget reached; stop scanning further pages.")
-            break
-        params = {"NType": "0002", "PGNum": str(page)}
-        try:
-            resp = _safe_get(session, MONEYLINK_LIST_URL, params=params, headers=BROWSER_HEADERS, timeout=15)
-            resp.raise_for_status()
-            fetched_pages += 1
-        except Exception as e:
-            print(f"[WARN] Money-Link page {page} fetch failed: {e}")
-            if page == 1:
-                raise
-            break
+    for ntype, max_pages in MONEYLINK_CATEGORIES:
+        for page in range(1, max_pages + 1):
+            if time.monotonic() > deadline:
+                print("[WARN] Money-Link time budget reached; stop scanning further pages.")
+                break
+            params = {"NType": ntype, "PGNum": str(page)}
+            try:
+                resp = _safe_get(session, MONEYLINK_LIST_URL, params=params, headers=BROWSER_HEADERS, timeout=15)
+                resp.raise_for_status()
+                fetched_pages += 1
+                any_category_ok = True
+            except Exception as e:
+                print(f"[WARN] Money-Link NType={ntype} page {page} fetch failed: {e}")
+                break
 
-        page_items, oldest_ts = parse_moneylink_list_html(
-            _decode_html_bytes(resp.content), base_url=resp.url
-        )
-        # 本頁完全解析不到新聞連結（空頁、被擋或已到最後一頁）就不用再往後翻
-        if not page_items and oldest_ts is None:
-            break
-        for item in page_items:
-            if item["id"] not in collected:
-                if item["id"] not in existing_ids and time.monotonic() <= deadline:
-                    detail_text = fetch_moneylink_detail_text(session, item["url"])
-                    if detail_text:
-                        item["_summary"] = f"{item.get('_summary', '')} {detail_text}"
-                collected[item["id"]] = item
+            page_items, oldest_ts = parse_moneylink_list_html(
+                _decode_html_bytes(resp.content), base_url=resp.url
+            )
+            # 本頁完全解析不到新聞連結（空頁、被擋或已到最後一頁）就不用再往後翻
+            if not page_items and oldest_ts is None:
+                break
+            for item in page_items:
+                if item["id"] not in collected:
+                    if item["id"] not in existing_ids and time.monotonic() <= deadline:
+                        detail_text = fetch_moneylink_detail_text(session, item["url"])
+                        if detail_text:
+                            item["_summary"] = f"{item.get('_summary', '')} {detail_text}"
+                    collected[item["id"]] = item
 
-        # 若本頁最舊文章已超過 5 天前，既有歷史紀錄已保存，無需繼續往後翻頁
-        if oldest_ts is not None and oldest_ts < cutoff_ts:
-            break
-        time.sleep(0.25)
+            # 若本頁最舊文章已超過 5 天前，既有歷史紀錄已保存，無需繼續往後翻頁
+            if oldest_ts is not None and oldest_ts < cutoff_ts:
+                break
+            time.sleep(0.25)
+
+    if not any_category_ok:
+        raise RuntimeError("Money-Link list fetch failed across all categories.")
 
     results = sorted(collected.values(), key=lambda x: x.get("published_ts", 0), reverse=True)
-    print(f"[INFO] Money-Link scanned {fetched_pages} page(s), matched {len(results)} 《熱門族群》 articles.")
+    print(f"[INFO] Money-Link direct scanned {fetched_pages} page(s), matched {len(results)} 《熱門族群》 articles.")
     return results
+
+
+def parse_google_news_rss_xml(xml_text):
+    """解析 Google News RSS XML，僅保留標題包含《熱門族群》的富聯網文章"""
+    root = ET.fromstring(xml_text)
+    items = []
+
+    for elem in root.findall(".//item"):
+        raw_title = (elem.findtext("title") or "").strip()
+        title = GOOGLE_TITLE_SUFFIX_RE.sub("", raw_title).strip()
+        title = re.sub(r"\s+", " ", title)
+        if not title or HOT_CLUSTER_KEYWORD not in title:
+            continue
+
+        link = sanitize_url((elem.findtext("link") or "").strip())
+        if not link:
+            continue
+
+        pub_raw = (elem.findtext("pubDate") or "").strip()
+        dt = None
+        if pub_raw:
+            try:
+                parsed_dt = parsedate_to_datetime(pub_raw)
+                if parsed_dt.tzinfo is None:
+                    parsed_dt = parsed_dt.replace(tzinfo=timezone.utc)
+                dt = parsed_dt.astimezone(TW_TZ)
+            except (TypeError, ValueError):
+                dt = None
+        if dt is None:
+            dt = datetime.now(TW_TZ)
+
+        desc = strip_html(elem.findtext("description") or "")[:500]
+        norm = normalize_title(title)
+        item_id = stable_id("gn", norm or link)
+
+        items.append({
+            "id": item_id,
+            "title": title,
+            "source": "富聯網",
+            "url": link,
+            "published_ts": int(dt.timestamp()),
+            "published_str": dt.strftime("%Y/%m/%d %H:%M:%S"),
+            "_summary": desc,
+        })
+
+    items.sort(key=lambda x: x.get("published_ts", 0), reverse=True)
+    return items
+
+
+def fetch_moneylink_via_google_rss():
+    """第二軌：透過 Google News RSS 關鍵字搜尋補漏，不受富聯網翻頁上限或營收洗版影響"""
+    params = {
+        "q": GOOGLE_NEWS_QUERY,
+        "hl": "zh-TW",
+        "gl": "TW",
+        "ceid": "TW:zh-Hant",
+    }
+    resp = _safe_get(requests, GOOGLE_NEWS_RSS_URL, params=params, headers=BROWSER_HEADERS, timeout=15)
+    resp.raise_for_status()
+    items = parse_google_news_rss_xml(resp.text)
+    print(f"[INFO] Google News RSS supplement matched {len(items)} 《熱門族群》 articles.")
+    return items
 
 
 def fetch_cnyes_news():
@@ -443,6 +523,38 @@ def codes_of_item(item):
     return codes
 
 
+def _merge_hot_cluster_record(item, prev, names):
+    """合併單筆《熱門族群》文章，保留已收錄項目的原發布時間、題材標籤與提及個股"""
+    prev = prev or {}
+    full_text = f"{item['title']} {item.get('_summary', '')}"
+
+    prev_industries = [
+        ind for ind in (prev.get("industries") or [])
+        if isinstance(ind, str) and ind
+    ]
+    industries = list(dict.fromkeys(prev_industries + extract_industries(full_text)))
+
+    prev_codes = codes_of_item(prev) if prev else []
+    new_codes = extract_stock_codes(full_text, names)
+    codes = list(dict.fromkeys(prev_codes + new_codes))[:8]
+
+    pub_ts = prev.get("published_ts") or item["published_ts"]
+    pub_str = prev.get("published_str") or item["published_str"]
+    return {
+        "id": item["id"],
+        "title": item["title"],
+        "source": "富聯網",
+        "url": item["url"],
+        "published_ts": pub_ts,
+        "published_str": pub_str,
+        "date_tag": pub_str.split(" ")[0],
+        "industries": industries,
+        "lead_codes": codes,
+        "lead_stocks": [stock_label(c, names) for c in codes],
+        "is_valid_theme": True,
+    }
+
+
 def run():
     print("[INFO] Fetching Taiwan stock news & Money-Link 《熱門族群》...")
     names = load_json("stock_names.json", {}).get("names", {})
@@ -494,7 +606,7 @@ def run():
     else:
         print("[WARN] General news sources returned 0 items; keeping previous tw_news.json.")
 
-    # 2. 熱門族群：直接從富聯網抓取，且標題必須包含《熱門族群》（保存近 90 天，並清除舊的非《熱門族群》資料）
+    # 2. 熱門族群：雙軌並行（富聯網列表直抓 ＋ Google News RSS 關鍵字補漏），保存近 90 天
     existing_hc = load_json("hot_clusters.json", {"items": []}).get("items", [])
     hc_map = {
         item["id"]: item
@@ -504,53 +616,70 @@ def run():
         and HOT_CLUSTER_KEYWORD in str(item.get("title", ""))
     }
 
-    hc_fetch_status = {}
-    hc_failed_sources = []
+    ml_failed = False
+    gn_failed = False
+    ml_items = []
+    gn_items = []
+
+    # 第一軌：富聯網列表直抓（可抓內文與直連網址）
     try:
         ml_items = fetch_moneylink_hot_clusters(existing_ids=set(hc_map.keys()))
-        hc_fetch_status["富聯網"] = len(ml_items)
     except Exception as e:
-        print(f"[WARN] 富聯網 fetch failed: {e}")
-        ml_items = []
-        hc_fetch_status["富聯網"] = 0
-        hc_failed_sources.append("富聯網")
+        print(f"[WARN] 富聯網列表直抓失敗: {e}")
+        ml_failed = True
 
-    # 只有「抓取本身失敗」且沒有任何既有紀錄才視為錯誤；抓取成功但今天沒有文章是正常情況
+    # 第二軌：Google News RSS 關鍵字補漏（不受翻頁上限與營收快訊洗版影響）
+    try:
+        gn_items = fetch_moneylink_via_google_rss()
+    except Exception as e:
+        print(f"[WARN] Google News RSS 補漏失敗: {e}")
+        gn_failed = True
+
+    hc_fetch_status = {"富聯網": len(ml_items) + len(gn_items)}
+    hc_failed_sources = ["富聯網"] if (ml_failed and gn_failed) else []
+
+    # 只有「兩軌都失敗」且沒有任何既有紀錄才視為錯誤
     if hc_failed_sources and not hc_map:
-        raise RuntimeError("富聯網 fetch failed and no existing 《熱門族群》 records.")
+        raise RuntimeError("Both Money-Link direct fetch and Google News RSS failed with no existing records.")
 
+    # 建立正規化標題 -> id 索引，確保跨軌道不重複；若第一軌抓到原本由 Google RSS 補漏的文章，則自動升級為直連版
+    title_to_id = {
+        normalize_title(it.get("title", "")): item_id
+        for item_id, it in hc_map.items()
+        if normalize_title(it.get("title", ""))
+    }
+
+    # 先寫入第一軌（富聯網直抓，優先權最高）
     for item in ml_items:
         if HOT_CLUSTER_KEYWORD not in item.get("title", ""):
             continue
-        prev = hc_map.get(item["id"]) or {}
-        full_text = f"{item['title']} {item.get('_summary', '')}"
+        norm = normalize_title(item["title"])
+        prev = hc_map.get(item["id"])
+        existing_same_title_id = title_to_id.get(norm)
+        if not prev and existing_same_title_id and existing_same_title_id != item["id"]:
+            # 將先前由 Google RSS 補漏的紀錄升級為富聯網直連紀錄
+            prev = hc_map.pop(existing_same_title_id, None)
+        hc_map[item["id"]] = _merge_hot_cluster_record(item, prev, names)
+        if norm:
+            title_to_id[norm] = item["id"]
 
-        # 已收錄文章會跳過抓內文，因此合併保留既有的題材標籤與提及個股，避免被列表頁簡短文字洗掉
-        prev_industries = [
-            ind for ind in (prev.get("industries") or [])
-            if isinstance(ind, str) and ind
-        ]
-        industries = list(dict.fromkeys(prev_industries + extract_industries(full_text)))
+    # 再寫入第二軌（Google News RSS 補漏，僅補進尚未收錄的文章）
+    gn_added = 0
+    for item in gn_items:
+        if HOT_CLUSTER_KEYWORD not in item.get("title", ""):
+            continue
+        norm = normalize_title(item["title"])
+        existing_id = title_to_id.get(norm)
+        if existing_id and existing_id in hc_map:
+            # 已有直連紀錄或已由 RSS 收錄過，避免重複卡片，僅保留原紀錄
+            continue
+        hc_map[item["id"]] = _merge_hot_cluster_record(item, hc_map.get(item["id"]), names)
+        if norm:
+            title_to_id[norm] = item["id"]
+        gn_added += 1
 
-        prev_codes = codes_of_item(prev) if prev else []
-        new_codes = extract_stock_codes(full_text, names)
-        codes = list(dict.fromkeys(prev_codes + new_codes))[:8]
-
-        pub_ts = prev.get("published_ts") or item["published_ts"]
-        pub_str = prev.get("published_str") or item["published_str"]
-        hc_map[item["id"]] = {
-            "id": item["id"],
-            "title": item["title"],
-            "source": "富聯網",
-            "url": item["url"],
-            "published_ts": pub_ts,
-            "published_str": pub_str,
-            "date_tag": pub_str.split(" ")[0],
-            "industries": industries,
-            "lead_codes": codes,
-            "lead_stocks": [stock_label(c, names) for c in codes],
-            "is_valid_theme": True,
-        }
+    if gn_added:
+        print(f"[INFO] Google News RSS supplemented {gn_added} additional 《熱門族群》 article(s).")
 
     # 若已有股票代碼對照表，同步更新既有項目的代碼名稱標籤
     if names:
