@@ -62,6 +62,7 @@ MONEYLINK_LINK_RE = re.compile(r"/realtimenews/NewsContent\.aspx", re.IGNORECASE
 MONEYLINK_DATE_RE = re.compile(r"(\d{4}/\d{2}/\d{2})\s+(\d{2}:\d{2})")
 MONEYLINK_MAX_PAGES = 15
 HOT_CLUSTER_KEYWORD = "《熱門族群》"
+HOT_CLUSTER_RETENTION_DAYS = 90
 
 BROWSER_HEADERS = {
     "User-Agent": (
@@ -493,7 +494,7 @@ def run():
     else:
         print("[WARN] General news sources returned 0 items; keeping previous tw_news.json.")
 
-    # 2. 熱門族群：直接從富聯網抓取，且標題必須包含《熱門族群》（同時清除舊的非《熱門族群》資料）
+    # 2. 熱門族群：直接從富聯網抓取，且標題必須包含《熱門族群》（保存近 90 天，並清除舊的非《熱門族群》資料）
     existing_hc = load_json("hot_clusters.json", {"items": []}).get("items", [])
     hc_map = {
         item["id"]: item
@@ -559,10 +560,16 @@ def run():
             it["lead_stocks"] = [stock_label(c, names) for c in codes]
             it["is_valid_theme"] = True
 
-    all_hc = sorted(hc_map.values(), key=lambda x: x.get("published_ts", 0), reverse=True)
+    # 僅保留最近 90 天內的《熱門族群》文章，與上方「三個月」題材統計區間一致
+    now_ts = int(datetime.now(TW_TZ).timestamp())
+    hc_cutoff_ts = now_ts - HOT_CLUSTER_RETENTION_DAYS * 86400
+    all_hc = [
+        v for v in hc_map.values()
+        if v.get("published_ts", 0) >= hc_cutoff_ts
+    ]
+    all_hc.sort(key=lambda x: x.get("published_ts", 0), reverse=True)
 
     # 統計子產業提及排行（一週 / 一個月 / 三個月）
-    now_ts = int(datetime.now(TW_TZ).timestamp())
     windows = {"1w": 7 * 86400, "1m": 30 * 86400, "3m": 90 * 86400}
     industry_stats = {}
     for key, sec in windows.items():
@@ -592,6 +599,7 @@ def run():
 
     save_json_atomic("hot_clusters.json", {
         "updated_at": now_str(),
+        "retention_days": HOT_CLUSTER_RETENTION_DAYS,
         "fetch_status": hc_fetch_status,
         "failed_sources": hc_failed_sources,
         "industry_stats": industry_stats,
