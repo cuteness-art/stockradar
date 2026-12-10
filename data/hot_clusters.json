@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026/12/10 13:29:58",
+  "updated_at": "2026/12/11 05:28:40",
   "retention_days": 90,
   "fetch_status": {
-    "富聯網": 97
+    "富聯網": 93
   },
   "failed_sources": [],
   "industry_stats": {
@@ -1030,6 +1030,19 @@
       "published_ts": 1790146800,
       "published_str": "2026/09/23 15:00:00",
       "date_tag": "2026/09/23",
+      "industries": [],
+      "lead_codes": [],
+      "lead_stocks": [],
+      "is_valid_theme": true
+    },
+    {
+      "id": "gn_27f55f64a7fb95e8",
+      "title": "《熱門族群》外資大買推進！面板雙虎雙響砲 友達衝31、群創摸50元",
+      "source": "富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTHJWNFdYSG84cUFWNFdQVVVTRE91Mm1vVFVYZmRyZU5SUEt1dVQyV2puWHhYY1lJRVhJWEw2MFJsQy1lb1hsNVBJbDdDd01qbGJfZk55Q1NuRy1IM1M3LVQ1a3JsQnlvcG9SakhPRmpDaHdUcXFyRjl3OHpvVGFrdTZST3FLeHJ3?oc=5",
+      "published_ts": 1789628400,
+      "published_str": "2026/09/17 15:00:00",
+      "date_tag": "2026/09/17",
       "industries": [],
       "lead_codes": [],
       "lead_stocks": [],

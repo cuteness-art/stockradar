@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/10 13:29:38",
+  "updated_at": "2026/12/11 05:28:15",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,246 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6684487",
+      "title": "〈台股盤前要聞〉台積電11月營收5619億元寫同期高、技嘉回應AI伺服器轉運風波：合法合規、違規依法追究",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6684487",
+      "published_ts": 1796937003,
+      "published_str": "2026/12/11 05:10:03"
+    },
+    {
+      "id": "cnyes_6689573",
+      "title": "接軌全球金融不打烊！元大期貨攜Cboe推美股周選 晚間7點半起即可下單",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6689573",
+      "published_ts": 1796918069,
+      "published_str": "2026/12/10 23:54:29"
+    },
+    {
+      "id": "cnyes_6689561",
+      "title": "鉅亨速報 - Factset 最新調查：玉山金(2884-TW)目標價調降至45.5元，幅度約3.19%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6689561",
+      "published_ts": 1796911823,
+      "published_str": "2026/12/10 22:10:23"
+    },
+    {
+      "id": "cnyes_6689515",
+      "title": "AI伺服器帶動營收近翻倍緯創、廣達獲利走勢卻大不同",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6689515",
+      "published_ts": 1796911252,
+      "published_str": "2026/12/10 22:00:52"
+    },
+    {
+      "id": "cnyes_6675578",
+      "title": "純網銀誰最賺？惠譽點名LINE Bank市佔最強 樂天銀、將來銀突圍關鍵曝光",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6675578",
+      "published_ts": 1796907831,
+      "published_str": "2026/12/10 21:03:51"
+    },
+    {
+      "id": "cnyes_6684350",
+      "title": "大同11月營收35.98億元年減 電力事業群營收月增逾3成表現突出",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6684350",
+      "published_ts": 1796907631,
+      "published_str": "2026/12/10 21:00:31"
+    },
+    {
+      "id": "cnyes_6689396",
+      "title": "王道銀搶進高雄專區！駱怡君揭明年啟動「Value Up」計畫、拚雙位數成長",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6689396",
+      "published_ts": 1796907233,
+      "published_str": "2026/12/10 20:53:53"
+    },
+    {
+      "id": "cnyes_6689410",
+      "title": "台玻11月營收56億創同期新高 年月雙增+外資轉買今股價鎖漲停",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6689410",
+      "published_ts": 1796906660,
+      "published_str": "2026/12/10 20:44:20"
+    },
+    {
+      "id": "cnyes_6689397",
+      "title": "Fed升息1碼不夠將加碼！台股恐再探底？野村曝3大築底訊號 點名AI「新主角」",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6689397",
+      "published_ts": 1796906177,
+      "published_str": "2026/12/10 20:36:17"
+    },
+    {
+      "id": "cnyes_6689314",
+      "title": "中信金傳併安泰銀 駱怡君：驚訝、祝福 王道銀不怕競爭也不急著賣",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6689314",
+      "published_ts": 1796905260,
+      "published_str": "2026/12/10 20:21:00"
+    },
+    {
+      "id": "cnyes_6689371",
+      "title": "北基11月受去年基期較高影響年月雙減 前11月營收118億創同期新高",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6689371",
+      "published_ts": 1796904628,
+      "published_str": "2026/12/10 20:10:28"
+    },
+    {
+      "id": "cnyes_6689313",
+      "title": "華南金前11月獲利首破300億年增23%創3大新高！EPS 2.14元",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6689313",
+      "published_ts": 1796903838,
+      "published_str": "2026/12/10 19:57:18"
+    },
+    {
+      "id": "cnyes_6689286",
+      "title": "系統電11月營收暴衝年增9成 首破5億元創新高",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6689286",
+      "published_ts": 1796903591,
+      "published_str": "2026/12/10 19:53:11"
+    },
+    {
+      "id": "cnyes_6689325",
+      "title": "營收速報  - 安普新(6743)11月營收8.33億元年增率高達97.01％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6689325",
+      "published_ts": 1796903559,
+      "published_str": "2026/12/10 19:52:39"
+    },
+    {
+      "id": "cnyes_6689324",
+      "title": "營收速報  - 高端疫苗(6547)11月營收1.02億元年增率高達191.45％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6689324",
+      "published_ts": 1796903557,
+      "published_str": "2026/12/10 19:52:37"
+    },
+    {
+      "id": "cnyes_6689323",
+      "title": "營收速報  - 聚和(6509)11月營收4.79億元年增率高達42.7％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6689323",
+      "published_ts": 1796903556,
+      "published_str": "2026/12/10 19:52:36"
+    },
+    {
+      "id": "cnyes_6689322",
+      "title": "營收速報  - 康舒(6282)11月營收43.52億元年增率高達35.92％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6689322",
+      "published_ts": 1796903556,
+      "published_str": "2026/12/10 19:52:36"
+    },
+    {
+      "id": "cnyes_6689321",
+      "title": "營收速報  - 新鼎(5209)11月營收10.66億元年增率高達119.04％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6689321",
+      "published_ts": 1796903553,
+      "published_str": "2026/12/10 19:52:33"
+    },
+    {
+      "id": "cnyes_6689320",
+      "title": "營收速報  - 永彰(4523)11月營收1.52億元年增率高達325.79％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6689320",
+      "published_ts": 1796903552,
+      "published_str": "2026/12/10 19:52:32"
+    },
+    {
+      "id": "cnyes_6689319",
+      "title": "營收速報  - 樂威科-KY(4154)11月營收452萬元年增率高達172.21％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6689319",
+      "published_ts": 1796903551,
+      "published_str": "2026/12/10 19:52:31"
+    },
+    {
+      "id": "cnyes_6689318",
+      "title": "營收速報  - 健和興(3003)11月營收6.00億元年增率高達72.06％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6689318",
+      "published_ts": 1796903549,
+      "published_str": "2026/12/10 19:52:29"
+    },
+    {
+      "id": "cnyes_6689317",
+      "title": "營收速報  - 漢唐(2404)11月營收90.96億元年增率高達30.04％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6689317",
+      "published_ts": 1796903546,
+      "published_str": "2026/12/10 19:52:26"
+    },
+    {
+      "id": "cnyes_6689316",
+      "title": "營收速報  - 恩德(1528)11月營收3.14億元年增率高達56.48％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6689316",
+      "published_ts": 1796903543,
+      "published_str": "2026/12/10 19:52:23"
+    },
+    {
+      "id": "cnyes_6689315",
+      "title": "營收速報  - 華城(1519)11月營收26.35億元年增率高達33.36％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6689315",
+      "published_ts": 1796903542,
+      "published_str": "2026/12/10 19:52:22"
+    },
+    {
+      "id": "cnyes_6689312",
+      "title": "信立11月營收連5個月改寫同期新高 受惠良好出貨動能年增達96.48%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6689312",
+      "published_ts": 1796903471,
+      "published_str": "2026/12/10 19:51:11"
+    },
+    {
+      "id": "cnyes_6689273",
+      "title": "中鋼11月營收創31個月新高 美國資料中心、基建需求強勁",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6689273",
+      "published_ts": 1796902557,
+      "published_str": "2026/12/10 19:35:57"
+    },
+    {
+      "id": "cnyes_6689276",
+      "title": "輝達複查台灣出貨經濟部證實已聯繫",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6689276",
+      "published_ts": 1796902206,
+      "published_str": "2026/12/10 19:30:06"
+    },
+    {
+      "id": "cnyes_6684349",
+      "title": "〈電信三雄財報〉台灣大受惠精誠併表11月獲利28億元年增近1倍 EPS 0.9元登獲利王",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6684349",
+      "published_ts": 1796902163,
+      "published_str": "2026/12/10 19:29:23"
+    },
+    {
+      "id": "cnyes_6689224",
+      "title": "中鋼構訂單能見度達明年Q4 科技廠房擴建需求未來2-3年不停歇",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6689224",
+      "published_ts": 1796901680,
+      "published_str": "2026/12/10 19:21:20"
+    },
+    {
+      "id": "cnyes_6687370",
+      "title": "台塑：為擴展業務需求向台朔重工購置設備 預計斥資3.57億元",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6687370",
+      "published_ts": 1796901494,
+      "published_str": "2026/12/10 19:18:14"
+    },
     {
       "id": "cnyes_6687995",
       "title": "〈焦點股〉馬斯克點名機器人喜迎商機 達明亮燈衝上漲停板",
@@ -190,6 +430,14 @@
       "url": "https://news.cnyes.com/news/id/6687705",
       "published_ts": 1796864458,
       "published_str": "2026/12/10 09:00:58"
+    },
+    {
+      "id": "tf_8e852e21080472b3",
+      "title": "TrendForce: 先進製程新品放量、成熟製程漲價生效，3Q26全球前十大晶圓代工產值季增13.9%",
+      "source": "TrendForce",
+      "url": "https://www.trendforce.com.tw/presscenter/news/20261210-13348.html",
+      "published_ts": 1796864400,
+      "published_str": "2026/12/10 09:00:00"
     },
     {
       "id": "cnyes_6687628",
