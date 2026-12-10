@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/09 19:43:48",
+  "updated_at": "2026/12/10 09:42:05",
   "fetch_status": {
     "鉅亨網": 30,
     "TrendForce": 5
@@ -9,27 +9,72 @@
     "1w": [
       {
         "name": "記憶體",
-        "count": 3,
+        "count": 4,
+        "latest": "12/09"
+      },
+      {
+        "name": "資安 / 軟體",
+        "count": 1,
         "latest": "12/09"
       }
     ],
     "1m": [
       {
         "name": "記憶體",
-        "count": 4,
+        "count": 5,
+        "latest": "12/09"
+      },
+      {
+        "name": "資安 / 軟體",
+        "count": 1,
         "latest": "12/09"
       }
     ],
     "3m": [
       {
         "name": "記憶體",
-        "count": 4,
+        "count": 5,
+        "latest": "12/09"
+      },
+      {
+        "name": "資安 / 軟體",
+        "count": 1,
         "latest": "12/09"
       }
     ]
   },
   "top_stocks": [],
   "items": [
+    {
+      "id": "cnyes_6687308",
+      "title": "四檔資安股逆勢漲停哪一家最接近金融驗證商機？",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6687308",
+      "published_ts": 1796826634,
+      "published_str": "2026/12/09 22:30:34",
+      "date_tag": "2026/12/09",
+      "industries": [
+        "資安 / 軟體"
+      ],
+      "lead_codes": [],
+      "lead_stocks": [],
+      "is_valid_theme": false
+    },
+    {
+      "id": "cnyes_6686856",
+      "title": "SEMI：2028年全球半導體設備售額預估達2790億美元 創歷史新高",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6686856",
+      "published_ts": 1796823113,
+      "published_str": "2026/12/09 21:31:53",
+      "date_tag": "2026/12/09",
+      "industries": [
+        "記憶體"
+      ],
+      "lead_codes": [],
+      "lead_stocks": [],
+      "is_valid_theme": false
+    },
     {
       "id": "cnyes_6686511",
       "title": "IC通路｜記憶體漲勢放緩至上、擎亞11月營收月減逾三成",

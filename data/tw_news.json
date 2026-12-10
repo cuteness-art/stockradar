@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/09 19:43:48",
+  "updated_at": "2026/12/10 09:42:05",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -8,8 +8,224 @@
   "failed_sources": [],
   "items": [
     {
+      "id": "cnyes_6687773",
+      "title": "快訊／台股早盤大漲逾700點聯發科漲4.4%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6687773",
+      "published_ts": 1796866207,
+      "published_str": "2026/12/10 09:30:07"
+    },
+    {
+      "id": "cnyes_6687706",
+      "title": "盤中速報 - 櫃買市場加權指數上漲9.82點至311.95點，漲幅3.25%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6687706",
+      "published_ts": 1796864463,
+      "published_str": "2026/12/10 09:01:03"
+    },
+    {
+      "id": "cnyes_6687705",
+      "title": "盤中速報 - 集中市場加權指數上漲785.2點至39418.49點，漲幅2.03%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6687705",
+      "published_ts": 1796864458,
+      "published_str": "2026/12/10 09:00:58"
+    },
+    {
+      "id": "cnyes_6687628",
+      "title": "比真人還好管？遠銀養出AI數位員工+設AI主管抓漏 過五關才准上線",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6687628",
+      "published_ts": 1796863373,
+      "published_str": "2026/12/10 08:42:53"
+    },
+    {
+      "id": "cnyes_6686592",
+      "title": "物聯智慧引進印度安防龍頭 Aditya Infotech為策略股東",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6686592",
+      "published_ts": 1796863208,
+      "published_str": "2026/12/10 08:40:08"
+    },
+    {
+      "id": "cnyes_6685938",
+      "title": "微軟縮手、新雲端資本支出遭砍40%！AI股別亂接刀，『三大訊號』帶你安全進場！",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6685938",
+      "published_ts": 1796862605,
+      "published_str": "2026/12/10 08:30:05"
+    },
+    {
+      "id": "cnyes_6687648",
+      "title": "營收速報  - 萊德光電-KY(7717)11月營收1.22億元年增率高達104.42％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6687648",
+      "published_ts": 1796862285,
+      "published_str": "2026/12/10 08:24:45"
+    },
+    {
+      "id": "cnyes_6687647",
+      "title": "營收速報  - 洋基工程(6691)11月營收46.78億元年增率高達151.02％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6687647",
+      "published_ts": 1796862277,
+      "published_str": "2026/12/10 08:24:37"
+    },
+    {
+      "id": "cnyes_6687646",
+      "title": "營收速報  - 方土昶(6265)11月營收3.75億元年增率高達261.49％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6687646",
+      "published_ts": 1796862272,
+      "published_str": "2026/12/10 08:24:32"
+    },
+    {
+      "id": "cnyes_6687645",
+      "title": "營收速報  - 訊達電腦(6140)11月營收4.24億元年增率高達181.81％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6687645",
+      "published_ts": 1796862269,
+      "published_str": "2026/12/10 08:24:29"
+    },
+    {
+      "id": "cnyes_6687644",
+      "title": "營收速報  - 萬達光電(5220)11月營收9,260萬元年增率高達120.72％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6687644",
+      "published_ts": 1796862263,
+      "published_str": "2026/12/10 08:24:23"
+    },
+    {
+      "id": "cnyes_6687643",
+      "title": "營收速報  - 川寶(1595)11月營收1.12億元年增率高達109.61％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6687643",
+      "published_ts": 1796862228,
+      "published_str": "2026/12/10 08:23:48"
+    },
+    {
+      "id": "cnyes_6687627",
+      "title": "鉅亨速報 - Factset 最新調查：新應材(4749-TW)目標價調升至950元，幅度約3.49%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6687627",
+      "published_ts": 1796861422,
+      "published_str": "2026/12/10 08:10:22"
+    },
+    {
+      "id": "cnyes_6687610",
+      "title": "營收速報 - 2026年12月10日台股中小型公司11月營收一覽（新增1010家）",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6687610",
+      "published_ts": 1796860517,
+      "published_str": "2026/12/10 07:55:17"
+    },
+    {
+      "id": "cnyes_6687609",
+      "title": "營收速報 - 2026年12月10日台股大型公司11月營收一覽（新增108家）",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6687609",
+      "published_ts": 1796860516,
+      "published_str": "2026/12/10 07:55:16"
+    },
+    {
+      "id": "cnyes_6687593",
+      "title": "愛山林與宏匯四度合作 聯手開發中油中崙加油站址1242坪基地都更案",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6687593",
+      "published_ts": 1796857708,
+      "published_str": "2026/12/10 07:08:28"
+    },
+    {
+      "id": "cnyes_6677981",
+      "title": "〈台股盤前要聞〉台積電除息開盤預計蒸發逾55點、台達電11月營收719.59億元創同期高",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6677981",
+      "published_ts": 1796850603,
+      "published_str": "2026/12/10 05:10:03"
+    },
+    {
+      "id": "cnyes_6687371",
+      "title": "南亞力拼AI高峰挹注營收 2027受Q1春節影響 台塑、台化審慎看石化市場",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6687371",
+      "published_ts": 1796832059,
+      "published_str": "2026/12/10 00:00:59"
+    },
+    {
+      "id": "cnyes_6687353",
+      "title": "《新聞裡的產業課》營收創新高，漲價佔多少？用物價指數平減就能看出來",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6687353",
+      "published_ts": 1796830235,
+      "published_str": "2026/12/09 23:30:35"
+    },
+    {
+      "id": "cnyes_6687308",
+      "title": "四檔資安股逆勢漲停哪一家最接近金融驗證商機？",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6687308",
+      "published_ts": 1796826634,
+      "published_str": "2026/12/09 22:30:34"
+    },
+    {
+      "id": "cnyes_6687260",
+      "title": "資金流向｜外資賣超357億元投信賣聯發科、買智邦與創意",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6687260",
+      "published_ts": 1796824850,
+      "published_str": "2026/12/09 22:00:50"
+    },
+    {
+      "id": "cnyes_6686856",
+      "title": "SEMI：2028年全球半導體設備售額預估達2790億美元 創歷史新高",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6686856",
+      "published_ts": 1796823113,
+      "published_str": "2026/12/09 21:31:53"
+    },
+    {
+      "id": "cnyes_6686612",
+      "title": "南亞科屏東3D封測廠基樁發包拚2028年下半年裝機",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6686612",
+      "published_ts": 1796819408,
+      "published_str": "2026/12/09 20:30:08"
+    },
+    {
+      "id": "cnyes_6686593",
+      "title": "南亞力拼AI高峰挹注營收 2027年Q1因逢春節 台塑、台化審慎看石化市場",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6686593",
+      "published_ts": 1796818979,
+      "published_str": "2026/12/09 20:22:59"
+    },
+    {
+      "id": "cnyes_6686588",
+      "title": "台達電11月營收719.59億元 寫同期新高、單月次高",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6686588",
+      "published_ts": 1796818744,
+      "published_str": "2026/12/09 20:19:04"
+    },
+    {
+      "id": "cnyes_6686426",
+      "title": "聯準會決策牽動金價 貝萊德：若未如預期鷹派 黃金將迎關鍵轉折",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6686426",
+      "published_ts": 1796817066,
+      "published_str": "2026/12/09 19:51:06"
+    },
+    {
+      "id": "cnyes_6686492",
+      "title": "〈信邦法說〉機器人業務2028年迎大爆發 將推升營運新一波成長",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6686492",
+      "published_ts": 1796816759,
+      "published_str": "2026/12/09 19:45:59"
+    },
+    {
       "id": "cnyes_6686532",
-      "title": "山林水擴充台中台中外埔園區廚餘處理量能 明年達9萬公噸",
+      "title": "山林水擴充台中外埔園區廚餘處理量能 明年達9萬公噸",
       "source": "鉅亨網",
       "url": "https://news.cnyes.com/news/id/6686532",
       "published_ts": 1796816601,
