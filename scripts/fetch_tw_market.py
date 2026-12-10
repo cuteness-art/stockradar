@@ -668,7 +668,10 @@ def run():
     prev_names = load_json("stock_names.json", {}).get("names", {})
     if not isinstance(prev_names, dict):
         prev_names = {}
-    merged_names = {**prev_names, **{s["code"]: s["name"] for s in all_tw}}
+    # 上櫃名稱與交易日無關：即使上櫃因日期不一致被排除，也要收錄代碼名稱，供新聞比對使用
+    codes_in_all = {s["code"] for s in all_tw}
+    name_sources = list(all_tw) + [s for s in tpex if s["code"] not in codes_in_all]
+    merged_names = {**prev_names, **{s["code"]: s["name"] for s in name_sources}}
     save_json_atomic("stock_names.json", {
         "updated_at": now_str(),
         "names": merged_names,
