@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/10 11:44:40",
+  "updated_at": "2026/12/10 13:29:38",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,110 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6687995",
+      "title": "〈焦點股〉馬斯克點名機器人喜迎商機 達明亮燈衝上漲停板",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6687995",
+      "published_ts": 1796880170,
+      "published_str": "2026/12/10 13:22:50"
+    },
+    {
+      "id": "cnyes_6687998",
+      "title": "盤中速報 - 櫃買市場加權指數上漲8.32點至310.45點，漲幅2.75%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6687998",
+      "published_ts": 1796879974,
+      "published_str": "2026/12/10 13:19:34"
+    },
+    {
+      "id": "cnyes_6686435",
+      "title": "遭影射涉AI伺服器轉運風波 技嘉董座葉培城重申合法合規、違規轉運依法追究",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6686435",
+      "published_ts": 1796879790,
+      "published_str": "2026/12/10 13:16:30"
+    },
+    {
+      "id": "cnyes_6687988",
+      "title": "高息ETF「存股百張俱樂部」！00919逾2萬人居冠 00878、0056也破萬",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6687988",
+      "published_ts": 1796879562,
+      "published_str": "2026/12/10 13:12:42"
+    },
+    {
+      "id": "cnyes_6684122",
+      "title": "健喬11月營收7.77億元創歷史次高 婦科癌症新藥獲台灣藥證",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6684122",
+      "published_ts": 1796878210,
+      "published_str": "2026/12/10 12:50:10"
+    },
+    {
+      "id": "cnyes_6687966",
+      "title": "今日法說預覽｜南亞看電子材料續漲上詮聚焦CPO放量",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6687966",
+      "published_ts": 1796877027,
+      "published_str": "2026/12/10 12:30:27"
+    },
+    {
+      "id": "cnyes_6687965",
+      "title": "午盤精選｜台積電秒填息後回吐漲幅下午公布11月營收",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6687965",
+      "published_ts": 1796877021,
+      "published_str": "2026/12/10 12:30:21"
+    },
+    {
+      "id": "cnyes_6687964",
+      "title": "午盤精選｜八方雲集11月營收創高暖食新品帶動來客數",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6687964",
+      "published_ts": 1796877018,
+      "published_str": "2026/12/10 12:30:18"
+    },
+    {
+      "id": "cnyes_6687963",
+      "title": "午盤精選｜朋億11月營收增171%多廠同步下單",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6687963",
+      "published_ts": 1796877015,
+      "published_str": "2026/12/10 12:30:15"
+    },
+    {
+      "id": "cnyes_6687916",
+      "title": "午盤精選｜桶裝沙拉油喊到1,300元大統益營收連5月年增逾3成、Q3獲利創新高",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6687916",
+      "published_ts": 1796875213,
+      "published_str": "2026/12/10 12:00:13"
+    },
+    {
+      "id": "cnyes_6687914",
+      "title": "午盤精選｜台玻11月營收增58%創新高盤中攻漲停",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6687914",
+      "published_ts": 1796875212,
+      "published_str": "2026/12/10 12:00:12"
+    },
+    {
+      "id": "cnyes_6687910",
+      "title": "營收速報  - 雄順(2073)11月營收1.56億元年增率高達244.08％",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6687910",
+      "published_ts": 1796874638,
+      "published_str": "2026/12/10 11:50:38"
+    },
+    {
+      "id": "cnyes_6687907",
+      "title": "台積電除息7元開盤秒填息 市值衝上56.01兆元、逾334萬股東同歡",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6687907",
+      "published_ts": 1796874581,
+      "published_str": "2026/12/10 11:49:41"
+    },
     {
       "id": "cnyes_6687630",
       "title": "〈焦點股〉00981A強彈稱霸主動式ETF、狠甩正2 除息倒數掀搶息潮",
