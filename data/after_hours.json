@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/10 11:22:24",
+  "updated_at": "2026/12/10 11:44:25",
   "data_as_of": "2026/12/09",
   "coverage": [
     "上市",
@@ -296,41 +296,41 @@
       "code": "000660",
       "name": "SK Hynix SK海力士",
       "market": "韓股",
-      "price": 1280000.0,
-      "change_pct": 4.15,
-      "turnover_yi": 17257.3,
+      "price": 1282000.0,
+      "change_pct": 4.31,
+      "turnover_yi": 18360.2,
       "turnover_unit": "億韓元",
-      "volume_lots": 1348223
+      "volume_lots": 1432154
     },
     {
       "code": "005930",
       "name": "Samsung 三星電子",
       "market": "韓股",
-      "price": 187000.0,
-      "change_pct": 2.52,
-      "turnover_yi": 16159.4,
+      "price": 187800.0,
+      "change_pct": 2.96,
+      "turnover_yi": 17020.1,
       "turnover_unit": "億韓元",
-      "volume_lots": 8641399
+      "volume_lots": 9062910
     },
     {
       "code": "005380",
       "name": "Hyundai 現代汽車",
       "market": "韓股",
-      "price": 279500.0,
-      "change_pct": 1.82,
-      "turnover_yi": 509.6,
+      "price": 278000.0,
+      "change_pct": 1.28,
+      "turnover_yi": 542.8,
       "turnover_unit": "億韓元",
-      "volume_lots": 182333
+      "volume_lots": 195238
     },
     {
       "code": "035420",
       "name": "NAVER",
       "market": "韓股",
-      "price": 166000.0,
-      "change_pct": 1.41,
-      "turnover_yi": 402.9,
+      "price": 165700.0,
+      "change_pct": 1.22,
+      "turnover_yi": 420.4,
       "turnover_unit": "億韓元",
-      "volume_lots": 242707
+      "volume_lots": 253741
     },
     {
       "code": "373220",
@@ -338,19 +338,19 @@
       "market": "韓股",
       "price": 342500.0,
       "change_pct": 3.01,
-      "turnover_yi": 370.2,
+      "turnover_yi": 400.6,
       "turnover_unit": "億韓元",
-      "volume_lots": 108091
+      "volume_lots": 116972
     },
     {
       "code": "068270",
       "name": "Celltrion",
       "market": "韓股",
-      "price": 222500.0,
-      "change_pct": 0.23,
-      "turnover_yi": 312.4,
+      "price": 221500.0,
+      "change_pct": -0.23,
+      "turnover_yi": 327.2,
       "turnover_unit": "億韓元",
-      "volume_lots": 140394
+      "volume_lots": 147710
     }
   ],
   "watch_next_day": [
