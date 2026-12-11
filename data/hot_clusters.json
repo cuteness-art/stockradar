@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026/12/11 23:09:31",
+  "updated_at": "2026/12/12 00:19:28",
   "retention_days": 90,
   "fetch_status": {
-    "富聯網": 105
+    "富聯網": 97
   },
   "failed_sources": [],
   "industry_stats": {
@@ -76,7 +76,7 @@
       },
       {
         "name": "千金股 / 高價股",
-        "count": 6,
+        "count": 7,
         "latest": "12/11"
       },
       {
@@ -117,13 +117,13 @@
         "latest": "12/11"
       },
       {
-        "name": "資安 / 軟體",
+        "name": "千金股 / 高價股",
         "count": 9,
         "latest": "12/11"
       },
       {
-        "name": "千金股 / 高價股",
-        "count": 8,
+        "name": "資安 / 軟體",
+        "count": 9,
         "latest": "12/11"
       },
       {
@@ -1476,6 +1476,21 @@
       "is_valid_theme": true
     },
     {
+      "id": "gn_a554dec6eaba0164",
+      "title": "《熱門族群》股王淚別萬元、股后也跌停 千金股持續縮水",
+      "source": "富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYmIyMWR4VTljeTZ4a0NHQnh3LU1QbzJEd0lGSGNNOEVQRXhRd3dRbGZxeUU1WkMxcUZMRzMxSm5McVBWUFNtMzhRaWxUcUo4OENWRTBoUkNmWjNLamdteEc4UzNTZEx1X1N0eEVMUENPM1loUnJGek1TbXh3T0x2VS1xVmpDRmpk?oc=5",
+      "published_ts": 1794902400,
+      "published_str": "2026/11/17 16:00:00",
+      "date_tag": "2026/11/17",
+      "industries": [
+        "千金股 / 高價股"
+      ],
+      "lead_codes": [],
+      "lead_stocks": [],
+      "is_valid_theme": true
+    },
+    {
       "id": "gn_5f8c54d4d8ceb3aa",
       "title": "《熱門族群》南亞、台勝科、南電跌停 台塑家族收盤全倒",
       "source": "富聯網",
@@ -1894,6 +1909,19 @@
       "industries": [
         "矽光子 / CPO"
       ],
+      "lead_codes": [],
+      "lead_stocks": [],
+      "is_valid_theme": true
+    },
+    {
+      "id": "gn_5bd8bd89e8466daf",
+      "title": "《熱門族群》面板雙虎高檔警報響！友達創高秒變臉 群創苦守5日線",
+      "source": "富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeUpqTXFmV1lfYzZDZTJvczJzYk9OSThwTWYzNENiZDI0U0Z1TEJ4dVljclBBYlN1WnJuYXdJalJlcTI1blQ3ZXMtclZSeU5GSV9fdDBwdWhvblpPZFM3a3ZkT3ZVLWFpWnYzQkZIZkhtRGREck0yS29SVjRJZEsxY0V3bDRHdEFv?oc=5",
+      "published_ts": 1791183600,
+      "published_str": "2026/10/05 15:00:00",
+      "date_tag": "2026/10/05",
+      "industries": [],
       "lead_codes": [],
       "lead_stocks": [],
       "is_valid_theme": true
