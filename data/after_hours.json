@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/10 19:24:05",
+  "updated_at": "2026/12/11 08:45:24",
   "data_as_of": "2026/12/10",
   "coverage": [
     "上市",
@@ -214,143 +214,143 @@
       "code": "6857",
       "name": "Advantest 愛德萬",
       "market": "東證",
-      "price": 27015.0,
-      "change_pct": 0.95,
-      "turnover_yi": 5271.4,
+      "price": 25885.0,
+      "change_pct": -4.18,
+      "turnover_yi": 1231.1,
       "turnover_unit": "億日圓",
-      "volume_lots": 19512700
+      "volume_lots": 4756000
     },
     {
       "code": "9984",
       "name": "SoftBank 軟銀集團",
       "market": "東證",
-      "price": 3458.0,
-      "change_pct": 4.79,
-      "turnover_yi": 3258.8,
+      "price": 3224.0,
+      "change_pct": -6.77,
+      "turnover_yi": 703.7,
       "turnover_unit": "億日圓",
-      "volume_lots": 94238100
+      "volume_lots": 21826400
     },
     {
       "code": "8035",
       "name": "Tokyo Electron 東京威力",
       "market": "東證",
-      "price": 8025.0,
-      "change_pct": -0.66,
-      "turnover_yi": 1937.3,
+      "price": 7748.0,
+      "change_pct": -3.45,
+      "turnover_yi": 567.8,
       "turnover_unit": "億日圓",
-      "volume_lots": 24140600
-    },
-    {
-      "code": "8306",
-      "name": "MUFG 三菱日聯",
-      "market": "東證",
-      "price": 3184.0,
-      "change_pct": 0.54,
-      "turnover_yi": 947.5,
-      "turnover_unit": "億日圓",
-      "volume_lots": 29758900
+      "volume_lots": 7328800
     },
     {
       "code": "9983",
       "name": "Fast Retailing 迅銷",
       "market": "東證",
-      "price": 79840.0,
-      "change_pct": 1.31,
-      "turnover_yi": 799.2,
+      "price": 77840.0,
+      "change_pct": -2.51,
+      "turnover_yi": 552.9,
       "turnover_unit": "億日圓",
-      "volume_lots": 1001000
+      "volume_lots": 710300
+    },
+    {
+      "code": "8306",
+      "name": "MUFG 三菱日聯",
+      "market": "東證",
+      "price": 3127.0,
+      "change_pct": -1.79,
+      "turnover_yi": 474.9,
+      "turnover_unit": "億日圓",
+      "volume_lots": 15188500
     },
     {
       "code": "6758",
       "name": "Sony 索尼",
       "market": "東證",
-      "price": 4118.0,
-      "change_pct": -1.95,
-      "turnover_yi": 757.3,
+      "price": 4089.0,
+      "change_pct": -0.7,
+      "turnover_yi": 342.0,
       "turnover_unit": "億日圓",
-      "volume_lots": 18391100
-    },
-    {
-      "code": "7011",
-      "name": "三菱重工",
-      "market": "東證",
-      "price": 3071.0,
-      "change_pct": 1.32,
-      "turnover_yi": 504.0,
-      "turnover_unit": "億日圓",
-      "volume_lots": 16412600
+      "volume_lots": 8364000
     },
     {
       "code": "7203",
       "name": "Toyota 豐田汽車",
       "market": "東證",
-      "price": 3373.0,
-      "change_pct": 0.15,
-      "turnover_yi": 464.5,
+      "price": 3374.0,
+      "change_pct": 0.03,
+      "turnover_yi": 225.0,
       "turnover_unit": "億日圓",
-      "volume_lots": 13770600
+      "volume_lots": 6668000
+    },
+    {
+      "code": "7011",
+      "name": "三菱重工",
+      "market": "東證",
+      "price": 3024.0,
+      "change_pct": -1.53,
+      "turnover_yi": 215.5,
+      "turnover_unit": "億日圓",
+      "volume_lots": 7125500
     }
   ],
   "kr": [
     {
-      "code": "005930",
-      "name": "Samsung 三星電子",
-      "market": "韓股",
-      "price": 186900.0,
-      "change_pct": 2.47,
-      "turnover_yi": 67570.8,
-      "turnover_unit": "億韓元",
-      "volume_lots": 36153459
-    },
-    {
       "code": "000660",
       "name": "SK Hynix SK海力士",
       "market": "韓股",
-      "price": 1268000.0,
-      "change_pct": 3.17,
-      "turnover_yi": 51825.6,
+      "price": 1182000.0,
+      "change_pct": -6.78,
+      "turnover_yi": 5381.0,
       "turnover_unit": "億韓元",
-      "volume_lots": 4087195
+      "volume_lots": 455243
     },
     {
-      "code": "005380",
-      "name": "Hyundai 現代汽車",
+      "code": "005930",
+      "name": "Samsung 三星電子",
       "market": "韓股",
-      "price": 278000.0,
-      "change_pct": 1.28,
-      "turnover_yi": 2027.4,
+      "price": 177700.0,
+      "change_pct": -4.92,
+      "turnover_yi": 4688.9,
       "turnover_unit": "億韓元",
-      "volume_lots": 729296
+      "volume_lots": 2638670
     },
     {
       "code": "068270",
       "name": "Celltrion",
       "market": "韓股",
-      "price": 220500.0,
-      "change_pct": -0.68,
-      "turnover_yi": 1703.5,
+      "price": 221000.0,
+      "change_pct": 0.23,
+      "turnover_yi": 143.6,
       "turnover_unit": "億韓元",
-      "volume_lots": 772579
+      "volume_lots": 64956
     },
     {
       "code": "035420",
       "name": "NAVER",
       "market": "韓股",
-      "price": 164500.0,
-      "change_pct": 0.49,
-      "turnover_yi": 1686.6,
+      "price": 159400.0,
+      "change_pct": -3.1,
+      "turnover_yi": 133.8,
       "turnover_unit": "億韓元",
-      "volume_lots": 1025299
+      "volume_lots": 83968
+    },
+    {
+      "code": "005380",
+      "name": "Hyundai 現代汽車",
+      "market": "韓股",
+      "price": 268000.0,
+      "change_pct": -3.6,
+      "turnover_yi": 129.1,
+      "turnover_unit": "億韓元",
+      "volume_lots": 48174
     },
     {
       "code": "373220",
       "name": "LG Energy Solution",
       "market": "韓股",
-      "price": 340000.0,
-      "change_pct": 2.26,
-      "turnover_yi": 1117.6,
+      "price": 334500.0,
+      "change_pct": -1.62,
+      "turnover_yi": 80.1,
       "turnover_unit": "億韓元",
-      "volume_lots": 328713
+      "volume_lots": 23939
     }
   ],
   "watch_next_day": [
