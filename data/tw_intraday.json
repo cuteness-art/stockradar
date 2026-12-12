@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/11 20:10:19",
+  "updated_at": "2026/12/12 08:51:42",
   "data_as_of": "2026/12/11",
   "coverage": [
     "上市",
@@ -10,9 +10,9 @@
   "indices": [
     {
       "name": "加權指數",
-      "price": 36814.39,
-      "change": -2065.73,
-      "change_pct": -5.31
+      "price": 38880.12,
+      "change": 246.83,
+      "change_pct": 0.64
     },
     {
       "name": "櫃買指數",
@@ -22,9 +22,9 @@
     },
     {
       "name": "日經225",
-      "price": 57564.61,
-      "change": -2249.43,
-      "change_pct": -3.76
+      "price": 59814.04,
+      "change": 459.05,
+      "change_pct": 0.77
     }
   ],
   "distribution": [
