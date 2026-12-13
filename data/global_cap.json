@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/12 20:14:31",
+  "updated_at": "2026/12/13 17:56:28",
   "items": [
     {
       "symbol": "AAPL",
@@ -65,11 +65,11 @@
       "symbol": "2222.SR",
       "name": "Saudi Aramco",
       "domain": "aramco.com",
-      "market_cap_usd": 1788899408854.09,
-      "perf_1m": 6.35,
-      "perf_3m": 4.15,
-      "perf_6m": 3.75,
-      "perf_ytd": 18.66,
+      "market_cap_usd": 1766272077049.42,
+      "perf_1m": 3.31,
+      "perf_3m": 4.51,
+      "perf_6m": 1.75,
+      "perf_ytd": 17.16,
       "detail_url": "https://finance.yahoo.com/quote/2222.SR",
       "rank": 6
     },
