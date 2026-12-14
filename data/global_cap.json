@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/13 17:56:28",
+  "updated_at": "2026/12/14 18:35:16",
   "items": [
     {
       "symbol": "AAPL",
@@ -62,18 +62,6 @@
       "rank": 5
     },
     {
-      "symbol": "2222.SR",
-      "name": "Saudi Aramco",
-      "domain": "aramco.com",
-      "market_cap_usd": 1766272077049.42,
-      "perf_1m": 3.31,
-      "perf_3m": 4.51,
-      "perf_6m": 1.75,
-      "perf_ytd": 17.16,
-      "detail_url": "https://finance.yahoo.com/quote/2222.SR",
-      "rank": 6
-    },
-    {
       "symbol": "META",
       "name": "Meta Platforms",
       "domain": "meta.com",
@@ -83,7 +71,7 @@
       "perf_6m": 21.44,
       "perf_ytd": 4.4,
       "detail_url": "https://finance.yahoo.com/quote/META",
-      "rank": 7
+      "rank": 6
     },
     {
       "symbol": "TSM",
@@ -95,6 +83,18 @@
       "perf_6m": -21.47,
       "perf_ytd": 10.11,
       "detail_url": "https://finance.yahoo.com/quote/TSM",
+      "rank": 7
+    },
+    {
+      "symbol": "2222.SR",
+      "name": "Saudi Aramco",
+      "domain": "aramco.com",
+      "market_cap_usd": 1704018060084.8,
+      "perf_1m": 1.44,
+      "perf_3m": 4.36,
+      "perf_6m": 1.97,
+      "perf_ytd": 16.72,
+      "detail_url": "https://finance.yahoo.com/quote/2222.SR",
       "rank": 8
     },
     {
@@ -161,11 +161,11 @@
       "symbol": "005930.KS",
       "name": "Samsung",
       "domain": "samsung.com",
-      "market_cap_usd": 865338103613.89,
-      "perf_1m": -15.43,
-      "perf_3m": -33.6,
-      "perf_6m": -40.78,
-      "perf_ytd": 49.72,
+      "market_cap_usd": 860905393222.13,
+      "perf_1m": -14.81,
+      "perf_3m": -33.63,
+      "perf_6m": -40.22,
+      "perf_ytd": 49.38,
       "detail_url": "https://finance.yahoo.com/quote/005930.KS",
       "rank": 14
     },
@@ -209,11 +209,11 @@
       "symbol": "0700.HK",
       "name": "Tencent 騰訊",
       "domain": "tencent.com",
-      "market_cap_usd": 399284778647.42,
-      "perf_1m": -12.94,
-      "perf_3m": -18.95,
-      "perf_6m": -25.11,
-      "perf_ytd": -41.36,
+      "market_cap_usd": 403755950206.49,
+      "perf_1m": -9.16,
+      "perf_3m": -18.44,
+      "perf_6m": -23.59,
+      "perf_ytd": -40.69,
       "detail_url": "https://finance.yahoo.com/quote/0700.HK",
       "rank": 18
     },
