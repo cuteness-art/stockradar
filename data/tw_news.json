@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/14 22:09:01",
+  "updated_at": "2026/12/14 23:32:14",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,30 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6693335",
+      "title": "跳槽最高加薪70% 回鍋最高加40%！鴻海、塔塔搶人搶到iPhone出貨延誤",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6693335",
+      "published_ts": 1797260124,
+      "published_str": "2026/12/14 22:55:24"
+    },
+    {
+      "id": "cnyes_6693296",
+      "title": "鉅亨速報 - Factset 最新調查：和碩(4938-TW)EPS預估下修至5.75元，預估目標價為99元",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6693296",
+      "published_ts": 1797257480,
+      "published_str": "2026/12/14 22:11:20"
+    },
+    {
+      "id": "cnyes_6693295",
+      "title": "鉅亨速報 - Factset 最新調查：長榮(2603-TW)EPS預估上修至48.7元，預估目標價為280元",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6693295",
+      "published_ts": 1797257477,
+      "published_str": "2026/12/14 22:11:17"
+    },
     {
       "id": "cnyes_6693224",
       "title": "公股4金2銀前11月賺1518億創高 兆豐稱雙冠王 華南彰銀躍3百億及2百億俱樂部",
