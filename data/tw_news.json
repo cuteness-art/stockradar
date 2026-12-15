@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/14 23:32:14",
+  "updated_at": "2026/12/15 19:09:44",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,246 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6684587",
+      "title": "台灣大10年打造女子高球國際舞台千萬獎金6國108名好手齊聚  決賽登韓國直播平台",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6684587",
+      "published_ts": 1797332346,
+      "published_str": "2026/12/15 18:59:06"
+    },
+    {
+      "id": "cnyes_6684684",
+      "title": "中華電信以IOWN榮獲2026世界通訊大獎「基礎建設獎」金獎「以光代電」打破跨國AI算力疆界",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6684684",
+      "published_ts": 1797331735,
+      "published_str": "2026/12/15 18:48:55"
+    },
+    {
+      "id": "cnyes_6694536",
+      "title": "外資翻空賣89億元 砍00406A 7.8萬張、期貨淨空單增1497口",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694536",
+      "published_ts": 1797331640,
+      "published_str": "2026/12/15 18:47:20"
+    },
+    {
+      "id": "cnyes_6694533",
+      "title": "搶灘2031年綠電併網商機！離岸風電3-3期選商揭榜 大肚一號、渢妙三號過關",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694533",
+      "published_ts": 1797331395,
+      "published_str": "2026/12/15 18:43:15"
+    },
+    {
+      "id": "cnyes_6694534",
+      "title": "蕭美琴：數位韌性須建立主動防禦 六大主軸與民間產業建立系統性合作",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694534",
+      "published_ts": 1797331188,
+      "published_str": "2026/12/15 18:39:48"
+    },
+    {
+      "id": "cnyes_6684562",
+      "title": "仲恩預計明年1月中旬掛牌上市 目標明年取得台日雙藥證",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6684562",
+      "published_ts": 1797330768,
+      "published_str": "2026/12/15 18:32:48"
+    },
+    {
+      "id": "cnyes_6694523",
+      "title": "遠東生技2027年力拼成長 闕壯群：規劃Q2後送件申請IPO上櫃",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694523",
+      "published_ts": 1797330407,
+      "published_str": "2026/12/15 18:26:47"
+    },
+    {
+      "id": "cnyes_6694444",
+      "title": "台股又崩，恐迎關鍵變盤！【7717萊德光電-KY】⊕【2374佳能】⊕ 【2359所羅門】⊕【2471資通】⊕",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694444",
+      "published_ts": 1797329183,
+      "published_str": "2026/12/15 18:06:23"
+    },
+    {
+      "id": "cnyes_6694428",
+      "title": "〈台幣〉股匯雙殺 貶7.8分收在33.118元續探底部支撐",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694428",
+      "published_ts": 1797328803,
+      "published_str": "2026/12/15 18:00:03"
+    },
+    {
+      "id": "cnyes_6694423",
+      "title": "用AI打考績炒魷魚將違法！首部AI勞動權益指引問世 揭5大保障及4敏感紅線",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694423",
+      "published_ts": 1797328548,
+      "published_str": "2026/12/15 17:55:48"
+    },
+    {
+      "id": "cnyes_6694409",
+      "title": "富邦金11月僅賺2.2億元有原因！前11月保留盈餘影響數達2663億元、每股18.73元",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694409",
+      "published_ts": 1797328268,
+      "published_str": "2026/12/15 17:51:08"
+    },
+    {
+      "id": "cnyes_6694421",
+      "title": "川寶科技完成四大事業群布局迎接AI及先進封裝龐大商機",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694421",
+      "published_ts": 1797327375,
+      "published_str": "2026/12/15 17:36:15"
+    },
+    {
+      "id": "cnyes_6694374",
+      "title": "72萬股東看過來！00406A連5期配息0.138元 1/4除息",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694374",
+      "published_ts": 1797326837,
+      "published_str": "2026/12/15 17:27:17"
+    },
+    {
+      "id": "cnyes_6694404",
+      "title": "貿聯獲UL Solutions廠內見證測試資格 加速AI資料中心創新布局",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694404",
+      "published_ts": 1797326774,
+      "published_str": "2026/12/15 17:26:14"
+    },
+    {
+      "id": "cnyes_6694405",
+      "title": "利空淬煉底部、AI概念股探底、資安軍工撐盤、國巨、立端、佳能⊕",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694405",
+      "published_ts": 1797326699,
+      "published_str": "2026/12/15 17:24:59"
+    },
+    {
+      "id": "cnyes_6694373",
+      "title": "鋼鐵業迎利多！財部拍板電磁鋼品反傾銷稅 韓廠最高59.35%陸廠26.44%溯自6月",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694373",
+      "published_ts": 1797326460,
+      "published_str": "2026/12/15 17:21:00"
+    },
+    {
+      "id": "cnyes_6694332",
+      "title": "台股劇震近千點卻藏大訊號？融資竟殺回32000點起漲區，超跌反攻後波段低點將現？",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694332",
+      "published_ts": 1797324504,
+      "published_str": "2026/12/15 16:48:24"
+    },
+    {
+      "id": "cnyes_6694317",
+      "title": "AI絕不泡沫！龔明鑫頒獎AI轉型百強 曝傳產AI滲透率「倍增」衝50%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694317",
+      "published_ts": 1797323629,
+      "published_str": "2026/12/15 16:33:49"
+    },
+    {
+      "id": "cnyes_6694315",
+      "title": "國泰台大估台灣央行12月可望升息半碼 明年GDP成長5.1%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694315",
+      "published_ts": 1797323498,
+      "published_str": "2026/12/15 16:31:38"
+    },
+    {
+      "id": "cnyes_6694259",
+      "title": "達運拓車載顯示應用 攜工研院合作「智慧座艙關鍵零組件發展推動計畫」",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694259",
+      "published_ts": 1797322971,
+      "published_str": "2026/12/15 16:22:51"
+    },
+    {
+      "id": "cnyes_6694314",
+      "title": "00427A 滙豐PLUS台灣AI動能主動式ETF募集！AI股漲多怕追高，還有什麼布局關鍵？",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694314",
+      "published_ts": 1797322732,
+      "published_str": "2026/12/15 16:18:52"
+    },
+    {
+      "id": "cnyes_6694225",
+      "title": "〈一詮法說〉ASIC、800G/1.6T 網通雙引擎 散熱片全自動線明年1月底完工",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694225",
+      "published_ts": 1797322205,
+      "published_str": "2026/12/15 16:10:05"
+    },
+    {
+      "id": "cnyes_6694210",
+      "title": "輝達晶片走私案牽出阿里巴巴高層 旗下公司曾租用60台技嘉AI伺服器",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694210",
+      "published_ts": 1797322154,
+      "published_str": "2026/12/15 16:09:14"
+    },
+    {
+      "id": "cnyes_6694216",
+      "title": "〈台股盤後〉台積電跌50元退守2,000元 電金通殺大盤挫926點守3萬6",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694216",
+      "published_ts": 1797321441,
+      "published_str": "2026/12/15 15:57:21"
+    },
+    {
+      "id": "cnyes_6694213",
+      "title": "〈一詮法說〉直球回應AI雜音 明年散熱營收占比衝逾6成 客戶擴產訂單喊至2028年",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694213",
+      "published_ts": 1797321180,
+      "published_str": "2026/12/15 15:53:00"
+    },
+    {
+      "id": "cnyes_6694146",
+      "title": "台積電2029先進封裝路線圖拆解：SRAM儲存頻寬最高提升830倍　封裝競賽成AI算力新戰場",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694146",
+      "published_ts": 1797321004,
+      "published_str": "2026/12/15 15:50:04"
+    },
+    {
+      "id": "cnyes_6684563",
+      "title": "麗升能源工程與發電售電業務帶動營運 聚焦五大業務加速轉型",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6684563",
+      "published_ts": 1797320543,
+      "published_str": "2026/12/15 15:42:23"
+    },
+    {
+      "id": "cnyes_6694201",
+      "title": "防詐不等受騙才開始 凱基人壽鎖定五大弱勢族群推金融防詐教育",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694201",
+      "published_ts": 1797319967,
+      "published_str": "2026/12/15 15:32:47"
+    },
+    {
+      "id": "cnyes_6694175",
+      "title": "明基材攜手台大醫院發表診間快速檢測套組 突破慢性傷口照護困境",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694175",
+      "published_ts": 1797319450,
+      "published_str": "2026/12/15 15:24:10"
+    },
+    {
+      "id": "cnyes_6694154",
+      "title": "鴻海首獲穆迪A2信用評等 展望「穩定」",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694154",
+      "published_ts": 1797318410,
+      "published_str": "2026/12/15 15:06:50"
+    },
     {
       "id": "cnyes_6693335",
       "title": "跳槽最高加薪70% 回鍋最高加40%！鴻海、塔塔搶人搶到iPhone出貨延誤",
