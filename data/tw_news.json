@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/15 19:09:44",
+  "updated_at": "2026/12/15 19:29:45",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,14 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6694555",
+      "title": "耶誕送暖大稻埕！兆豐銀總座赴70年歷史德星幼兒園與150幼童同歡",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694555",
+      "published_ts": 1797333518,
+      "published_str": "2026/12/15 19:18:38"
+    },
     {
       "id": "cnyes_6684587",
       "title": "台灣大10年打造女子高球國際舞台千萬獎金6國108名好手齊聚  決賽登韓國直播平台",
