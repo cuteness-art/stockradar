@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/15 19:29:45",
+  "updated_at": "2026/12/16 04:14:44",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,110 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6694748",
+      "title": "牧德IPO來首度以庫藏股護盤 將在600元以下買回800張",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694748",
+      "published_ts": 1797352907,
+      "published_str": "2026/12/16 00:41:47"
+    },
+    {
+      "id": "cnyes_6694745",
+      "title": "搶進柔新經濟特區商機！台中銀新山服務處開業 成首家插旗柔佛台資銀",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694745",
+      "published_ts": 1797351714,
+      "published_str": "2026/12/16 00:21:54"
+    },
+    {
+      "id": "cnyes_6694741",
+      "title": "防駭客遠端操控手機 中信銀推多重驗證與「手機搖一搖」機制",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694741",
+      "published_ts": 1797351384,
+      "published_str": "2026/12/16 00:16:24"
+    },
+    {
+      "id": "cnyes_6692005",
+      "title": "〈明昌國際登興櫃〉二代張庭維領軍開啟二次創業 串聯台灣製造與歐美通路",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6692005",
+      "published_ts": 1797350942,
+      "published_str": "2026/12/16 00:09:02"
+    },
+    {
+      "id": "cnyes_6694731",
+      "title": "股市巨震壽險承壓！13家金控11月獲利月減36% 前11月仍大賺6907億元",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694731",
+      "published_ts": 1797350051,
+      "published_str": "2026/12/15 23:54:11"
+    },
+    {
+      "id": "cnyes_6694333",
+      "title": "〈明昌國際登興櫃〉參考價42元！搶攻AI機櫃與無人機商機 2027營運拚雙位數成長",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694333",
+      "published_ts": 1797348488,
+      "published_str": "2026/12/15 23:28:08"
+    },
+    {
+      "id": "cnyes_6694701",
+      "title": "油價逼近3個月低點 台塑化Q4避險未實現損失約504萬美元",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694701",
+      "published_ts": 1797339541,
+      "published_str": "2026/12/15 20:59:01"
+    },
+    {
+      "id": "cnyes_6694656",
+      "title": "台灣錢淹腳目！金融AUM大增近16兆 PwC曝國銀搶挖角設家辦團隊「真相」",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694656",
+      "published_ts": 1797337486,
+      "published_str": "2026/12/15 20:24:46"
+    },
+    {
+      "id": "cnyes_6694677",
+      "title": "致伸與美律董事會通過股份交換深化聲學合作 換股比例1比1.35明年1月底前完成交易",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694677",
+      "published_ts": 1797337257,
+      "published_str": "2026/12/15 20:20:57"
+    },
+    {
+      "id": "cnyes_6694655",
+      "title": "鉅亨速報 - Factset 最新調查：矽力-KY(6415-TW)目標價調降至492.75元，幅度約3.19%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694655",
+      "published_ts": 1797336623,
+      "published_str": "2026/12/15 20:10:23"
+    },
+    {
+      "id": "cnyes_6694654",
+      "title": "鉅亨速報 - Factset 最新調查：文曄(3036-TW)目標價調降至238元，幅度約4.03%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694654",
+      "published_ts": 1797336622,
+      "published_str": "2026/12/15 20:10:22"
+    },
+    {
+      "id": "cnyes_6694630",
+      "title": "5GW達成！ 港務公司邀台船舉辦綠能座談會 聚焦風電運維與工程港埠需求",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694630",
+      "published_ts": 1797336313,
+      "published_str": "2026/12/15 20:05:13"
+    },
+    {
+      "id": "cnyes_6694611",
+      "title": "台塑決議通過發行百億元公司債 籌資用於擴建廠房、充實營運資金",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694611",
+      "published_ts": 1797334524,
+      "published_str": "2026/12/15 19:35:24"
+    },
     {
       "id": "cnyes_6694555",
       "title": "耶誕送暖大稻埕！兆豐銀總座赴70年歷史德星幼兒園與150幼童同歡",
@@ -41,7 +145,7 @@
     },
     {
       "id": "cnyes_6694533",
-      "title": "搶灘2031年綠電併網商機！離岸風電3-3期選商揭榜 大肚一號、渢妙三號過關",
+      "title": "搶灘2031年綠電併網商機！風電3-3期選商揭榜 大肚一號、渢妙三號過關",
       "source": "鉅亨網",
       "url": "https://news.cnyes.com/news/id/6694533",
       "published_ts": 1797331395,
