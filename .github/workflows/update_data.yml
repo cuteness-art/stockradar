@@ -13,22 +13,11 @@ on:
           - tw
           - us_global
           - news
-  schedule:
-    # 1. 每日早上 07:00 (UTC 23:00) 更新全球市值與美股排行
-    - cron: "0 23 * * *"
-    # 2. 週二至週六早上 07:30 (UTC 23:30 週一至週五) 補抓台日韓盤後（若前日收盤後證交所 OpenAPI 延遲，隔日開盤前自動補齊上市＋上櫃）
-    - cron: "30 23 * * 1-5"
-    # 3. 週一至週五 15:45 (UTC 07:45) 更新台日韓盤後追蹤
-    - cron: "45 7 * * 1-5"
-    # 4. 盤中主力時段（週一至週五 09:00~14:00 CST = UTC 01:00~05:59）每 15 分鐘更新台股新聞與熱門族群（避開整點與半點尖峰）
-    - cron: "7,22,37,52 1-5 * * 1-5"
-    # 5. 其餘新聞時段（週一至週五 08:00~09:00 與 14:00~22:59 CST = UTC 00:00 與 06:00~14:59）每 30 分鐘更新（避開整點與半點尖峰）
-    - cron: "13,43 0,6-14 * * 1-5"
 
 # 預設移除所有權限，僅在需要的 job 中最小化授權
 permissions: {}
 
-# 避免手動與排程重疊執行造成 git push 衝突
+# 避免短時間內重複觸發造成 git push 衝突
 concurrency:
   group: update-stockradar-data
   cancel-in-progress: false
@@ -54,23 +43,13 @@ jobs:
 
       - name: Run data scripts
         env:
-          EVENT_NAME: ${{ github.event_name }}
-          EVENT_SCHEDULE: ${{ github.event.schedule }}
           INPUT_TASK: ${{ github.event.inputs.task }}
         run: |
           set -euo pipefail
-          if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
-            case "$INPUT_TASK" in
-              all|tw|us_global|news) TASK="$INPUT_TASK" ;;
-              *) echo "Invalid task: $INPUT_TASK" >&2; exit 1 ;;
-            esac
-          elif [ "$EVENT_SCHEDULE" = "0 23 * * *" ]; then
-            TASK="us_global"
-          elif [ "$EVENT_SCHEDULE" = "45 7 * * 1-5" ] || [ "$EVENT_SCHEDULE" = "30 23 * * 1-5" ]; then
-            TASK="tw"
-          else
-            TASK="news"
-          fi
+          case "$INPUT_TASK" in
+            all|tw|us_global|news) TASK="$INPUT_TASK" ;;
+            *) echo "Invalid task: $INPUT_TASK" >&2; exit 1 ;;
+          esac
           python scripts/run_all.py --task "$TASK"
 
       # 即使上一步失敗（有任務出錯）也提交已成功更新的檔案；整體 job 仍會顯示失敗
