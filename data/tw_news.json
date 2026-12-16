@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/16 13:15:00",
+  "updated_at": "2026/12/16 19:45:36",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,246 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6695143",
+      "title": "AI需求推升買氣 台光電與大立光今年計砸137億元在台購地高達11筆",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695143",
+      "published_ts": 1797421184,
+      "published_str": "2026/12/16 19:39:44"
+    },
+    {
+      "id": "cnyes_6695146",
+      "title": "台股大V轉外資竟買超不到1億元  外資連2賣台積電、倒貨3檔金融股",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695146",
+      "published_ts": 1797421146,
+      "published_str": "2026/12/16 19:39:06"
+    },
+    {
+      "id": "cnyes_6695141",
+      "title": "和運租車整合移動服務 斥資逾3.6億元買下和雲全數股權",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695141",
+      "published_ts": 1797421012,
+      "published_str": "2026/12/16 19:36:52"
+    },
+    {
+      "id": "cnyes_6695140",
+      "title": "環球購物重磅找來日本atré合作！車站升級範圍涵蓋台鐵、機捷這些據點",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695140",
+      "published_ts": 1797420142,
+      "published_str": "2026/12/16 19:22:22"
+    },
+    {
+      "id": "cnyes_6695136",
+      "title": "搶攻AI記憶體商機！兆豐銀主辦宇瞻50億元聯貸 超額認購1.43倍",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695136",
+      "published_ts": 1797419849,
+      "published_str": "2026/12/16 19:17:29"
+    },
+    {
+      "id": "cnyes_6695135",
+      "title": "AI追價意願歸零！摩根：43%全球經理人變心 轉向銀行保險類股",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695135",
+      "published_ts": 1797418727,
+      "published_str": "2026/12/16 18:58:47"
+    },
+    {
+      "id": "cnyes_6695132",
+      "title": "中鴻明年元月內銷開平盤 降低下游採購成本波動風險",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695132",
+      "published_ts": 1797418408,
+      "published_str": "2026/12/16 18:53:28"
+    },
+    {
+      "id": "cnyes_6684686",
+      "title": "AI融資烏雲籠罩市場憂影響AI產業 童子賢重申AI重要性",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6684686",
+      "published_ts": 1797417582,
+      "published_str": "2026/12/16 18:39:42"
+    },
+    {
+      "id": "cnyes_6695128",
+      "title": "大摩也按讚！大幅上修台灣2027年GDP衝8.7% 看好AI引擎「馬力全開」",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695128",
+      "published_ts": 1797417256,
+      "published_str": "2026/12/16 18:34:16"
+    },
+    {
+      "id": "cnyes_6695127",
+      "title": "皇家可口看明年冰品及急凍熟麵雙成長 另增冷凍麵糰經銷新業務",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695127",
+      "published_ts": 1797417198,
+      "published_str": "2026/12/16 18:33:18"
+    },
+    {
+      "id": "cnyes_6695129",
+      "title": "凱基銀深化私銀業務 攜開發資本推首檔未具證基金布局全球私募",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695129",
+      "published_ts": 1797417122,
+      "published_str": "2026/12/16 18:32:02"
+    },
+    {
+      "id": "cnyes_6695130",
+      "title": "慧友台灣精品獎五箭齊發創歷年新高 深化輝達與高通平台搶攻Physical AI商機",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695130",
+      "published_ts": 1797417046,
+      "published_str": "2026/12/16 18:30:46"
+    },
+    {
+      "id": "cnyes_6695115",
+      "title": "秀泰影城預計明年1月上旬登錄興櫃 北高新據點加入明年營運成長",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695115",
+      "published_ts": 1797416901,
+      "published_str": "2026/12/16 18:28:21"
+    },
+    {
+      "id": "cnyes_6695126",
+      "title": "展新投顧估聯準會2027下半年重啟降息 股債迎布局契機",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695126",
+      "published_ts": 1797416707,
+      "published_str": "2026/12/16 18:25:07"
+    },
+    {
+      "id": "cnyes_6695123",
+      "title": "彩虹到向陽計畫 台塑集團前總裁王文淵現身頒獎",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695123",
+      "published_ts": 1797415791,
+      "published_str": "2026/12/16 18:09:51"
+    },
+    {
+      "id": "cnyes_6684685",
+      "title": "華城明年AIDC營收比重逾2成 訂單能見度看至2030年",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6684685",
+      "published_ts": 1797415437,
+      "published_str": "2026/12/16 18:03:57"
+    },
+    {
+      "id": "cnyes_6695122",
+      "title": "00919換股8進8出！新增IC通路雙雄、威剛、技嘉 剔除瑞昱、中信金",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695122",
+      "published_ts": 1797415154,
+      "published_str": "2026/12/16 17:59:14"
+    },
+    {
+      "id": "cnyes_6695118",
+      "title": "核三研議公投通過 三三會提三建言籲核二、三廠應儘快落地重啟",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695118",
+      "published_ts": 1797414379,
+      "published_str": "2026/12/16 17:46:19"
+    },
+    {
+      "id": "cnyes_6695119",
+      "title": "全台房市10月預售成交量回升並創近19個月新高　北部有雙位數年增",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695119",
+      "published_ts": 1797414241,
+      "published_str": "2026/12/16 17:44:01"
+    },
+    {
+      "id": "cnyes_6695117",
+      "title": "聯電攜手Silicon Box搶攻AI商機 面板級封裝整合達里程碑",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695117",
+      "published_ts": 1797413495,
+      "published_str": "2026/12/16 17:31:35"
+    },
+    {
+      "id": "cnyes_6692969",
+      "title": "台鋼3.0啟動 集結五虎攻光通訊生態系 友訊扮出海口明年Q4啟動出貨",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6692969",
+      "published_ts": 1797413314,
+      "published_str": "2026/12/16 17:28:34"
+    },
+    {
+      "id": "cnyes_6695109",
+      "title": "〈中華信評展望〉銀行業2027放款估增6%至8% 壽險緊盯外匯風險與市場波動",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695109",
+      "published_ts": 1797413249,
+      "published_str": "2026/12/16 17:27:29"
+    },
+    {
+      "id": "cnyes_6695094",
+      "title": "普發1萬年前領得到？財長喊話1月5日是關鍵 力拚春節前入帳",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695094",
+      "published_ts": 1797413128,
+      "published_str": "2026/12/16 17:25:28"
+    },
+    {
+      "id": "cnyes_6695114",
+      "title": "台股Ｖ轉關鍵密碼？買對有靠山，下一波主流曝光！",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695114",
+      "published_ts": 1797413101,
+      "published_str": "2026/12/16 17:25:01"
+    },
+    {
+      "id": "cnyes_6695112",
+      "title": "盤中狂震2000點、尾盤爆近8900億天量！歷史級轉折訊號亮燈，聰明錢正棄守轉攻？",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695112",
+      "published_ts": 1797412700,
+      "published_str": "2026/12/16 17:18:20"
+    },
+    {
+      "id": "cnyes_6695111",
+      "title": "裕慶擬以146億元收購鴻豐集團 擴AIDC供電與儲能商機布局",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695111",
+      "published_ts": 1797412501,
+      "published_str": "2026/12/16 17:15:01"
+    },
+    {
+      "id": "cnyes_6695108",
+      "title": "鼎基明年成長樂觀獲利衝新高 切入先進製程、低軌衛星應用",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695108",
+      "published_ts": 1797412421,
+      "published_str": "2026/12/16 17:13:41"
+    },
+    {
+      "id": "cnyes_6695095",
+      "title": "〈中華信評展望〉AI為2027關鍵變數 預估台灣央行利率持平、GDP成長4.3%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695095",
+      "published_ts": 1797412182,
+      "published_str": "2026/12/16 17:09:42"
+    },
+    {
+      "id": "cnyes_6695098",
+      "title": "止跌契機浮現、發財機會降臨、鎖定被錯殺的成長飆股、國巨、智邦、世芯⊕、啟碁⊕",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695098",
+      "published_ts": 1797412048,
+      "published_str": "2026/12/16 17:07:28"
+    },
+    {
+      "id": "cnyes_6695097",
+      "title": "〈台幣〉貶轉升升值2分 仍壓在33元下等待央行利率決策",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695097",
+      "published_ts": 1797411680,
+      "published_str": "2026/12/16 17:01:20"
+    },
     {
       "id": "cnyes_6695038",
       "title": "愛立信看6G網路2030商轉 基地台升級感知功能搶攻國防、自駕商機",
@@ -222,6 +462,14 @@
       "url": "https://news.cnyes.com/news/id/6694828",
       "published_ts": 1797383131,
       "published_str": "2026/12/16 09:05:31"
+    },
+    {
+      "id": "tf_73b5a0d680e61b97",
+      "title": "TrendForce：EML、CW-DFB LD晶片成AI時代戰略資產，預估2031年市場需求達49.5億顆",
+      "source": "TrendForce",
+      "url": "https://www.trendforce.com.tw/presscenter/news/20261216-13354.html",
+      "published_ts": 1797382800,
+      "published_str": "2026/12/16 09:00:00"
     },
     {
       "id": "cnyes_6694802",
@@ -2158,78 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6686384",
       "published_ts": 1796811763,
       "published_str": "2026/12/09 18:22:43"
-    },
-    {
-      "id": "cnyes_6686383",
-      "title": "營收速報  - 高興昌(2008)11月營收1.66億元年增率高達63.38％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686383",
-      "published_ts": 1796811760,
-      "published_str": "2026/12/09 18:22:40"
-    },
-    {
-      "id": "cnyes_6686382",
-      "title": "營收速報  - 偉全(1465)11月營收2,864萬元年增率高達59.27％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686382",
-      "published_ts": 1796811758,
-      "published_str": "2026/12/09 18:22:38"
-    },
-    {
-      "id": "cnyes_6686381",
-      "title": "營收速報  - 利華(1423)11月營收933萬元年增率高達106.1％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686381",
-      "published_ts": 1796811756,
-      "published_str": "2026/12/09 18:22:36"
-    },
-    {
-      "id": "cnyes_6686380",
-      "title": "營收速報  - 宏洲(1413)11月營收2.18億元年增率高達41.87％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686380",
-      "published_ts": 1796811755,
-      "published_str": "2026/12/09 18:22:35"
-    },
-    {
-      "id": "tf_daba44068846b1ff",
-      "title": "TrendForce: 2025年全球通路SSD出貨量年減19%，前十大模組廠囊括95%市場",
-      "source": "TrendForce",
-      "url": "https://www.trendforce.com.tw/presscenter/news/20261209-13346.html",
-      "published_ts": 1796778000,
-      "published_str": "2026/12/09 09:00:00"
-    },
-    {
-      "id": "tf_a796fdfcf19457b6",
-      "title": "TrendForce: 2027 AI續寫科技新變局",
-      "source": "TrendForce",
-      "url": "https://www.trendforce.com.tw/presscenter/news/20261208-13343.html",
-      "published_ts": 1796691600,
-      "published_str": "2026/12/08 09:00:00"
-    },
-    {
-      "id": "tf_25a67590979383b1",
-      "title": "TrendForce: 北美訂單支撐，3Q26全球前五大Enterprise SSD品牌營收季增48.2%",
-      "source": "TrendForce",
-      "url": "https://www.trendforce.com.tw/presscenter/news/20261207-13340.html",
-      "published_ts": 1796605200,
-      "published_str": "2026/12/07 09:00:00"
-    },
-    {
-      "id": "tf_101485517a36d394",
-      "title": "TrendForce：美國強化晶片管制、期中選舉結果添資料中心建置變數，AI供應鏈成長動能恐承壓",
-      "source": "TrendForce",
-      "url": "https://www.trendforce.com.tw/presscenter/news/20261204-13337.html",
-      "published_ts": 1796346000,
-      "published_str": "2026/12/04 09:00:00"
-    },
-    {
-      "id": "tf_a856fda3688f95ba",
-      "title": "TrendForce: 3Q26全球前五大NAND Flash品牌營收季增25.2%，全產品漲價助Kioxia重回第三名",
-      "source": "TrendForce",
-      "url": "https://www.trendforce.com.tw/presscenter/news/20261202-13334.html",
-      "published_ts": 1796173200,
-      "published_str": "2026/12/02 09:00:00"
     }
   ]
 }

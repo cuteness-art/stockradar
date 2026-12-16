@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026/12/16 13:15:20",
+  "updated_at": "2026/12/16 19:45:56",
   "retention_days": 90,
   "fetch_status": {
-    "富聯網": 107
+    "富聯網": 103
   },
   "failed_sources": [],
   "industry_stats": {
@@ -118,7 +118,7 @@
       },
       {
         "name": "資安 / 軟體",
-        "count": 20,
+        "count": 21,
         "latest": "12/16"
       },
       {
@@ -1687,6 +1687,21 @@
       "is_valid_theme": true
     },
     {
+      "id": "gn_35fcd18ca8f248b6",
+      "title": "《熱門族群》大廠被駭+1！資安狂噴20檔漲停 遠傳小金雞樂透",
+      "source": "富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWGF1U1JNV3lxTHdzbEpmSTBmN0lKbmlHNGZCd3RVTnlpTG83SDhFTjdoLWtwekN5MWRrWlJzeVJGWlZlMkJzMkROMGw3d3dwbWJYbUFmYzhVWWQ4ZmVvbFh2Wlc1UG5OUXFXZ1RsMUNrWXNaeXpPSTBhVFpqRlhITzRJZE42UEtB?oc=5",
+      "published_ts": 1796269860,
+      "published_str": "2026/12/03 11:51:00",
+      "date_tag": "2026/12/03",
+      "industries": [
+        "資安 / 軟體"
+      ],
+      "lead_codes": [],
+      "lead_stocks": [],
+      "is_valid_theme": true
+    },
+    {
       "id": "gn_bcc37ec3a36fc302",
       "title": "《熱門族群》被動元件漲價點火 華新科、禾伸堂等多檔漲停",
       "source": "富聯網",
@@ -2697,6 +2712,19 @@
       "is_valid_theme": true
     },
     {
+      "id": "gn_7f4e5c436ddfade8",
+      "title": "《熱門族群》美系外資看好三領域促ODM台廠動能 喊買鴻海、緯穎、緯創",
+      "source": "富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeTZiZ0JiUUFadUc2TlpuS1lvSXhiUng2VHFBNVFNdTZ5eEstaWllckYyRER1bVhuU2tKb1oyVDdWVVBqY083WVB2aTRFblp0VzhLT05Cb0RMUkM1cmR5QVVOUmo3N2xQMUZzR196cUtDNWt1ekNxQ2oyZUFKb1R5T3JUUmdWSDdl?oc=5",
+      "published_ts": 1793257200,
+      "published_str": "2026/10/29 15:00:00",
+      "date_tag": "2026/10/29",
+      "industries": [],
+      "lead_codes": [],
+      "lead_stocks": [],
+      "is_valid_theme": true
+    },
+    {
       "id": "gn_5d1446cee036df6b",
       "title": "《熱門族群》千金股多頭總動員 玉晶光漲停衝新天價",
       "source": "富聯網",
@@ -3025,6 +3053,19 @@
       "is_valid_theme": true
     },
     {
+      "id": "gn_61fc6c592cdaab50",
+      "title": "《熱門族群》玻璃基板引爆買氣 面板雙虎漲停掀熱潮",
+      "source": "富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMTRXNTl3LWU2M1BBdDYzU0R4dWNmVlRlX2N0bFhZTU53UnI5bjF2VnpyVzQ1S1hEZl9GVmx4bll4WEJwLWFFMUFLMWprZmJHclRSdTdyUzhFbHR6OWxpWnJnQ1lTQl9lUk1TNXhUVXU4Yi05THcybldtaUprSDdwWHVjUXVwcDA2?oc=5",
+      "published_ts": 1790751600,
+      "published_str": "2026/09/30 15:00:00",
+      "date_tag": "2026/09/30",
+      "industries": [],
+      "lead_codes": [],
+      "lead_stocks": [],
+      "is_valid_theme": true
+    },
+    {
       "id": "gn_3bdfa0ac4f795d2c",
       "title": "《熱門族群》封測需求旺 京元電子、南茂擴產",
       "source": "富聯網",
@@ -3114,19 +3155,6 @@
       "published_ts": 1789714800,
       "published_str": "2026/09/18 15:00:00",
       "date_tag": "2026/09/18",
-      "industries": [],
-      "lead_codes": [],
-      "lead_stocks": [],
-      "is_valid_theme": true
-    },
-    {
-      "id": "gn_27f55f64a7fb95e8",
-      "title": "《熱門族群》外資大買推進！面板雙虎雙響砲 友達衝31、群創摸50元",
-      "source": "富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTHJWNFdYSG84cUFWNFdQVVVTRE91Mm1vVFVYZmRyZU5SUEt1dVQyV2puWHhYY1lJRVhJWEw2MFJsQy1lb1hsNVBJbDdDd01qbGJfZk55Q1NuRy1IM1M3LVQ1a3JsQnlvcG9SakhPRmpDaHdUcXFyRjl3OHpvVGFrdTZST3FLeHJ3?oc=5",
-      "published_ts": 1789628400,
-      "published_str": "2026/09/17 15:00:00",
-      "date_tag": "2026/09/17",
       "industries": [],
       "lead_codes": [],
       "lead_stocks": [],
