@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/16 19:45:36",
+  "updated_at": "2026/12/16 20:15:37",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,54 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6695156",
+      "title": "鉅亨速報 - Factset 最新調查：技嘉(2376-TW)EPS預估上修至41.06元，預估目標價為400元",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695156",
+      "published_ts": 1797423041,
+      "published_str": "2026/12/16 20:10:41"
+    },
+    {
+      "id": "cnyes_6695155",
+      "title": "鉅亨速報 - Factset 最新調查：穩懋(3105-TW)EPS預估下修至11.7元，預估目標價為675元",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695155",
+      "published_ts": 1797423039,
+      "published_str": "2026/12/16 20:10:39"
+    },
+    {
+      "id": "cnyes_6695154",
+      "title": "鉅亨速報 - Factset 最新調查：穩懋(3105-TW)目標價調降至675元，幅度約3.57%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695154",
+      "published_ts": 1797423022,
+      "published_str": "2026/12/16 20:10:22"
+    },
+    {
+      "id": "cnyes_6695148",
+      "title": "中信金斥310億元娶安泰銀 每股20.6元轉換溢價近2成、隆力約8.4元退場",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695148",
+      "published_ts": 1797423020,
+      "published_str": "2026/12/16 20:10:20"
+    },
+    {
+      "id": "cnyes_6695149",
+      "title": "美選後產業大洗牌！台經院張建一：加密貨幣與AI監管趨嚴 綠能「重返榮耀」",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695149",
+      "published_ts": 1797422566,
+      "published_str": "2026/12/16 20:02:46"
+    },
+    {
+      "id": "cnyes_6695150",
+      "title": "央行會議明登場 三三會林伯豐：傳產大環境仍艱辛、籲不應升息",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695150",
+      "published_ts": 1797422381,
+      "published_str": "2026/12/16 19:59:41"
+    },
     {
       "id": "cnyes_6695143",
       "title": "AI需求推升買氣 台光電與大立光今年計砸137億元在台購地高達11筆",
@@ -2358,54 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6686390",
       "published_ts": 1796811772,
       "published_str": "2026/12/09 18:22:52"
-    },
-    {
-      "id": "cnyes_6686389",
-      "title": "營收速報  - 台航(2617)11月營收4.89億元年增率高達31.64％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686389",
-      "published_ts": 1796811768,
-      "published_str": "2026/12/09 18:22:48"
-    },
-    {
-      "id": "cnyes_6686388",
-      "title": "營收速報  - 萬海(2615)11月營收231.32億元年增率高達113.09％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686388",
-      "published_ts": 1796811768,
-      "published_str": "2026/12/09 18:22:48"
-    },
-    {
-      "id": "cnyes_6686387",
-      "title": "營收速報  - 國揚(2505)11月營收1.72億元年增率高達144.04％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686387",
-      "published_ts": 1796811767,
-      "published_str": "2026/12/09 18:22:47"
-    },
-    {
-      "id": "cnyes_6686386",
-      "title": "營收速報  - 瑞軒(2489)11月營收28.48億元年增率高達48.47％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686386",
-      "published_ts": 1796811766,
-      "published_str": "2026/12/09 18:22:46"
-    },
-    {
-      "id": "cnyes_6686385",
-      "title": "營收速報  - 順德(2351)11月營收14.41億元年增率高達64.07％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686385",
-      "published_ts": 1796811765,
-      "published_str": "2026/12/09 18:22:45"
-    },
-    {
-      "id": "cnyes_6686384",
-      "title": "營收速報  - 楠梓電(2316)11月營收5.78億元年增率高達50.81％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686384",
-      "published_ts": 1796811763,
-      "published_str": "2026/12/09 18:22:43"
     }
   ]
 }
