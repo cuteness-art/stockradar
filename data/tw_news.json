@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/16 20:45:34",
+  "updated_at": "2026/12/16 21:15:36",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,30 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6695179",
+      "title": "鴻海旗下亞灣超算砸273億元 向戴爾採購設備擴充AI算力",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695179",
+      "published_ts": 1797426825,
+      "published_str": "2026/12/16 21:13:45"
+    },
+    {
+      "id": "cnyes_6695175",
+      "title": "特化大廠寵員工！奇鈦科攜手合庫推持股信託 強化長期資產規劃",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695175",
+      "published_ts": 1797426077,
+      "published_str": "2026/12/16 21:01:17"
+    },
+    {
+      "id": "cnyes_6695147",
+      "title": "道瓊、那指今年漲幅全吐光！台股大漲27.3% 居19項指數之首",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695147",
+      "published_ts": 1797425937,
+      "published_str": "2026/12/16 20:58:57"
+    },
     {
       "id": "cnyes_6695159",
       "title": "中信金併安泰銀先短借付現金、明年Q3辦現增償還 3/12股臨會審議",
@@ -2382,30 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6686394",
       "published_ts": 1796811777,
       "published_str": "2026/12/09 18:22:57"
-    },
-    {
-      "id": "cnyes_6686393",
-      "title": "營收速報  - 華星光(4979)11月營收5.72億元年增率高達37.88％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686393",
-      "published_ts": 1796811776,
-      "published_str": "2026/12/09 18:22:56"
-    },
-    {
-      "id": "cnyes_6686392",
-      "title": "營收速報  - 穎漢(4562)11月營收5,925萬元年增率高達73.45％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686392",
-      "published_ts": 1796811775,
-      "published_str": "2026/12/09 18:22:55"
-    },
-    {
-      "id": "cnyes_6686391",
-      "title": "營收速報  - 晟德(4123)11月營收1.55億元年增率高達34.64％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686391",
-      "published_ts": 1796811773,
-      "published_str": "2026/12/09 18:22:53"
     }
   ]
 }
