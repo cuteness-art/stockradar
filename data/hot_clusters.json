@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/16 21:46:02",
+  "updated_at": "2026/12/16 22:15:55",
   "retention_days": 90,
   "fetch_status": {
     "富聯網": 103
@@ -2755,6 +2755,19 @@
       "is_valid_theme": true
     },
     {
+      "id": "gn_eaa0e80313f63718",
+      "title": "《熱門族群》強茂、台半、德微 卡位AI電源升級潮",
+      "source": "富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVDlCOFFVakVTM2lFWnYtZlRXblV5bGtpQXJGXzhReHNUcDRSUXlfU3dFZU1pZ2Z1SXlCVzVTenJJclYxSTNYXzZZbUtXTWN6ck1md3JoWE5TSmhBMTl6SUQ0QjRfdzQxQXBPLWcwM0ItYk5hU1p0eEh1RlhuTUNXY3V3RnpCcTJv?oc=5",
+      "published_ts": 1793084400,
+      "published_str": "2026/10/27 15:00:00",
+      "date_tag": "2026/10/27",
+      "industries": [],
+      "lead_codes": [],
+      "lead_stocks": [],
+      "is_valid_theme": true
+    },
+    {
       "id": "gn_a175e96fc85bf3ca",
       "title": "《熱門族群》展會利多簇擁 PCB族群走強",
       "source": "富聯網",
@@ -2806,6 +2819,19 @@
       "industries": [
         "千金股 / 高價股"
       ],
+      "lead_codes": [],
+      "lead_stocks": [],
+      "is_valid_theme": true
+    },
+    {
+      "id": "gn_87faa407cd791a72",
+      "title": "《熱門族群》面板雙虎逆勢出頭 友達見到成交量第一",
+      "source": "富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV29MYjBKTWFUM3FIUl9mZzRpQUpUaUJtVXNWTlVaWVpmRnB2ZFA5RHFzYlU2LVM1X1ZMUkRLd2tqOEhabEpZS2VGVTA2UnFXTXlyeU9JdVFhVHZZYWVnSHRkdFdPdExSVWc3eEhmYWtyN2RnRFpaY1hoS0VQWEJhb2ZQVHJsM1pr?oc=5",
+      "published_ts": 1792479600,
+      "published_str": "2026/10/20 15:00:00",
+      "date_tag": "2026/10/20",
+      "industries": [],
       "lead_codes": [],
       "lead_stocks": [],
       "is_valid_theme": true
@@ -2984,6 +3010,19 @@
       "is_valid_theme": true
     },
     {
+      "id": "gn_3e7364faf7a80ae2",
+      "title": "《熱門族群》美光逆勢大漲4% 南亞科法說行情熱身",
+      "source": "富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZUVjZzRfVy1SWjVFYlJCM0VvMFBIdFZqZGxmWEphZ2pZbEJSNWM5UnptYU50VnFVSVVGQTFaQllDaE1hVTg2dWZEV1B2RkhrbEFON3JrRFFyOGdOVm8ycUh5cEFoYl8xbzB5eEI1LVFmb3lmNGluRVczTlFrTGtCZ0hmbGRISVRO?oc=5",
+      "published_ts": 1791442800,
+      "published_str": "2026/10/08 15:00:00",
+      "date_tag": "2026/10/08",
+      "industries": [],
+      "lead_codes": [],
+      "lead_stocks": [],
+      "is_valid_theme": true
+    },
+    {
       "id": "gn_035be365a8533b31",
       "title": "《熱門族群》大立光CPO獲外資按讚 攜手玉晶光走強",
       "source": "富聯網",
@@ -3083,6 +3122,19 @@
       "title": "《熱門族群》台塑集團走紅毯 南亞飆天價 它沒沾光竟跌跤",
       "source": "富聯網",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV2lCaUFwcEJLSE1nYnpCekt1Vkd1Sno5TXIzNmRSLVJOLWpkakFiYVRQNHpQdUxXNl9iY0lVaU41RE84TnpkMXQ0YndPY3BLbmVud2VfQVhOQkpIZW5lQkI1MTBENkpRRGdubE1acHEwZ2hlOVhDT25VcmNDU01Sb1dfUUFYdXVi?oc=5",
+      "published_ts": 1790751600,
+      "published_str": "2026/09/30 15:00:00",
+      "date_tag": "2026/09/30",
+      "industries": [],
+      "lead_codes": [],
+      "lead_stocks": [],
+      "is_valid_theme": true
+    },
+    {
+      "id": "gn_6682d2a09a6db21a",
+      "title": "《熱門族群》美光財報將揭曉 南亞科、華邦電開高卡位",
+      "source": "富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPREZTeXBxQ2kxM1F6VnQ0S0JkZnNHdnZzZXdWSGM5YVctdEQwVHN1QlFwZHV5NHpQV3lKVXFkbHNZVk1UQmlfSzFUY0dVME9BRjNBeDlhV0U2U01CT0ZnS29FVFRESUNyUjJBVl9neUlra0xaQW5RNjJEVGRVMDVjZlFlUldxeXhl?oc=5",
       "published_ts": 1790751600,
       "published_str": "2026/09/30 15:00:00",
       "date_tag": "2026/09/30",
