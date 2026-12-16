@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/16 04:14:44",
+  "updated_at": "2026/12/16 13:15:00",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,246 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6695038",
+      "title": "愛立信看6G網路2030商轉 基地台升級感知功能搶攻國防、自駕商機",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695038",
+      "published_ts": 1797397024,
+      "published_str": "2026/12/16 12:57:04"
+    },
+    {
+      "id": "cnyes_6695034",
+      "title": "華航拿下飛安最高評等 Seven-Star-PLUS Safety Rating",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695034",
+      "published_ts": 1797396679,
+      "published_str": "2026/12/16 12:51:19"
+    },
+    {
+      "id": "cnyes_6695035",
+      "title": "代理式AI引爆上行流量飆升5倍 愛立信點名FWA、換機潮成台廠長線紅利",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695035",
+      "published_ts": 1797396610,
+      "published_str": "2026/12/16 12:50:10"
+    },
+    {
+      "id": "cnyes_6684681",
+      "title": "〈焦點股〉買盤湧進 緯穎亮紅燈站回1500元關卡拚收復月線",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6684681",
+      "published_ts": 1797395815,
+      "published_str": "2026/12/16 12:36:55"
+    },
+    {
+      "id": "cnyes_6695032",
+      "title": "盤中速報 - 集中市場加權指數上漲723.05點至36825.11點，漲幅2%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695032",
+      "published_ts": 1797395660,
+      "published_str": "2026/12/16 12:34:20"
+    },
+    {
+      "id": "cnyes_6695028",
+      "title": "盤中速報 - 櫃買市場加權指數上漲9.2點至289.97點，漲幅3.28%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695028",
+      "published_ts": 1797395390,
+      "published_str": "2026/12/16 12:29:50"
+    },
+    {
+      "id": "cnyes_6695023",
+      "title": "泛公股行庫獲利創高繳庫120億破紀錄！國票金為何免繳庫？財長解答了",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695023",
+      "published_ts": 1797395215,
+      "published_str": "2026/12/16 12:26:55"
+    },
+    {
+      "id": "cnyes_6695026",
+      "title": "盤中速報 - 集中市場加權指數上漲783.94點至36886點，漲幅2.17%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695026",
+      "published_ts": 1797394552,
+      "published_str": "2026/12/16 12:15:52"
+    },
+    {
+      "id": "cnyes_6695025",
+      "title": "盤中速報 - 櫃買市場加權指數上漲8.41點至289.18點，漲幅3%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695025",
+      "published_ts": 1797394517,
+      "published_str": "2026/12/16 12:15:17"
+    },
+    {
+      "id": "cnyes_6684682",
+      "title": "〈焦點股〉華城11月營收回溫、下半年展望正面 法說前股價暖身亮紅燈",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6684682",
+      "published_ts": 1797394066,
+      "published_str": "2026/12/16 12:07:46"
+    },
+    {
+      "id": "cnyes_6695021",
+      "title": "環工業者山林水擬以發行CB及現增自市場籌約12億元",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695021",
+      "published_ts": 1797393396,
+      "published_str": "2026/12/16 11:56:36"
+    },
+    {
+      "id": "cnyes_6695017",
+      "title": "台積電遭錯殺？高盛逆勢上調獲利預測 目標價喊3500元",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695017",
+      "published_ts": 1797393187,
+      "published_str": "2026/12/16 11:53:07"
+    },
+    {
+      "id": "cnyes_6694966",
+      "title": "盤中速報 - 櫃買市場加權指數上漲5.63點至286.4點，漲幅2.01%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694966",
+      "published_ts": 1797390533,
+      "published_str": "2026/12/16 11:08:53"
+    },
+    {
+      "id": "cnyes_6694953",
+      "title": "饗賓餐旅訂於1/5上市 明起競拍 底價為150元",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694953",
+      "published_ts": 1797389632,
+      "published_str": "2026/12/16 10:53:52"
+    },
+    {
+      "id": "cnyes_6694951",
+      "title": "預言AI泡沬？台股日均量衝1.5兆明年預算只估1.1兆！莊翠雲曝財部有此「考量」",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694951",
+      "published_ts": 1797389527,
+      "published_str": "2026/12/16 10:52:07"
+    },
+    {
+      "id": "cnyes_6694949",
+      "title": "低軌衛星升級潮來了：2027 年台廠商機在哪裡？",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694949",
+      "published_ts": 1797388839,
+      "published_str": "2026/12/16 10:40:39"
+    },
+    {
+      "id": "cnyes_6694945",
+      "title": "人潮塞爆惹眾怒 高鐵：自由座閘門管制仍會常態化",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694945",
+      "published_ts": 1797387857,
+      "published_str": "2026/12/16 10:24:17"
+    },
+    {
+      "id": "cnyes_6684592",
+      "title": "高端疫苗與Vaxart達成區域獨家授權協議 攻亞洲市場口服諾羅病毒疫苗",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6684592",
+      "published_ts": 1797387767,
+      "published_str": "2026/12/16 10:22:47"
+    },
+    {
+      "id": "cnyes_6694936",
+      "title": "台積電赴德州惹議 龔明鑫保證：1.6與1.4奈米根留台灣 2030年前不變",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694936",
+      "published_ts": 1797386295,
+      "published_str": "2026/12/16 09:58:15"
+    },
+    {
+      "id": "cnyes_6694904",
+      "title": "台積電創對等關稅股災來新低價 台股台幣還在探底比11月慘",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694904",
+      "published_ts": 1797385853,
+      "published_str": "2026/12/16 09:50:53"
+    },
+    {
+      "id": "cnyes_6694923",
+      "title": "〈焦點股〉牧德首祭庫藏股護盤迎擊賣壓 股價量增逆勢上漲",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694923",
+      "published_ts": 1797385751,
+      "published_str": "2026/12/16 09:49:11"
+    },
+    {
+      "id": "cnyes_6694886",
+      "title": "〈台股開盤〉美國PPI超預期升息疑慮升溫 台積電跌破2000元 大盤跌逾千點失守3萬5",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694886",
+      "published_ts": 1797384766,
+      "published_str": "2026/12/16 09:32:46"
+    },
+    {
+      "id": "cnyes_6694871",
+      "title": "盤中速報 - 集中市場加權指數下跌-1087.58點至35014.48點，跌幅3.01%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694871",
+      "published_ts": 1797384078,
+      "published_str": "2026/12/16 09:21:18"
+    },
+    {
+      "id": "cnyes_6694832",
+      "title": "【拒絕本夢比！】 物理AI商機狂飆370倍 嚴選8檔台灣機器人軍火商",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694832",
+      "published_ts": 1797383634,
+      "published_str": "2026/12/16 09:13:54"
+    },
+    {
+      "id": "cnyes_6694831",
+      "title": "盤中速報 - 櫃買市場加權指數下跌-8.46點至272.31點，跌幅3.01%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694831",
+      "published_ts": 1797383286,
+      "published_str": "2026/12/16 09:08:06"
+    },
+    {
+      "id": "cnyes_6694830",
+      "title": "盤中速報 - 集中市場加權指數下跌-726.23點至35375.83點，跌幅2.01%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694830",
+      "published_ts": 1797383285,
+      "published_str": "2026/12/16 09:08:05"
+    },
+    {
+      "id": "cnyes_6694828",
+      "title": "盤中速報 - 櫃買市場加權指數下跌-6.07點至274.7點，跌幅2.16%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694828",
+      "published_ts": 1797383131,
+      "published_str": "2026/12/16 09:05:31"
+    },
+    {
+      "id": "cnyes_6694802",
+      "title": "營收速報 - 2026年12月16日台股中小型公司11月營收一覽（新增120家）",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694802",
+      "published_ts": 1797379001,
+      "published_str": "2026/12/16 07:56:41"
+    },
+    {
+      "id": "cnyes_6694801",
+      "title": "營收速報 - 2026年12月16日台股大型公司11月營收一覽（新增46家）",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694801",
+      "published_ts": 1797379000,
+      "published_str": "2026/12/16 07:56:40"
+    },
+    {
+      "id": "cnyes_6694711",
+      "title": "台股韓股領先全球！新興市場拚連3年勝美股 美國資金卻仍死守本土",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694711",
+      "published_ts": 1797372606,
+      "published_str": "2026/12/16 06:10:06"
+    },
     {
       "id": "cnyes_6694748",
       "title": "牧德IPO來首度以庫藏股護盤 將在600元以下買回800張",

@@ -1,172 +1,208 @@
 {
-  "updated_at": "2026/12/16 04:15:01",
+  "updated_at": "2026/12/16 13:15:20",
   "retention_days": 90,
   "fetch_status": {
-    "富聯網": 95
+    "富聯網": 107
   },
   "failed_sources": [],
   "industry_stats": {
     "1w": [
       {
-        "name": "資安 / 軟體",
-        "count": 8,
-        "latest": "12/15"
-      },
-      {
         "name": "低軌衛星 / 軍工",
-        "count": 8,
-        "latest": "12/15"
+        "count": 12,
+        "latest": "12/16"
       },
       {
         "name": "PCB / 載板",
-        "count": 7,
-        "latest": "12/15"
+        "count": 11,
+        "latest": "12/16"
+      },
+      {
+        "name": "資安 / 軟體",
+        "count": 9,
+        "latest": "12/16"
       },
       {
         "name": "機器人 / 自動化",
-        "count": 4,
-        "latest": "12/15"
+        "count": 6,
+        "latest": "12/16"
       },
       {
         "name": "千金股 / 高價股",
-        "count": 3,
-        "latest": "12/15"
-      },
-      {
-        "name": "記憶體",
-        "count": 2,
-        "latest": "12/15"
+        "count": 4,
+        "latest": "12/16"
       },
       {
         "name": "AI ASIC (客製化晶片)",
-        "count": 2,
-        "latest": "12/12"
+        "count": 3,
+        "latest": "12/16"
+      },
+      {
+        "name": "記憶體",
+        "count": 3,
+        "latest": "12/16"
       },
       {
         "name": "液冷散熱",
-        "count": 2,
-        "latest": "12/10"
+        "count": 3,
+        "latest": "12/16"
       },
       {
-        "name": "半導體設備",
+        "name": "被動元件",
         "count": 1,
-        "latest": "12/15"
+        "latest": "12/16"
       },
       {
-        "name": "矽光子 / CPO",
+        "name": "重電 / 綠能",
         "count": 1,
-        "latest": "12/10"
+        "latest": "12/16"
       }
     ],
     "1m": [
       {
         "name": "低軌衛星 / 軍工",
-        "count": 15,
-        "latest": "12/15"
+        "count": 19,
+        "latest": "12/16"
       },
       {
         "name": "PCB / 載板",
-        "count": 15,
-        "latest": "12/15"
+        "count": 19,
+        "latest": "12/16"
       },
       {
         "name": "資安 / 軟體",
-        "count": 14,
-        "latest": "12/15"
+        "count": 17,
+        "latest": "12/16"
       },
       {
         "name": "千金股 / 高價股",
-        "count": 9,
-        "latest": "12/15"
+        "count": 11,
+        "latest": "12/16"
       },
       {
         "name": "機器人 / 自動化",
-        "count": 7,
-        "latest": "12/15"
+        "count": 9,
+        "latest": "12/16"
       },
       {
         "name": "AI ASIC (客製化晶片)",
-        "count": 5,
-        "latest": "12/12"
-      },
-      {
-        "name": "記憶體",
-        "count": 4,
-        "latest": "12/15"
+        "count": 6,
+        "latest": "12/16"
       },
       {
         "name": "被動元件",
-        "count": 4,
-        "latest": "12/09"
+        "count": 5,
+        "latest": "12/16"
+      },
+      {
+        "name": "記憶體",
+        "count": 5,
+        "latest": "12/16"
+      },
+      {
+        "name": "液冷散熱",
+        "count": 3,
+        "latest": "12/16"
       },
       {
         "name": "矽光子 / CPO",
         "count": 3,
         "latest": "12/10"
-      },
-      {
-        "name": "生技醫療",
-        "count": 3,
-        "latest": "12/09"
       }
     ],
     "3m": [
       {
         "name": "PCB / 載板",
-        "count": 19,
-        "latest": "12/15"
+        "count": 24,
+        "latest": "12/16"
       },
       {
         "name": "資安 / 軟體",
-        "count": 16,
-        "latest": "12/15"
+        "count": 20,
+        "latest": "12/16"
       },
       {
         "name": "低軌衛星 / 軍工",
-        "count": 15,
-        "latest": "12/15"
+        "count": 19,
+        "latest": "12/16"
       },
       {
         "name": "千金股 / 高價股",
-        "count": 12,
-        "latest": "12/15"
+        "count": 15,
+        "latest": "12/16"
       },
       {
         "name": "機器人 / 自動化",
-        "count": 8,
-        "latest": "12/15"
+        "count": 10,
+        "latest": "12/16"
       },
       {
         "name": "記憶體",
-        "count": 6,
-        "latest": "12/15"
+        "count": 7,
+        "latest": "12/16"
       },
       {
         "name": "AI ASIC (客製化晶片)",
-        "count": 5,
-        "latest": "12/12"
+        "count": 6,
+        "latest": "12/16"
       },
       {
         "name": "矽光子 / CPO",
-        "count": 5,
+        "count": 6,
         "latest": "12/10"
       },
       {
         "name": "被動元件",
-        "count": 4,
-        "latest": "12/09"
+        "count": 5,
+        "latest": "12/16"
       },
       {
-        "name": "生技醫療",
+        "name": "重電 / 綠能",
         "count": 3,
-        "latest": "12/09"
+        "latest": "12/16"
       }
     ]
   },
   "top_stocks": [
     {
+      "name": "華通 (2313)",
+      "count": 5
+    },
+    {
+      "name": "富喬 (1815)",
+      "count": 4
+    },
+    {
+      "name": "世紀* (5314)",
+      "count": 4
+    },
+    {
+      "name": "中光電投控 (3718)",
+      "count": 4
+    },
+    {
+      "name": "亞航 (2630)",
+      "count": 4
+    },
+    {
       "name": "台積電 (2330)",
       "count": 4
+    },
+    {
+      "name": "台燿 (6274)",
+      "count": 3
+    },
+    {
+      "name": "中華資安 (7765)",
+      "count": 3
+    },
+    {
+      "name": "雷虎 (8033)",
+      "count": 3
+    },
+    {
+      "name": "正達 (3149)",
+      "count": 3
     },
     {
       "name": "所羅門 (2359)",
@@ -174,14 +210,6 @@
     },
     {
       "name": "台玻 (1802)",
-      "count": 3
-    },
-    {
-      "name": "富喬 (1815)",
-      "count": 3
-    },
-    {
-      "name": "華通 (2313)",
       "count": 3
     },
     {
@@ -197,55 +225,274 @@
       "count": 3
     },
     {
-      "name": "中華電 (2412)",
+      "name": "啟碁 (6285)",
       "count": 2
     },
     {
-      "name": "中華資安 (7765)",
+      "name": "昇達科 (3491)",
       "count": 2
     },
     {
-      "name": "羅昇 (8374)",
+      "name": "穩懋 (3105)",
       "count": 2
     },
     {
-      "name": "穎漢 (4562)",
+      "name": "東捷資訊 (6697)",
       "count": 2
     },
     {
-      "name": "雷虎 (8033)",
-      "count": 2
-    },
-    {
-      "name": "中光電投控 (3718)",
-      "count": 2
-    },
-    {
-      "name": "亞航 (2630)",
-      "count": 2
-    },
-    {
-      "name": "世紀* (5314)",
-      "count": 2
-    },
-    {
-      "name": "正達 (3149)",
-      "count": 2
-    },
-    {
-      "name": "南亞 (1303)",
-      "count": 2
-    },
-    {
-      "name": "台光電 (2383)",
-      "count": 2
-    },
-    {
-      "name": "台燿 (6274)",
+      "name": "仁大資訊 (7767)",
       "count": 2
     }
   ],
   "items": [
+    {
+      "id": "ml_6393358001",
+      "title": "《熱門族群》低軌衛星紅通通！華通回神、友達鎖燈、萊德月噴3成",
+      "source": "富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6393358001&PU=1002",
+      "published_ts": 1797394500,
+      "published_str": "2026/12/16 12:15:00",
+      "date_tag": "2026/12/16",
+      "industries": [
+        "低軌衛星 / 軍工",
+        "被動元件",
+        "PCB / 載板"
+      ],
+      "lead_codes": [
+        "7717",
+        "6285",
+        "2409",
+        "6672",
+        "3481",
+        "3491",
+        "3105",
+        "2313"
+      ],
+      "lead_stocks": [
+        "萊德光電-KY (7717)",
+        "啟碁 (6285)",
+        "友達 (2409)",
+        "騰輝電子-KY (6672)",
+        "群創 (3481)",
+        "昇達科 (3491)",
+        "穩懋 (3105)",
+        "華通 (2313)"
+      ],
+      "is_valid_theme": true
+    },
+    {
+      "id": "ml_6393328001",
+      "title": "《熱門族群》PCB上演破底翻 華通、金居等跌深股由黑轉紅",
+      "source": "富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6393328001&PU=1002",
+      "published_ts": 1797393120,
+      "published_str": "2026/12/16 11:52:00",
+      "date_tag": "2026/12/16",
+      "industries": [
+        "低軌衛星 / 軍工",
+        "PCB / 載板"
+      ],
+      "lead_codes": [
+        "2313",
+        "2368",
+        "8358",
+        "8021",
+        "1815",
+        "6274",
+        "4927",
+        "8155"
+      ],
+      "lead_stocks": [
+        "華通 (2313)",
+        "金像電 (2368)",
+        "金居 (8358)",
+        "尖點 (8021)",
+        "富喬 (1815)",
+        "台燿 (6274)",
+        "泰鼎-KY (4927)",
+        "博智 (8155)"
+      ],
+      "is_valid_theme": true
+    },
+    {
+      "id": "ml_6393306001",
+      "title": "《熱門族群》黑暗中明燈！資安就是狂 3檔飆天價 中華資安月噴6成",
+      "source": "富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6393306001&PU=1002",
+      "published_ts": 1797391800,
+      "published_str": "2026/12/16 11:30:00",
+      "date_tag": "2026/12/16",
+      "industries": [
+        "資安 / 軟體",
+        "重電 / 綠能",
+        "千金股 / 高價股"
+      ],
+      "lead_codes": [
+        "7765",
+        "2471",
+        "6614",
+        "6697",
+        "7767",
+        "8272",
+        "6590",
+        "6690"
+      ],
+      "lead_stocks": [
+        "中華資安 (7765)",
+        "資通 (2471)",
+        "資拓宏宇 (6614)",
+        "東捷資訊 (6697)",
+        "仁大資訊 (7767)",
+        "全景軟體 (8272)",
+        "普鴻 (6590)",
+        "安碁資訊 (6690)"
+      ],
+      "is_valid_theme": true
+    },
+    {
+      "id": "ml_6393272001",
+      "title": "《熱門族群》國防部標案帶動避險資金追搶 無人機升空後遇亂流",
+      "source": "富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6393272001&PU=1002",
+      "published_ts": 1797390300,
+      "published_str": "2026/12/16 11:05:00",
+      "date_tag": "2026/12/16",
+      "industries": [
+        "低軌衛星 / 軍工"
+      ],
+      "lead_codes": [
+        "5314",
+        "8033",
+        "3718",
+        "2630",
+        "6753"
+      ],
+      "lead_stocks": [
+        "世紀* (5314)",
+        "雷虎 (8033)",
+        "中光電投控 (3718)",
+        "亞航 (2630)",
+        "龍德造船 (6753)"
+      ],
+      "is_valid_theme": true
+    },
+    {
+      "id": "ml_6393222001",
+      "title": "《熱門族群》千金股崩跌潮！信驊失守萬元 成員剩30檔",
+      "source": "富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6393222001&PU=1002",
+      "published_ts": 1797387360,
+      "published_str": "2026/12/16 10:16:00",
+      "date_tag": "2026/12/16",
+      "industries": [
+        "千金股 / 高價股"
+      ],
+      "lead_codes": [
+        "6223",
+        "6515",
+        "6510",
+        "7734",
+        "7856",
+        "3081",
+        "7769",
+        "3491"
+      ],
+      "lead_stocks": [
+        "旺矽 (6223)",
+        "穎崴 (6515)",
+        "精測 (6510)",
+        "印能科技 (7734)",
+        "漢測 (7856)",
+        "聯亞 (3081)",
+        "鴻勁 (7769)",
+        "昇達科 (3491)"
+      ],
+      "is_valid_theme": true
+    },
+    {
+      "id": "ml_6392966001",
+      "title": "《熱門族群》國防部釋無人機大單 軍工股起飛",
+      "source": "富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6392966001&PU=1002",
+      "published_ts": 1797379560,
+      "published_str": "2026/12/16 08:06:00",
+      "date_tag": "2026/12/16",
+      "industries": [
+        "機器人 / 自動化",
+        "低軌衛星 / 軍工"
+      ],
+      "lead_codes": [
+        "3718",
+        "2634",
+        "2630",
+        "1536",
+        "5314",
+        "3149",
+        "6231"
+      ],
+      "lead_stocks": [
+        "中光電投控 (3718)",
+        "漢翔 (2634)",
+        "亞航 (2630)",
+        "和大 (1536)",
+        "世紀* (5314)",
+        "正達 (3149)",
+        "系微 (6231)"
+      ],
+      "is_valid_theme": true
+    },
+    {
+      "id": "ml_6392958001",
+      "title": "《熱門族群》PQC帶動資安換機商機 通寶、全景卡位",
+      "source": "富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6392958001&PU=1002",
+      "published_ts": 1797379440,
+      "published_str": "2026/12/16 08:04:00",
+      "date_tag": "2026/12/16",
+      "industries": [
+        "IC 設計",
+        "機器人 / 自動化",
+        "資安 / 軟體"
+      ],
+      "lead_codes": [],
+      "lead_stocks": [],
+      "is_valid_theme": true
+    },
+    {
+      "id": "ml_6392927001",
+      "title": "《熱門族群》博通財報點火 台廠受惠",
+      "source": "富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6392927001&PU=1002",
+      "published_ts": 1797379020,
+      "published_str": "2026/12/16 07:57:00",
+      "date_tag": "2026/12/16",
+      "industries": [
+        "AI ASIC (客製化晶片)",
+        "資安 / 軟體",
+        "記憶體",
+        "PCB / 載板"
+      ],
+      "lead_codes": [],
+      "lead_stocks": [],
+      "is_valid_theme": true
+    },
+    {
+      "id": "ml_6392926001",
+      "title": "《熱門族群》甲骨文資金無虞 台AI鏈沾光",
+      "source": "富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6392926001&PU=1002",
+      "published_ts": 1797378840,
+      "published_str": "2026/12/16 07:54:00",
+      "date_tag": "2026/12/16",
+      "industries": [
+        "液冷散熱",
+        "PCB / 載板"
+      ],
+      "lead_codes": [],
+      "lead_stocks": [],
+      "is_valid_theme": true
+    },
     {
       "id": "ml_6392352001",
       "title": "《熱門族群》電信三雄撐台股！中華電股價創新高 中華資安也破紀錄",
@@ -2306,6 +2553,21 @@
       "is_valid_theme": true
     },
     {
+      "id": "gn_4c56be2637628ec0",
+      "title": "《熱門族群》五大高價股多空拉鋸！健策、創意強彈 川湖難逃賣壓",
+      "source": "富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUThtVGs5MjF5UXRLQzh1MDBrM0NycUlQRjNsaE9LRG41SVJZUE05Y1RiYm9KdHhhbHZjQzBoRHBxWEhqYzZiU2hta0pxMzg3MUVBWVA2dThpRnhtc2RWNlFPc3JocTdhQUxwbWh1UzFhNlNZT3N4WVFycDhPVmpIekhnWGxzaGVQ?oc=5",
+      "published_ts": 1794384000,
+      "published_str": "2026/11/11 16:00:00",
+      "date_tag": "2026/11/11",
+      "industries": [
+        "千金股 / 高價股"
+      ],
+      "lead_codes": [],
+      "lead_stocks": [],
+      "is_valid_theme": true
+    },
+    {
       "id": "gn_22f7761ca3ada990",
       "title": "《熱門族群》10月營收衝高 PCB四雄營運旺到明年",
       "source": "富聯網",
@@ -2321,6 +2583,21 @@
       "is_valid_theme": true
     },
     {
+      "id": "gn_60f464535792d240",
+      "title": "《熱門族群》美國政局變天帶動綠能想像 元晶領軍太陽能股先衝",
+      "source": "富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVUl4MWw5dElTUGxHTGNheVdpQWhzLXFOR2h1eWhrUE92YTI4ZUNsVVFheFBwUHo0WFBTWG11cG1leVJMd0sxZ3ByYUl1U1JpSERldXp1NUJhVVNOa3BCemtGX21rQ1h1d0h6dVlRYzdPdTZmdWVjSjFYb2p5dEU2MnA1Y3RXWHJ2?oc=5",
+      "published_ts": 1793865600,
+      "published_str": "2026/11/05 16:00:00",
+      "date_tag": "2026/11/05",
+      "industries": [
+        "重電 / 綠能"
+      ],
+      "lead_codes": [],
+      "lead_stocks": [],
+      "is_valid_theme": true
+    },
+    {
       "id": "gn_df155cb24050dca8",
       "title": "《熱門族群》台股狂殺1400點！機器人傳喜訊 6檔閃紅燈不怕摔",
       "source": "富聯網",
@@ -2330,6 +2607,21 @@
       "date_tag": "2026/11/04",
       "industries": [
         "機器人 / 自動化"
+      ],
+      "lead_codes": [],
+      "lead_stocks": [],
+      "is_valid_theme": true
+    },
+    {
+      "id": "gn_8ab52ac6f1588156",
+      "title": "《熱門族群》永豐銀添資安警訊 題材再點火掀起漲停潮",
+      "source": "富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVW5NaG4tYkltVXFNWDV5U2VNbC1VRDBVSzZSN2tQam9MRVZ0SEQtYlpreGFzb2NwY09saG9vY1BqUlRvdzQyR1BPZUZneUo1WlFqaHliMExoTHlzblFMa2Z1UzNGS0Jib3FySlNMd2lra29NZ2NQYzE5Ymhoa1VEcjZyRUpfZnFM?oc=5",
+      "published_ts": 1793779200,
+      "published_str": "2026/11/04 16:00:00",
+      "date_tag": "2026/11/04",
+      "industries": [
+        "資安 / 軟體"
       ],
       "lead_codes": [],
       "lead_stocks": [],
@@ -2359,6 +2651,19 @@
       "industries": [
         "資安 / 軟體"
       ],
+      "lead_codes": [],
+      "lead_stocks": [],
+      "is_valid_theme": true
+    },
+    {
+      "id": "gn_3c74d23609de4f70",
+      "title": "《熱門族群》玻纖布全面噴發 富喬、建榮攻頂收盤、德宏大漲9%",
+      "source": "富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNclk5bHRoUzJOSTV6LVlKU3NFdGFWelBiTGkxWFprT1gzOXZlM0pzTXg5NzVNZlc3dEFENnk4c3d5VVQ3YzJQeE9keTFYbkdUQWMzUnJCWTRweTNuSk54VDlDMmo0SDRyLVFzQWRsckNiMlc5U1EyNzh1ZjZ2SG5RVkp2T0tMTDVl?oc=5",
+      "published_ts": 1793606400,
+      "published_str": "2026/11/02 16:00:00",
+      "date_tag": "2026/11/02",
+      "industries": [],
       "lead_codes": [],
       "lead_stocks": [],
       "is_valid_theme": true
@@ -2582,10 +2887,38 @@
       "is_valid_theme": true
     },
     {
+      "id": "gn_737dc1556fdd4c64",
+      "title": "《熱門族群》光通訊止跌訊號來了？華星光、眾達-KY早盤彈逾4％",
+      "source": "富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSjdxSFpwSEdUX3dmNEZCOS1EN084bjdIMmxBY1JGdFd4M2lTY2U0bUQ2cGd5OFAyMjB5a3BhSmdPNGJZZXVtb2VOUWlqdEpCcGdNU2ItTHZDeTZ2S25oU2ZqMW1XVGxYVm91XzlSU3BVYzlIT0hCcDN5M2Jic25CcEJRRzRodHdf?oc=5",
+      "published_ts": 1791961200,
+      "published_str": "2026/10/14 15:00:00",
+      "date_tag": "2026/10/14",
+      "industries": [
+        "矽光子 / CPO"
+      ],
+      "lead_codes": [],
+      "lead_stocks": [],
+      "is_valid_theme": true
+    },
+    {
       "id": "gn_d7ee1be3ed2bd6f1",
       "title": "《熱門族群》iPhone 18助攻！中華電單月稱王、台灣大前三季險勝",
       "source": "富聯網",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVklReU9LQkdGdXZ0TWhYRV9WUDBKWnU2V3EwT05xWFJlOFJRaWtfc3hXMkQtRlgwRGhRM0ZXcC02LW9UX3RSQzhFRE5kcTRmOUhLNmtwM0lwMlJTRlpGQi1ucERVSDdNaXp2Q1hydkZmc1RybmV5NmZ0MlpfTk50VV9JMjY4ZGMx?oc=5",
+      "published_ts": 1791874800,
+      "published_str": "2026/10/13 15:00:00",
+      "date_tag": "2026/10/13",
+      "industries": [],
+      "lead_codes": [],
+      "lead_stocks": [],
+      "is_valid_theme": true
+    },
+    {
+      "id": "gn_789a09cbedce6c57",
+      "title": "《熱門族群》油價助攻 台塑四寶逆勢飆 台塑化領頭改寫7年新高",
+      "source": "富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMjRsaDRJeU9GdlRsQ2NjaHVWeTZmeDFjSF9Rb0FNX0RQYVN5VkctVDNXOHdQVjIwN3prZWQwRHhidWRsN0Y4QlFaWkJZMEswdl8yUmF5LVJnT3FiSWg4cXhlLWNXalpmLWF4bWxLajl6NDdxc05sVGN2dUtHN2pTNEZzN1JCMzBY?oc=5",
       "published_ts": 1791874800,
       "published_str": "2026/10/13 15:00:00",
       "date_tag": "2026/10/13",
@@ -2741,6 +3074,21 @@
       "published_str": "2026/09/24 15:00:00",
       "date_tag": "2026/09/24",
       "industries": [],
+      "lead_codes": [],
+      "lead_stocks": [],
+      "is_valid_theme": true
+    },
+    {
+      "id": "gn_94b71a00da10f89f",
+      "title": "《熱門族群》聯茂財報利多漲停 銅箔基板四雄齊揚",
+      "source": "富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdGRjY0c1eG11dnNzUzN2dEVkMVlpVnlWclVSRENlQVB1d2YwdVFUX0N2eC1VNVFZd0VYWlN2NXZIYW96LVJGM0xTNTU1Z3pMTGhOejN3MVdidXB0R1JGenBWSkJBUm1YeVFLOUVyRGZHWl9yYnFVWXY0Y3J5N2Y0Zy0zbnFOZ1Vx?oc=5",
+      "published_ts": 1790233200,
+      "published_str": "2026/09/24 15:00:00",
+      "date_tag": "2026/09/24",
+      "industries": [
+        "PCB / 載板"
+      ],
       "lead_codes": [],
       "lead_stocks": [],
       "is_valid_theme": true
