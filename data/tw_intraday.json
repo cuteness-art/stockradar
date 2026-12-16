@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026/12/16 11:15:05",
-  "data_as_of": "2026/12/15",
+  "updated_at": "2026/12/16 18:14:40",
+  "data_as_of": "2026/12/16",
   "coverage": [
     "上市",
     "上櫃"
@@ -10,270 +10,531 @@
   "indices": [
     {
       "name": "加權指數",
-      "price": 36030.38,
-      "change": -997.79,
-      "change_pct": -2.69
+      "price": 36866.52,
+      "change": -161.65,
+      "change_pct": -0.44
     },
     {
       "name": "櫃買指數",
-      "price": 280.77,
-      "change": -6.21,
-      "change_pct": -2.16
+      "price": 290.92,
+      "change": 10.15,
+      "change_pct": 3.62
     },
     {
       "name": "日經225",
-      "price": 57484.78,
-      "change": -1198.78,
-      "change_pct": -2.04
+      "price": 58033.11,
+      "change": -650.45,
+      "change_pct": -1.11
     }
   ],
   "distribution": [
     {
       "label": ">5%",
-      "count": 4,
+      "count": 37,
       "type": "up"
     },
     {
       "label": "3~5%",
-      "count": 3,
+      "count": 22,
       "type": "up"
     },
     {
       "label": "2~3%",
-      "count": 4,
+      "count": 11,
       "type": "up"
     },
     {
       "label": "1~2%",
-      "count": 4,
+      "count": 7,
       "type": "up"
     },
     {
       "label": "0~1%",
-      "count": 4,
+      "count": 7,
       "type": "up"
     },
     {
       "label": "0%",
-      "count": 3,
+      "count": 2,
       "type": "flat"
     },
     {
       "label": "0~-1%",
-      "count": 6,
+      "count": 2,
       "type": "down"
     },
     {
       "label": "-1~-2%",
-      "count": 5,
+      "count": 7,
       "type": "down"
     },
     {
       "label": "-2~-3%",
-      "count": 20,
+      "count": 2,
       "type": "down"
     },
     {
       "label": "-3~-5%",
-      "count": 29,
+      "count": 2,
       "type": "down"
     },
     {
       "label": "<-5%",
-      "count": 18,
+      "count": 1,
       "type": "down"
     }
   ],
-  "up_count": 19,
-  "down_count": 78,
+  "up_count": 84,
+  "down_count": 14,
   "alerts": [
     {
-      "code": "6221",
-      "name": "晉泰",
-      "market": "上櫃",
-      "price": 50.1,
-      "change_pct": 9.99,
-      "volume": 8711,
-      "vol_surge": false
-    },
-    {
-      "code": "6697",
-      "name": "東捷資訊",
-      "market": "上櫃",
-      "price": 63.9,
-      "change_pct": 9.98,
-      "volume": 12783,
-      "vol_surge": true
-    },
-    {
-      "code": "6811",
-      "name": "宏碁資訊",
-      "market": "上櫃",
-      "price": 276.0,
-      "change_pct": 9.96,
-      "volume": 3021,
-      "vol_surge": false
-    },
-    {
-      "code": "2374",
-      "name": "佳能",
+      "code": "2465",
+      "name": "麗臺",
       "market": "上市",
-      "price": 54.7,
-      "change_pct": 9.95,
-      "volume": 17163,
-      "vol_surge": true
-    },
-    {
-      "code": "7767",
-      "name": "仁大資訊",
-      "market": "上櫃",
-      "price": 82.9,
-      "change_pct": 9.95,
-      "volume": 9191,
-      "vol_surge": false
-    },
-    {
-      "code": "2471",
-      "name": "資通",
-      "market": "上市",
-      "price": 91.9,
-      "change_pct": 9.93,
-      "volume": 27873,
-      "vol_surge": true
-    },
-    {
-      "code": "6614",
-      "name": "資拓宏宇",
-      "market": "上市",
-      "price": 67.5,
-      "change_pct": 9.93,
-      "volume": 17536,
-      "vol_surge": true
-    },
-    {
-      "code": "6925",
-      "name": "意藍",
-      "market": "上櫃",
-      "price": 116.5,
-      "change_pct": 9.91,
-      "volume": 5338,
-      "vol_surge": false
-    },
-    {
-      "code": "3149",
-      "name": "正達",
-      "market": "上市",
-      "price": 64.6,
-      "change_pct": 9.86,
-      "volume": 13937,
-      "vol_surge": true
-    },
-    {
-      "code": "5314",
-      "name": "世紀*",
-      "market": "上櫃",
-      "price": 21.75,
-      "change_pct": 9.85,
-      "volume": 46102,
-      "vol_surge": true
-    },
-    {
-      "code": "6416",
-      "name": "瑞祺電通",
-      "market": "上市",
-      "price": 146.0,
-      "change_pct": 9.77,
-      "volume": 15230,
-      "vol_surge": true
-    },
-    {
-      "code": "8099",
-      "name": "大世科",
-      "market": "上櫃",
-      "price": 191.0,
-      "change_pct": 9.77,
-      "volume": 4227,
-      "vol_surge": false
-    },
-    {
-      "code": "6620",
-      "name": "漢達",
-      "market": "上櫃",
       "price": 93.5,
-      "change_pct": 8.85,
-      "volume": 3211,
+      "change_pct": 10.0,
+      "volume": 6196,
       "vol_surge": false
     },
     {
-      "code": "8234",
-      "name": "新漢",
+      "code": "4743",
+      "name": "合一",
       "market": "上櫃",
-      "price": 67.7,
-      "change_pct": 8.67,
-      "volume": 8499,
+      "price": 45.65,
+      "change_pct": 10.0,
+      "volume": 5774,
       "vol_surge": false
     },
     {
       "code": "7717",
       "name": "萊德光電-KY",
       "market": "上櫃",
-      "price": 730.0,
-      "change_pct": 6.88,
-      "volume": 3689,
+      "price": 803.0,
+      "change_pct": 10.0,
+      "volume": 5212,
       "vol_surge": false
     },
     {
-      "code": "2365",
-      "name": "昆盈",
+      "code": "6241",
+      "name": "鑫永洋",
+      "market": "上櫃",
+      "price": 23.1,
+      "change_pct": 10.0,
+      "volume": 3957,
+      "vol_surge": false
+    },
+    {
+      "code": "3443",
+      "name": "創意",
       "market": "上市",
-      "price": 21.1,
-      "change_pct": 6.57,
-      "volume": 3197,
+      "price": 6605.0,
+      "change_pct": 9.99,
+      "volume": 3657,
+      "vol_surge": false
+    },
+    {
+      "code": "8926",
+      "name": "台汽電",
+      "market": "上市",
+      "price": 51.9,
+      "change_pct": 9.96,
+      "volume": 14242,
+      "vol_surge": true
+    },
+    {
+      "code": "6672",
+      "name": "騰輝電子-KY",
+      "market": "上市",
+      "price": 343.0,
+      "change_pct": 9.94,
+      "volume": 5062,
+      "vol_surge": false
+    },
+    {
+      "code": "6285",
+      "name": "啟碁",
+      "market": "上市",
+      "price": 232.5,
+      "change_pct": 9.93,
+      "volume": 33215,
+      "vol_surge": true
+    },
+    {
+      "code": "6614",
+      "name": "資拓宏宇",
+      "market": "上市",
+      "price": 74.2,
+      "change_pct": 9.93,
+      "volume": 25430,
+      "vol_surge": true
+    },
+    {
+      "code": "6213",
+      "name": "聯茂",
+      "market": "上市",
+      "price": 470.5,
+      "change_pct": 9.93,
+      "volume": 4823,
+      "vol_surge": false
+    },
+    {
+      "code": "5483",
+      "name": "中美晶",
+      "market": "上櫃",
+      "price": 144.0,
+      "change_pct": 9.92,
+      "volume": 5802,
+      "vol_surge": false
+    },
+    {
+      "code": "3036",
+      "name": "文曄",
+      "market": "上市",
+      "price": 177.5,
+      "change_pct": 9.91,
+      "volume": 16021,
+      "vol_surge": true
+    },
+    {
+      "code": "4576",
+      "name": "大銀微系統",
+      "market": "上市",
+      "price": 238.5,
+      "change_pct": 9.91,
+      "volume": 6135,
+      "vol_surge": false
+    },
+    {
+      "code": "2471",
+      "name": "資通",
+      "market": "上市",
+      "price": 101.0,
+      "change_pct": 9.9,
+      "volume": 42660,
+      "vol_surge": true
+    },
+    {
+      "code": "3661",
+      "name": "世芯-KY",
+      "market": "上市",
+      "price": 4495.0,
+      "change_pct": 9.9,
+      "volume": 6904,
+      "vol_surge": false
+    },
+    {
+      "code": "6418",
+      "name": "詠昇",
+      "market": "上櫃",
+      "price": 42.2,
+      "change_pct": 9.9,
+      "volume": 4795,
+      "vol_surge": false
+    },
+    {
+      "code": "7767",
+      "name": "仁大資訊",
+      "market": "上櫃",
+      "price": 91.1,
+      "change_pct": 9.89,
+      "volume": 6756,
+      "vol_surge": false
+    },
+    {
+      "code": "8299",
+      "name": "群聯",
+      "market": "上櫃",
+      "price": 1560.0,
+      "change_pct": 9.86,
+      "volume": 4926,
+      "vol_surge": false
+    },
+    {
+      "code": "6669",
+      "name": "緯穎",
+      "market": "上市",
+      "price": 1505.0,
+      "change_pct": 9.85,
+      "volume": 6525,
+      "vol_surge": false
+    },
+    {
+      "code": "6290",
+      "name": "良維",
+      "market": "上櫃",
+      "price": 173.0,
+      "change_pct": 9.84,
+      "volume": 4036,
       "vol_surge": false
     },
     {
       "code": "3260",
       "name": "威剛",
       "market": "上櫃",
-      "price": 264.5,
-      "change_pct": 5.59,
-      "volume": 4930,
-      "vol_surge": false
+      "price": 290.5,
+      "change_pct": 9.83,
+      "volume": 20712,
+      "vol_surge": true
     },
     {
-      "code": "5203",
-      "name": "訊連",
+      "code": "3006",
+      "name": "晶豪科",
       "market": "上市",
-      "price": 66.4,
-      "change_pct": 5.56,
-      "volume": 6587,
-      "vol_surge": false
+      "price": 184.5,
+      "change_pct": 9.82,
+      "volume": 12107,
+      "vol_surge": true
     },
     {
-      "code": "2466",
-      "name": "冠西電",
+      "code": "2451",
+      "name": "創見",
       "market": "上市",
-      "price": 404.0,
-      "change_pct": 5.48,
-      "volume": 4645,
+      "price": 240.5,
+      "change_pct": 9.82,
+      "volume": 6427,
       "vol_surge": false
     },
     {
-      "code": "6148",
-      "name": "驊宏資",
-      "market": "上櫃",
-      "price": 48.65,
-      "change_pct": 5.3,
-      "volume": 24428,
+      "code": "3035",
+      "name": "智原",
+      "market": "上市",
+      "price": 185.0,
+      "change_pct": 9.79,
+      "volume": 19089,
+      "vol_surge": true
+    },
+    {
+      "code": "2409",
+      "name": "友達",
+      "market": "上市",
+      "price": 22.45,
+      "change_pct": 9.78,
+      "volume": 202461,
+      "vol_surge": true
+    },
+    {
+      "code": "6533",
+      "name": "晶心科",
+      "market": "上市",
+      "price": 213.5,
+      "change_pct": 9.77,
+      "volume": 3110,
       "vol_surge": false
     },
     {
-      "code": "3147",
-      "name": "大綜",
+      "code": "3264",
+      "name": "欣銓",
       "market": "上櫃",
-      "price": 324.0,
-      "change_pct": 5.02,
-      "volume": 3916,
+      "price": 152.5,
+      "change_pct": 9.71,
+      "volume": 8713,
+      "vol_surge": false
+    },
+    {
+      "code": "2344",
+      "name": "華邦電",
+      "market": "上市",
+      "price": 102.5,
+      "change_pct": 9.63,
+      "volume": 89971,
+      "vol_surge": true
+    },
+    {
+      "code": "4919",
+      "name": "新唐",
+      "market": "上市",
+      "price": 101.5,
+      "change_pct": 9.61,
+      "volume": 8791,
+      "vol_surge": false
+    },
+    {
+      "code": "5490",
+      "name": "同亨",
+      "market": "上櫃",
+      "price": 44.0,
+      "change_pct": 9.32,
+      "volume": 5394,
+      "vol_surge": false
+    },
+    {
+      "code": "1795",
+      "name": "美時",
+      "market": "上市",
+      "price": 153.0,
+      "change_pct": 9.29,
+      "volume": 12949,
+      "vol_surge": true
+    },
+    {
+      "code": "3481",
+      "name": "群創",
+      "market": "上市",
+      "price": 31.6,
+      "change_pct": 8.78,
+      "volume": 133128,
+      "vol_surge": true
+    },
+    {
+      "code": "00947",
+      "name": "台新臺灣IC設計",
+      "market": "上市",
+      "price": 27.84,
+      "change_pct": 8.75,
+      "volume": 20175,
+      "vol_surge": true
+    },
+    {
+      "code": "2376",
+      "name": "技嘉",
+      "market": "上市",
+      "price": 221.5,
+      "change_pct": 8.58,
+      "volume": 14705,
+      "vol_surge": true
+    },
+    {
+      "code": "6949",
+      "name": "沛爾*-創",
+      "market": "上市",
+      "price": 42.0,
+      "change_pct": 8.39,
+      "volume": 4900,
+      "vol_surge": false
+    },
+    {
+      "code": "6147",
+      "name": "頎邦",
+      "market": "上櫃",
+      "price": 129.5,
+      "change_pct": 8.37,
+      "volume": 20072,
+      "vol_surge": true
+    },
+    {
+      "code": "5351",
+      "name": "鈺創",
+      "market": "上櫃",
+      "price": 84.0,
+      "change_pct": 8.25,
+      "volume": 8134,
+      "vol_surge": false
+    },
+    {
+      "code": "6488",
+      "name": "環球晶",
+      "market": "上櫃",
+      "price": 512.0,
+      "change_pct": 8.25,
+      "volume": 8119,
+      "vol_surge": false
+    },
+    {
+      "code": "6526",
+      "name": "達發",
+      "market": "上市",
+      "price": 758.0,
+      "change_pct": 7.98,
+      "volume": 3047,
+      "vol_surge": false
+    },
+    {
+      "code": "6415",
+      "name": "矽力*-KY",
+      "market": "上市",
+      "price": 309.0,
+      "change_pct": 7.85,
+      "volume": 3111,
+      "vol_surge": false
+    },
+    {
+      "code": "3715",
+      "name": "定穎投控",
+      "market": "上市",
+      "price": 159.5,
+      "change_pct": 7.77,
+      "volume": 39977,
+      "vol_surge": true
+    },
+    {
+      "code": "2408",
+      "name": "南亞科",
+      "market": "上市",
+      "price": 300.0,
+      "change_pct": 7.72,
+      "volume": 66238,
+      "vol_surge": true
+    },
+    {
+      "code": "2337",
+      "name": "旺宏",
+      "market": "上市",
+      "price": 60.8,
+      "change_pct": 7.42,
+      "volume": 44431,
+      "vol_surge": true
+    },
+    {
+      "code": "2345",
+      "name": "智邦",
+      "market": "上市",
+      "price": 1700.0,
+      "change_pct": 7.26,
+      "volume": 6903,
+      "vol_surge": false
+    },
+    {
+      "code": "4977",
+      "name": "眾達-KY",
+      "market": "上市",
+      "price": 120.0,
+      "change_pct": 7.14,
+      "volume": 3853,
+      "vol_surge": false
+    },
+    {
+      "code": "2221",
+      "name": "大甲",
+      "market": "上櫃",
+      "price": 136.5,
+      "change_pct": 7.06,
+      "volume": 11927,
+      "vol_surge": true
+    },
+    {
+      "code": "3017",
+      "name": "奇鋐",
+      "market": "上市",
+      "price": 2360.0,
+      "change_pct": 7.03,
+      "volume": 4571,
+      "vol_surge": false
+    },
+    {
+      "code": "4967",
+      "name": "十銓",
+      "market": "上市",
+      "price": 205.5,
+      "change_pct": 7.03,
+      "volume": 4386,
+      "vol_surge": false
+    },
+    {
+      "code": "6770",
+      "name": "力積電",
+      "market": "上市",
+      "price": 47.3,
+      "change_pct": 7.01,
+      "volume": 82353,
+      "vol_surge": true
+    },
+    {
+      "code": "6257",
+      "name": "矽格",
+      "market": "上市",
+      "price": 134.0,
+      "change_pct": 6.77,
+      "volume": 8846,
       "vol_surge": false
     }
   ]
