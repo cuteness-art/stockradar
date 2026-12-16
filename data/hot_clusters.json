@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/16 20:15:55",
+  "updated_at": "2026/12/16 20:45:53",
   "retention_days": 90,
   "fetch_status": {
     "富聯網": 103
@@ -3012,6 +3012,19 @@
       "is_valid_theme": true
     },
     {
+      "id": "gn_47d276b02aaf6871",
+      "title": "《熱門族群》台積法說行情延燒興櫃 德揚、梭特扮先鋒 周漲幅逾4成",
+      "source": "富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVnhHTXdKYU1pblNhcExYX0UwRFZ5cmF3MHZBVEdtNkdoRjFsbGYzWG0yU0FfZVhVT2pVZ2M3MTdOZlBWN0lkN0lrNWFkTmplcXZhODEzMFpPczBuT1JCNVQ2dDNmbDJJRWpXWFNLbVRjbld5cnF2Y2NRWFhOeTFPTVhpTVRmYkRs?oc=5",
+      "published_ts": 1791010800,
+      "published_str": "2026/10/03 15:00:00",
+      "date_tag": "2026/10/03",
+      "industries": [],
+      "lead_codes": [],
+      "lead_stocks": [],
+      "is_valid_theme": true
+    },
+    {
       "id": "gn_94daf0eb9271c566",
       "title": "《熱門族群》台塑、南亞各擁利多",
       "source": "富聯網",
@@ -3057,6 +3070,19 @@
       "title": "《熱門族群》玻璃基板引爆買氣 面板雙虎漲停掀熱潮",
       "source": "富聯網",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMTRXNTl3LWU2M1BBdDYzU0R4dWNmVlRlX2N0bFhZTU53UnI5bjF2VnpyVzQ1S1hEZl9GVmx4bll4WEJwLWFFMUFLMWprZmJHclRSdTdyUzhFbHR6OWxpWnJnQ1lTQl9lUk1TNXhUVXU4Yi05THcybldtaUprSDdwWHVjUXVwcDA2?oc=5",
+      "published_ts": 1790751600,
+      "published_str": "2026/09/30 15:00:00",
+      "date_tag": "2026/09/30",
+      "industries": [],
+      "lead_codes": [],
+      "lead_stocks": [],
+      "is_valid_theme": true
+    },
+    {
+      "id": "gn_cc24eef0a26b9d7c",
+      "title": "《熱門族群》台塑集團走紅毯 南亞飆天價 它沒沾光竟跌跤",
+      "source": "富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV2lCaUFwcEJLSE1nYnpCekt1Vkd1Sno5TXIzNmRSLVJOLWpkakFiYVRQNHpQdUxXNl9iY0lVaU41RE84TnpkMXQ0YndPY3BLbmVud2VfQVhOQkpIZW5lQkI1MTBENkpRRGdubE1acHEwZ2hlOVhDT25VcmNDU01Sb1dfUUFYdXVi?oc=5",
       "published_ts": 1790751600,
       "published_str": "2026/09/30 15:00:00",
       "date_tag": "2026/09/30",

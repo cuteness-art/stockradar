@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/16 20:15:37",
+  "updated_at": "2026/12/16 20:45:34",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,14 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6695159",
+      "title": "中信金併安泰銀先短借付現金、明年Q3辦現增償還 3/12股臨會審議",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695159",
+      "published_ts": 1797423935,
+      "published_str": "2026/12/16 20:25:35"
+    },
     {
       "id": "cnyes_6695156",
       "title": "鉅亨速報 - Factset 最新調查：技嘉(2376-TW)EPS預估上修至41.06元，預估目標價為400元",
@@ -41,7 +49,7 @@
     },
     {
       "id": "cnyes_6695149",
-      "title": "美選後產業大洗牌！台經院張建一：加密貨幣與AI監管趨嚴 綠能「重返榮耀」",
+      "title": "美選後產業大洗牌！台經院張建一：加密貨幣與AI監管趨嚴 綠能將「重返榮耀」",
       "source": "鉅亨網",
       "url": "https://news.cnyes.com/news/id/6695149",
       "published_ts": 1797422566,
@@ -2398,14 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6686391",
       "published_ts": 1796811773,
       "published_str": "2026/12/09 18:22:53"
-    },
-    {
-      "id": "cnyes_6686390",
-      "title": "營收速報  - 聯上(4113)11月營收3.13億元年增率高達381936.59％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686390",
-      "published_ts": 1796811772,
-      "published_str": "2026/12/09 18:22:52"
     }
   ]
 }
