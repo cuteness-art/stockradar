@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/17 10:00:57",
+  "updated_at": "2026/12/17 10:15:40",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -8,12 +8,44 @@
   "failed_sources": [],
   "items": [
     {
+      "id": "cnyes_6696340",
+      "title": "2026全球百大SPA 雲品日月潭拿下全台唯一殊榮",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696340",
+      "published_ts": 1797473434,
+      "published_str": "2026/12/17 10:10:34"
+    },
+    {
+      "id": "cnyes_6696324",
+      "title": "精誠AGP計畫 將日本列入國際市場發展重點",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696324",
+      "published_ts": 1797472999,
+      "published_str": "2026/12/17 10:03:19"
+    },
+    {
+      "id": "cnyes_6696316",
+      "title": "〈台股開盤〉費半大漲近6%激勵 跳空飆漲逾1400點重返38K及5日線",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696316",
+      "published_ts": 1797472906,
+      "published_str": "2026/12/17 10:01:46"
+    },
+    {
+      "id": "cnyes_6696318",
+      "title": "台積電斥資226億美元赴德州建2奈米廠 擴大在美第三座生產基地",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696318",
+      "published_ts": 1797472885,
+      "published_str": "2026/12/17 10:01:25"
+    },
+    {
       "id": "cnyes_6694956",
       "title": "旺季賺股息、淡季收債息！00983T台美股債動態切換　開啟高股息3.0時代",
       "source": "鉅亨網",
       "url": "https://news.cnyes.com/news/id/6694956",
-      "published_ts": 1797471603,
-      "published_str": "2026/12/17 09:40:03"
+      "published_ts": 1797472826,
+      "published_str": "2026/12/17 10:00:26"
     },
     {
       "id": "cnyes_6696277",
@@ -126,6 +158,14 @@
       "url": "https://news.cnyes.com/news/id/6696070",
       "published_ts": 1797459661,
       "published_str": "2026/12/17 06:21:01"
+    },
+    {
+      "id": "cnyes_6684687",
+      "title": "〈台股盤前要聞〉中信金斥資310億元取得安泰銀全數股權、電價續凍漲",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6684687",
+      "published_ts": 1797455403,
+      "published_str": "2026/12/17 05:10:03"
     },
     {
       "id": "cnyes_6696000",
@@ -2366,46 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6686487",
       "published_ts": 1796815277,
       "published_str": "2026/12/09 19:21:17"
-    },
-    {
-      "id": "cnyes_6686486",
-      "title": "營收速報  - 云辰(2390)11月營收6,804萬元年增率高達30.75％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686486",
-      "published_ts": 1796815276,
-      "published_str": "2026/12/09 19:21:16"
-    },
-    {
-      "id": "cnyes_6686485",
-      "title": "營收速報  - 光寶科(2301)11月營收220.05億元年增率高達54.46％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686485",
-      "published_ts": 1796815275,
-      "published_str": "2026/12/09 19:21:15"
-    },
-    {
-      "id": "cnyes_6686484",
-      "title": "營收速報  - 新光鋼(2031)11月營收22.08億元年增率高達123.56％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686484",
-      "published_ts": 1796815274,
-      "published_str": "2026/12/09 19:21:14"
-    },
-    {
-      "id": "cnyes_6686483",
-      "title": "營收速報  - 台玻(1802)11月營收56.83億元年增率高達57.58％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686483",
-      "published_ts": 1796815273,
-      "published_str": "2026/12/09 19:21:13"
-    },
-    {
-      "id": "cnyes_6686482",
-      "title": "營收速報  - 和桐(1714)11月營收31.30億元年增率高達39.64％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686482",
-      "published_ts": 1796815272,
-      "published_str": "2026/12/09 19:21:12"
     }
   ]
 }

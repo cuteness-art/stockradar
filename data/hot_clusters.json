@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026/12/17 10:01:17",
+  "updated_at": "2026/12/17 10:15:59",
   "retention_days": 90,
   "fetch_status": {
-    "富聯網": 78
+    "富聯網": 79
   },
   "failed_sources": [],
   "industry_stats": {
@@ -33,27 +33,27 @@
         "latest": "12/16"
       },
       {
-        "name": "AI ASIC (客製化晶片)",
-        "count": 3,
-        "latest": "12/16"
-      },
-      {
         "name": "記憶體",
         "count": 3,
         "latest": "12/16"
       },
       {
+        "name": "矽光子 / CPO",
+        "count": 2,
+        "latest": "12/17"
+      },
+      {
+        "name": "AI ASIC (客製化晶片)",
+        "count": 2,
+        "latest": "12/16"
+      },
+      {
         "name": "液冷散熱",
-        "count": 3,
+        "count": 2,
         "latest": "12/16"
       },
       {
         "name": "被動元件",
-        "count": 1,
-        "latest": "12/16"
-      },
-      {
-        "name": "重電 / 綠能",
         "count": 1,
         "latest": "12/16"
       }
@@ -100,14 +100,14 @@
         "latest": "12/16"
       },
       {
+        "name": "矽光子 / CPO",
+        "count": 4,
+        "latest": "12/17"
+      },
+      {
         "name": "液冷散熱",
         "count": 3,
         "latest": "12/16"
-      },
-      {
-        "name": "矽光子 / CPO",
-        "count": 3,
-        "latest": "12/10"
       }
     ],
     "3m": [
@@ -137,6 +137,11 @@
         "latest": "12/16"
       },
       {
+        "name": "矽光子 / CPO",
+        "count": 7,
+        "latest": "12/17"
+      },
+      {
         "name": "記憶體",
         "count": 7,
         "latest": "12/16"
@@ -145,11 +150,6 @@
         "name": "AI ASIC (客製化晶片)",
         "count": 6,
         "latest": "12/16"
-      },
-      {
-        "name": "矽光子 / CPO",
-        "count": 6,
-        "latest": "12/10"
       },
       {
         "name": "被動元件",
@@ -246,6 +246,33 @@
     }
   ],
   "items": [
+    {
+      "id": "ml_6394331001",
+      "title": "《熱門族群》台鋼集團打造AI光通訊一條龍 聯光通領軍衝鋒、四檔齊揚",
+      "source": "富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6394331001&PU=1002",
+      "published_ts": 1797473040,
+      "published_str": "2026/12/17 10:04:00",
+      "date_tag": "2026/12/17",
+      "industries": [
+        "矽光子 / CPO"
+      ],
+      "lead_codes": [
+        "2332",
+        "6142",
+        "6241",
+        "4903",
+        "5011"
+      ],
+      "lead_stocks": [
+        "友訊 (2332)",
+        "友勁 (6142)",
+        "鑫永洋 (6241)",
+        "聯光通 (4903)",
+        "久陽 (5011)"
+      ],
+      "is_valid_theme": true
+    },
     {
       "id": "ml_6393358001",
       "title": "《熱門族群》低軌衛星紅通通！華通回神、友達鎖燈、萊德月噴3成",
