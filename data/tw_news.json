@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/17 09:15:40",
+  "updated_at": "2026/12/17 09:30:53",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,22 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6696274",
+      "title": "盤中速報 - 櫃買市場加權指數上漲11.63點至302.55點，漲幅4%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696274",
+      "published_ts": 1797470721,
+      "published_str": "2026/12/17 09:25:21"
+    },
+    {
+      "id": "cnyes_6696262",
+      "title": "12/17最後上車！迎00918 第四季配息，布局2027台股AI現金流三大趨勢",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696262",
+      "published_ts": 1797470543,
+      "published_str": "2026/12/17 09:22:23"
+    },
     {
       "id": "cnyes_6696253",
       "title": "盤中速報 - 集中市場加權指數上漲1141.7點至38008.22點，漲幅3.1%",
@@ -2390,22 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6686480",
       "published_ts": 1796815268,
       "published_str": "2026/12/09 19:21:08"
-    },
-    {
-      "id": "cnyes_6686479",
-      "title": "營收速報  - 新纖(1409)11月營收41.16億元年增率高達34.68％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686479",
-      "published_ts": 1796815266,
-      "published_str": "2026/12/09 19:21:06"
-    },
-    {
-      "id": "cnyes_6686478",
-      "title": "營收速報  - 國喬(1312)11月營收29.72億元年增率高達42.23％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686478",
-      "published_ts": 1796815265,
-      "published_str": "2026/12/09 19:21:05"
     }
   ]
 }
