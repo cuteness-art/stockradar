@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/17 11:30:48",
+  "updated_at": "2026/12/17 11:45:37",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,30 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6684690",
+      "title": "〈焦點股〉雙鴻ASIC產品本月貢獻升溫 高掛紅燈",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6684690",
+      "published_ts": 1797478925,
+      "published_str": "2026/12/17 11:42:05"
+    },
+    {
+      "id": "cnyes_6696415",
+      "title": "CBS News踢爆：台灣淪走私中心 至少12億美元晶片運往中國",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696415",
+      "published_ts": 1797478717,
+      "published_str": "2026/12/17 11:38:37"
+    },
+    {
+      "id": "cnyes_6696466",
+      "title": "台股『破底翻』是回升還是逃命？緊盯『三大關鍵』訊號！內資點火與法人進場這些績優股",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696466",
+      "published_ts": 1797478510,
+      "published_str": "2026/12/17 11:35:10"
+    },
     {
       "id": "cnyes_6696450",
       "title": "《價值型投資 最新產業研究報告》聯茂 (6213-TW) 伺服器板材升級，銅箔基板營收創高",
@@ -2382,30 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6686511",
       "published_ts": 1796815836,
       "published_str": "2026/12/09 19:30:36"
-    },
-    {
-      "id": "cnyes_6686436",
-      "title": "李長榮集團赴日發表半導體材料變革 向日廠提出三項合作策略",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686436",
-      "published_ts": 1796815616,
-      "published_str": "2026/12/09 19:26:56"
-    },
-    {
-      "id": "cnyes_6686502",
-      "title": "營收速報  - 康全電訊(8089)11月營收6,845萬元年增率高達104.82％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686502",
-      "published_ts": 1796815301,
-      "published_str": "2026/12/09 19:21:41"
-    },
-    {
-      "id": "cnyes_6686501",
-      "title": "營收速報  - 品安(8088)11月營收6.67億元年增率高達248.24％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686501",
-      "published_ts": 1796815300,
-      "published_str": "2026/12/09 19:21:40"
     }
   ]
 }

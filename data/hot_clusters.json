@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026/12/17 11:31:06",
+  "updated_at": "2026/12/17 11:45:53",
   "retention_days": 90,
   "fetch_status": {
-    "富聯網": 101
+    "富聯網": 3
   },
   "failed_sources": [],
   "industry_stats": {
