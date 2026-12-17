@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/17 18:15:34",
+  "updated_at": "2026/12/17 18:45:56",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,22 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6697019",
+      "title": "〈央行理監事會〉今明年台灣物價漲幅都將破通膨警戒線 不排除繼續升息",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697019",
+      "published_ts": 1797503928,
+      "published_str": "2026/12/17 18:38:48"
+    },
+    {
+      "id": "cnyes_6696905",
+      "title": "證交所處置新制明上路！放寬漲跌幅、刪50元價差 注意股次數估減半",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696905",
+      "published_ts": 1797503155,
+      "published_str": "2026/12/17 18:25:55"
+    },
     {
       "id": "cnyes_6696943",
       "title": "三大未來攜手美琪瑪、名仁X佳龍 都爲搶占戰略金屬商機新藍海",
@@ -57,7 +73,7 @@
     },
     {
       "id": "cnyes_6696829",
-      "title": "隱身總部高樓！開箱凱基私銀旗艦中心 聯手嘉佩樂打造六星級「無銳角」私密空間",
+      "title": "隱身總部高樓！開箱凱基私銀旗艦中心 打造六星級「無銳角」私密空間",
       "source": "鉅亨網",
       "url": "https://news.cnyes.com/news/id/6696829",
       "published_ts": 1797500315,
@@ -2390,22 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6687964",
       "published_ts": 1796877018,
       "published_str": "2026/12/10 12:30:18"
-    },
-    {
-      "id": "cnyes_6687963",
-      "title": "午盤精選｜朋億11月營收增171%多廠同步下單",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6687963",
-      "published_ts": 1796877015,
-      "published_str": "2026/12/10 12:30:15"
-    },
-    {
-      "id": "cnyes_6687916",
-      "title": "午盤精選｜桶裝沙拉油喊到1,300元大統益營收連5月年增逾3成、Q3獲利創新高",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6687916",
-      "published_ts": 1796875213,
-      "published_str": "2026/12/10 12:00:13"
     }
   ]
 }
