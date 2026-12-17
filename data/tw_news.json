@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/17 14:45:51",
+  "updated_at": "2026/12/17 15:15:38",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,54 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6696658",
+      "title": "今年全台商用地產交易達3432億元創新高 半導體科技業成大買家",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696658",
+      "published_ts": 1797491211,
+      "published_str": "2026/12/17 15:06:51"
+    },
+    {
+      "id": "cnyes_6696636",
+      "title": "竣邦多個新客戶開發案推進 越南新廠明年Q4投產布局品牌長單",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696636",
+      "published_ts": 1797491126,
+      "published_str": "2026/12/17 15:05:26"
+    },
+    {
+      "id": "cnyes_6696646",
+      "title": "台股強彈1400點 外資反手調節96億、三大法人買超129.5億元",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696646",
+      "published_ts": 1797490806,
+      "published_str": "2026/12/17 15:00:06"
+    },
+    {
+      "id": "cnyes_6696644",
+      "title": "台股兩天狂拉3,500點，先不追!! 還有三顆地雷要陸續爆？",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696644",
+      "published_ts": 1797490517,
+      "published_str": "2026/12/17 14:55:17"
+    },
+    {
+      "id": "cnyes_6696643",
+      "title": "耐特掛牌上市 半導體材料營收占比升至2成",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696643",
+      "published_ts": 1797490273,
+      "published_str": "2026/12/17 14:51:13"
+    },
+    {
+      "id": "cnyes_6696639",
+      "title": "華碩第35屆台灣精品獎狂掃30獎居冠 雙螢幕AI筆電與單車助力器摘3銀",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696639",
+      "published_ts": 1797489991,
+      "published_str": "2026/12/17 14:46:31"
+    },
     {
       "id": "cnyes_6684692",
       "title": "〈台股盤後〉台積電領軍科技股上攻 大漲1400點站回3萬8關卡及5日線",
@@ -2358,54 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6687609",
       "published_ts": 1796860516,
       "published_str": "2026/12/10 07:55:16"
-    },
-    {
-      "id": "cnyes_6687593",
-      "title": "愛山林與宏匯四度合作 聯手開發中油中崙加油站址1242坪基地都更案",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6687593",
-      "published_ts": 1796857708,
-      "published_str": "2026/12/10 07:08:28"
-    },
-    {
-      "id": "cnyes_6677981",
-      "title": "〈台股盤前要聞〉台積電除息開盤預計蒸發逾55點、台達電11月營收719.59億元創同期高",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6677981",
-      "published_ts": 1796850603,
-      "published_str": "2026/12/10 05:10:03"
-    },
-    {
-      "id": "cnyes_6687371",
-      "title": "南亞力拼AI高峰挹注營收 2027受Q1春節影響 台塑、台化審慎看石化市場",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6687371",
-      "published_ts": 1796832059,
-      "published_str": "2026/12/10 00:00:59"
-    },
-    {
-      "id": "cnyes_6687353",
-      "title": "《新聞裡的產業課》營收創新高，漲價佔多少？用物價指數平減就能看出來",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6687353",
-      "published_ts": 1796830235,
-      "published_str": "2026/12/09 23:30:35"
-    },
-    {
-      "id": "cnyes_6687308",
-      "title": "四檔資安股逆勢漲停哪一家最接近金融驗證商機？",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6687308",
-      "published_ts": 1796826634,
-      "published_str": "2026/12/09 22:30:34"
-    },
-    {
-      "id": "cnyes_6687260",
-      "title": "資金流向｜外資賣超357億元投信賣聯發科、買智邦與創意",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6687260",
-      "published_ts": 1796824850,
-      "published_str": "2026/12/09 22:00:50"
     }
   ]
 }
