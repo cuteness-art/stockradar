@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/17 18:45:56",
+  "updated_at": "2026/12/17 19:15:33",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,54 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6697055",
+      "title": "櫻花強化通路與智慧產品布局  AI Kitchen 銷售占比持續攀升",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697055",
+      "published_ts": 1797506021,
+      "published_str": "2026/12/17 19:13:41"
+    },
+    {
+      "id": "cnyes_6697038",
+      "title": "萬事達卡搶攻高端消費 世界傳奇卡年餐飲折抵最高2.4萬元、亞太1300家通用",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697038",
+      "published_ts": 1797505336,
+      "published_str": "2026/12/17 19:02:16"
+    },
+    {
+      "id": "cnyes_6697035",
+      "title": "台灣捲入美查輝達晶片出口名單！經部急發3點聲明滅火：研議加嚴出口規範",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697035",
+      "published_ts": 1797505111,
+      "published_str": "2026/12/17 18:58:31"
+    },
+    {
+      "id": "cnyes_6697037",
+      "title": "商總舉辦首屆台灣服務業博覽會 許舒博：成立全球台商平台建立產業供應鏈",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697037",
+      "published_ts": 1797505082,
+      "published_str": "2026/12/17 18:58:02"
+    },
+    {
+      "id": "cnyes_6697036",
+      "title": "〈房產〉「利率緊、信用鬆」格局下 購屋自備款壓力降低有利換屋族",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697036",
+      "published_ts": 1797505017,
+      "published_str": "2026/12/17 18:56:57"
+    },
+    {
+      "id": "cnyes_6684815",
+      "title": "外資又跑了轉賣96億元 主動式ETF兩樣情加碼00406A逾6萬張、00981A遭砍",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6684815",
+      "published_ts": 1797504351,
+      "published_str": "2026/12/17 18:45:51"
+    },
     {
       "id": "cnyes_6697019",
       "title": "〈央行理監事會〉今明年台灣物價漲幅都將破通膨警戒線 不排除繼續升息",
@@ -2358,54 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6687998",
       "published_ts": 1796879974,
       "published_str": "2026/12/10 13:19:34"
-    },
-    {
-      "id": "cnyes_6686435",
-      "title": "遭影射涉AI伺服器轉運風波 技嘉董座葉培城重申合法合規、違規轉運依法追究",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686435",
-      "published_ts": 1796879790,
-      "published_str": "2026/12/10 13:16:30"
-    },
-    {
-      "id": "cnyes_6687988",
-      "title": "高息ETF「存股百張俱樂部」！00919逾2萬人居冠 00878、0056也破萬",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6687988",
-      "published_ts": 1796879562,
-      "published_str": "2026/12/10 13:12:42"
-    },
-    {
-      "id": "cnyes_6684122",
-      "title": "健喬11月營收7.77億元創歷史次高 婦科癌症新藥獲台灣藥證",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6684122",
-      "published_ts": 1796878210,
-      "published_str": "2026/12/10 12:50:10"
-    },
-    {
-      "id": "cnyes_6687966",
-      "title": "今日法說預覽｜南亞看電子材料續漲上詮聚焦CPO放量",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6687966",
-      "published_ts": 1796877027,
-      "published_str": "2026/12/10 12:30:27"
-    },
-    {
-      "id": "cnyes_6687965",
-      "title": "午盤精選｜台積電秒填息後回吐漲幅下午公布11月營收",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6687965",
-      "published_ts": 1796877021,
-      "published_str": "2026/12/10 12:30:21"
-    },
-    {
-      "id": "cnyes_6687964",
-      "title": "午盤精選｜八方雲集11月營收創高暖食新品帶動來客數",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6687964",
-      "published_ts": 1796877018,
-      "published_str": "2026/12/10 12:30:18"
     }
   ]
 }
