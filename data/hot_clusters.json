@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026/12/17 10:45:54",
+  "updated_at": "2026/12/17 11:01:22",
   "retention_days": 90,
   "fetch_status": {
-    "富聯網": 80
+    "富聯網": 100
   },
   "failed_sources": [],
   "industry_stats": {
@@ -71,7 +71,7 @@
       },
       {
         "name": "資安 / 軟體",
-        "count": 17,
+        "count": 18,
         "latest": "12/16"
       },
       {
@@ -118,7 +118,7 @@
       },
       {
         "name": "資安 / 軟體",
-        "count": 21,
+        "count": 22,
         "latest": "12/16"
       },
       {
@@ -1655,6 +1655,21 @@
       "is_valid_theme": true
     },
     {
+      "id": "gn_d2c8b1515d92fd0c",
+      "title": "《熱門族群》資安需求點火 立端、瑞祺電通雙飆漲停",
+      "source": "富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMnlsVDJpaGZ6MVNHcndYN0dhZjNMS0dIZzVPV3U5N3R2X2x4WnpGRm96UnBqQ0RBTzl6UVJ1dTgzYm5qdTBfZlBWQzJPVmVqZzBkc1JCaUg3LWE3TnRUYVJhMlhvOURVWFA3NWhheXVOaGNkUUZ4NmxUUTBhMlBEUF9EeEVPMHow?oc=5",
+      "published_ts": 1796371200,
+      "published_str": "2026/12/04 16:00:00",
+      "date_tag": "2026/12/04",
+      "industries": [
+        "資安 / 軟體"
+      ],
+      "lead_codes": [],
+      "lead_stocks": [],
+      "is_valid_theme": true
+    },
+    {
       "id": "gn_e6d0c243e251f754",
       "title": "《熱門族群》AI晶片供不應求到2028！外資點名台積電、聯發科四大首選",
       "source": "富聯網",
@@ -3117,6 +3132,19 @@
       "industries": [
         "矽光子 / CPO"
       ],
+      "lead_codes": [],
+      "lead_stocks": [],
+      "is_valid_theme": true
+    },
+    {
+      "id": "gn_3d1bcec541ca8923",
+      "title": "《熱門族群》防疫題材再發威！熱映搶先亮燈 口罩疫苗股齊揚",
+      "source": "富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZkRrT1ZzUHl2UkY0Yl80YU11MFo4WGt6VUJ2aG0wZXoyVnJpYWgwaVZ0eFJLcnUtaGRYSFNVc1NMU2xYU3ZLYWRSbGd3QThCX3hqSUJ1RnE1NWZ6MkpycWtaQnJpWkVydkg1SENNdjd3VTM2clRjd19qQ0c2ejNMZXIwanBRMm8x?oc=5",
+      "published_ts": 1791356400,
+      "published_str": "2026/10/07 15:00:00",
+      "date_tag": "2026/10/07",
+      "industries": [],
       "lead_codes": [],
       "lead_stocks": [],
       "is_valid_theme": true

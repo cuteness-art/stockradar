@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/17 10:45:37",
+  "updated_at": "2026/12/17 11:01:00",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,38 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6696402",
+      "title": "〈焦點股〉結親股價兩樣情！安泰銀漲停鎖死26萬張買不到 中信金重挫逾5%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696402",
+      "published_ts": 1797476087,
+      "published_str": "2026/12/17 10:54:47"
+    },
+    {
+      "id": "cnyes_6696411",
+      "title": "盤中速報 - 集中市場加權指數上漲1205.06點至38071.58點，漲幅3.27%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696411",
+      "published_ts": 1797476050,
+      "published_str": "2026/12/17 10:54:10"
+    },
+    {
+      "id": "cnyes_6696410",
+      "title": "盤中速報 - 櫃買市場加權指數上漲11.04點至301.96點，漲幅3.79%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696410",
+      "published_ts": 1797476014,
+      "published_str": "2026/12/17 10:53:34"
+    },
+    {
+      "id": "cnyes_6696407",
+      "title": "〈焦點股〉自行車廠巨大獲美CBP正式撤除暫扣令 股價跳空漲停",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696407",
+      "published_ts": 1797475881,
+      "published_str": "2026/12/17 10:51:21"
+    },
     {
       "id": "cnyes_6696395",
       "title": "告別黑工亂象！失聯移工7年來首度反轉大降23% 勞部揭防堵關鍵",
@@ -2374,38 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6686495",
       "published_ts": 1796815287,
       "published_str": "2026/12/09 19:21:27"
-    },
-    {
-      "id": "cnyes_6686494",
-      "title": "營收速報  - 幸康(3332)11月營收2.24億元年增率高達116.88％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686494",
-      "published_ts": 1796815286,
-      "published_str": "2026/12/09 19:21:26"
-    },
-    {
-      "id": "cnyes_6686493",
-      "title": "營收速報  - 三顧(3224)11月營收2.33億元年增率高達130.41％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686493",
-      "published_ts": 1796815284,
-      "published_str": "2026/12/09 19:21:24"
-    },
-    {
-      "id": "cnyes_6686491",
-      "title": "營收速報  - 富榮綱(3115)11月營收117萬元年增率高達105.63％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686491",
-      "published_ts": 1796815283,
-      "published_str": "2026/12/09 19:21:23"
-    },
-    {
-      "id": "cnyes_6686490",
-      "title": "營收速報  - 文曄(3036)11月營收2,348.02億元年增率高達101.4％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686490",
-      "published_ts": 1796815281,
-      "published_str": "2026/12/09 19:21:21"
     }
   ]
 }
