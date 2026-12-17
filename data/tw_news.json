@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/17 13:45:35",
+  "updated_at": "2026/12/17 14:15:35",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,14 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6684692",
+      "title": "〈台股盤後〉台積電領軍科技股上攻 大漲1400點站回3萬8關卡及5日線",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6684692",
+      "published_ts": 1797487413,
+      "published_str": "2026/12/17 14:03:33"
+    },
     {
       "id": "cnyes_6696549",
       "title": "台塑生醫快篩試劑 自2023起亞洲銷售已突破數百萬劑",
@@ -278,6 +286,14 @@
       "url": "https://news.cnyes.com/news/id/6696198",
       "published_ts": 1797469227,
       "published_str": "2026/12/17 09:00:27"
+    },
+    {
+      "id": "tf_9b8482a89b142600",
+      "title": "TrendForce: 記憶體價格高漲影響，3Q26全球智慧手機生產總數年減19.9%",
+      "source": "TrendForce",
+      "url": "https://www.trendforce.com.tw/presscenter/news/20261217-13357.html",
+      "published_ts": 1797469200,
+      "published_str": "2026/12/17 09:00:00"
     },
     {
       "id": "cnyes_6696139",
@@ -2390,22 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6687260",
       "published_ts": 1796824850,
       "published_str": "2026/12/09 22:00:50"
-    },
-    {
-      "id": "cnyes_6686856",
-      "title": "SEMI：2028年全球半導體設備售額預估達2790億美元 創歷史新高",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686856",
-      "published_ts": 1796823113,
-      "published_str": "2026/12/09 21:31:53"
-    },
-    {
-      "id": "cnyes_6686612",
-      "title": "南亞科屏東3D封測廠基樁發包拚2028年下半年裝機",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686612",
-      "published_ts": 1796819408,
-      "published_str": "2026/12/09 20:30:08"
     }
   ]
 }

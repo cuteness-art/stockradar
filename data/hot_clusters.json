@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026/12/17 13:45:55",
+  "updated_at": "2026/12/17 14:15:57",
   "retention_days": 90,
   "fetch_status": {
-    "富聯網": 83
+    "富聯網": 104
   },
   "failed_sources": [],
   "industry_stats": {
@@ -23,6 +23,11 @@
         "latest": "12/16"
       },
       {
+        "name": "千金股 / 高價股",
+        "count": 5,
+        "latest": "12/17"
+      },
+      {
         "name": "機器人 / 自動化",
         "count": 5,
         "latest": "12/16"
@@ -31,11 +36,6 @@
         "name": "記憶體",
         "count": 4,
         "latest": "12/17"
-      },
-      {
-        "name": "千金股 / 高價股",
-        "count": 4,
-        "latest": "12/16"
       },
       {
         "name": "矽光子 / CPO",
@@ -76,8 +76,8 @@
       },
       {
         "name": "千金股 / 高價股",
-        "count": 12,
-        "latest": "12/16"
+        "count": 13,
+        "latest": "12/17"
       },
       {
         "name": "機器人 / 自動化",
@@ -128,8 +128,8 @@
       },
       {
         "name": "千金股 / 高價股",
-        "count": 16,
-        "latest": "12/16"
+        "count": 17,
+        "latest": "12/17"
       },
       {
         "name": "機器人 / 自動化",
@@ -237,15 +237,38 @@
       "count": 3
     },
     {
-      "name": "聯亞 (3081)",
+      "name": "信驊 (5274)",
       "count": 2
     },
     {
-      "name": "國巨* (2327)",
+      "name": "台達電 (2308)",
       "count": 2
     }
   ],
   "items": [
+    {
+      "id": "ml_6394597001",
+      "title": "《熱門族群》多頭回歸！股王信驊衝漲停 台達電、致茂重返千金股",
+      "source": "富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6394597001&PU=1002",
+      "published_ts": 1797486900,
+      "published_str": "2026/12/17 13:55:00",
+      "date_tag": "2026/12/17",
+      "industries": [
+        "千金股 / 高價股"
+      ],
+      "lead_codes": [
+        "5274",
+        "2308",
+        "2360"
+      ],
+      "lead_stocks": [
+        "信驊 (5274)",
+        "台達電 (2308)",
+        "致茂 (2360)"
+      ],
+      "is_valid_theme": true
+    },
     {
       "id": "ml_6394572001",
       "title": "《熱門族群》光通訊大復活！聯亞、波若威、光聖等7檔齊飆漲停",
