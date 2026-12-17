@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/17 09:30:53",
+  "updated_at": "2026/12/17 09:45:40",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,22 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6694956",
+      "title": "旺季賺股息、淡季收債息！00983T台美股債動態切換　開啟高股息3.0時代",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6694956",
+      "published_ts": 1797471603,
+      "published_str": "2026/12/17 09:40:03"
+    },
+    {
+      "id": "cnyes_6696277",
+      "title": "2026前10大熱門股出爐 過半數是半導體族群",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696277",
+      "published_ts": 1797471120,
+      "published_str": "2026/12/17 09:32:00"
+    },
     {
       "id": "cnyes_6696274",
       "title": "盤中速報 - 櫃買市場加權指數上漲11.63點至302.55點，漲幅4%",
@@ -2390,22 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6686482",
       "published_ts": 1796815272,
       "published_str": "2026/12/09 19:21:12"
-    },
-    {
-      "id": "cnyes_6686481",
-      "title": "營收速報  - 名軒(1442)11月營收3.47億元年增率高達72.77％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686481",
-      "published_ts": 1796815270,
-      "published_str": "2026/12/09 19:21:10"
-    },
-    {
-      "id": "cnyes_6686480",
-      "title": "營收速報  - 廣豐(1416)11月營收4,997萬元年增率高達35.31％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686480",
-      "published_ts": 1796815268,
-      "published_str": "2026/12/09 19:21:08"
     }
   ]
 }
