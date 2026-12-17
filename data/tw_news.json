@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/16 23:45:38",
+  "updated_at": "2026/12/17 09:00:51",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,118 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6696202",
+      "title": "盤中速報 - 櫃買市場加權指數上漲7.31點至298.23點，漲幅2.51%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696202",
+      "published_ts": 1797469240,
+      "published_str": "2026/12/17 09:00:40"
+    },
+    {
+      "id": "cnyes_6696198",
+      "title": "盤中速報 - 集中市場加權指數上漲738.44點至37604.96點，漲幅2%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696198",
+      "published_ts": 1797469227,
+      "published_str": "2026/12/17 09:00:27"
+    },
+    {
+      "id": "cnyes_6696139",
+      "title": "鉅亨速報 - Factset 最新調查：全新(2455-TW)目標價調降至490元，幅度約11.31%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696139",
+      "published_ts": 1797466224,
+      "published_str": "2026/12/17 08:10:24"
+    },
+    {
+      "id": "cnyes_6696138",
+      "title": "鉅亨速報 - Factset 最新調查：華城(1519-TW)目標價調降至780元，幅度約4.88%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696138",
+      "published_ts": 1797466223,
+      "published_str": "2026/12/17 08:10:23"
+    },
+    {
+      "id": "cnyes_6696137",
+      "title": "鉅亨速報 - Factset 最新調查：國巨(2327-TW)目標價調降至826元，幅度約5.06%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696137",
+      "published_ts": 1797466222,
+      "published_str": "2026/12/17 08:10:22"
+    },
+    {
+      "id": "cnyes_6696136",
+      "title": "鉅亨速報 - Factset 最新調查：環宇-KY(4991-TW)目標價調降至477.5元，幅度約12.39%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696136",
+      "published_ts": 1797466221,
+      "published_str": "2026/12/17 08:10:21"
+    },
+    {
+      "id": "cnyes_6696118",
+      "title": "營收速報 - 2026年12月17日台股中小型公司11月營收一覽（新增20家）",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696118",
+      "published_ts": 1797465312,
+      "published_str": "2026/12/17 07:55:12"
+    },
+    {
+      "id": "cnyes_6696117",
+      "title": "營收速報 - 2026年12月17日台股大型公司11月營收一覽（新增25家）",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696117",
+      "published_ts": 1797465311,
+      "published_str": "2026/12/17 07:55:11"
+    },
+    {
+      "id": "cnyes_6696070",
+      "title": "《路透》：SpaceX攜手博通自研AI晶片！擬交台積電代工",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696070",
+      "published_ts": 1797459661,
+      "published_str": "2026/12/17 06:21:01"
+    },
+    {
+      "id": "cnyes_6696000",
+      "title": "鴻海砸6億歐元攜手波蘭打造電動車！首輛車拚2029年底出廠",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696000",
+      "published_ts": 1797449406,
+      "published_str": "2026/12/17 03:30:06"
+    },
+    {
+      "id": "cnyes_6695421",
+      "title": "〈中信金併安泰銀〉隆力兩階段處分估拿回112億元 徐世偉曝三大股東點頭關鍵原因",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695421",
+      "published_ts": 1797437482,
+      "published_str": "2026/12/17 00:11:22"
+    },
+    {
+      "id": "cnyes_6695230",
+      "title": "〈中信金併安泰銀〉高麗雪：合併案不影響股利 兩銀行總資產8.1兆元將躍國銀第一",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695230",
+      "published_ts": 1797436381,
+      "published_str": "2026/12/16 23:53:01"
+    },
+    {
+      "id": "cnyes_6695251",
+      "title": "巨大：獲美國CBP正式撤除暫扣令 台灣廠區產品即日起可全面恢復輸美",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695251",
+      "published_ts": 1797432853,
+      "published_str": "2026/12/16 22:54:13"
+    },
+    {
+      "id": "cnyes_6695185",
+      "title": "台積電砸518億美元擴張美日版圖 推升前11月整體對外投資爆增93.84%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695185",
+      "published_ts": 1797429862,
+      "published_str": "2026/12/16 22:04:22"
+    },
     {
       "id": "cnyes_6695179",
       "title": "鴻海旗下亞灣超算砸273億元 向戴爾採購設備擴充AI算力",
@@ -65,7 +177,7 @@
     },
     {
       "id": "cnyes_6695148",
-      "title": "中信金斥310億元娶安泰銀 每股20.6元轉換溢價近2成、隆力約8.4元退場",
+      "title": "中信金斥310億元娶安泰銀 每股20.6元轉換溢價近2成",
       "source": "鉅亨網",
       "url": "https://news.cnyes.com/news/id/6695148",
       "published_ts": 1797423020,
@@ -2294,118 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6685937",
       "published_ts": 1796813660,
       "published_str": "2026/12/09 18:54:20"
-    },
-    {
-      "id": "cnyes_6676788",
-      "title": "喬山前11月營收513億元年增逾1成 旺季加成全年營收戰新高",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6676788",
-      "published_ts": 1796812564,
-      "published_str": "2026/12/09 18:36:04"
-    },
-    {
-      "id": "cnyes_6686406",
-      "title": "營收速報  - 錸寶(8104)11月營收2.87億元年增率高達51.37％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686406",
-      "published_ts": 1796811796,
-      "published_str": "2026/12/09 18:23:16"
-    },
-    {
-      "id": "cnyes_6686405",
-      "title": "營收速報  - 佑華(8024)11月營收2,597萬元年增率高達160.38％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686405",
-      "published_ts": 1796811795,
-      "published_str": "2026/12/09 18:23:15"
-    },
-    {
-      "id": "cnyes_6686404",
-      "title": "營收速報  - 神數(7821)11月營收11.00億元年增率高達52.67％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686404",
-      "published_ts": 1796811791,
-      "published_str": "2026/12/09 18:23:11"
-    },
-    {
-      "id": "cnyes_6686403",
-      "title": "營收速報  - 艾瑪斯-KY(6933)11月營收14.91億元年增率高達179.89％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686403",
-      "published_ts": 1796811789,
-      "published_str": "2026/12/09 18:23:09"
-    },
-    {
-      "id": "cnyes_6686402",
-      "title": "營收速報  - 朋億(6613)11月營收24.11億元年增率高達170.71％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686402",
-      "published_ts": 1796811786,
-      "published_str": "2026/12/09 18:23:06"
-    },
-    {
-      "id": "cnyes_6686401",
-      "title": "營收速報  - 保瑞(6472)11月營收20.72億元年增率高達38.05％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686401",
-      "published_ts": 1796811786,
-      "published_str": "2026/12/09 18:23:06"
-    },
-    {
-      "id": "cnyes_6686400",
-      "title": "營收速報  - 高僑(6234)11月營收1.23億元年增率高達135.14％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686400",
-      "published_ts": 1796811785,
-      "published_str": "2026/12/09 18:23:05"
-    },
-    {
-      "id": "cnyes_6686399",
-      "title": "營收速報  - 昱泉(6169)11月營收252萬元年增率高達769.31％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686399",
-      "published_ts": 1796811783,
-      "published_str": "2026/12/09 18:23:03"
-    },
-    {
-      "id": "cnyes_6686398",
-      "title": "營收速報  - 遠雄港(5607)11月營收5.26億元年增率高達41.74％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686398",
-      "published_ts": 1796811782,
-      "published_str": "2026/12/09 18:23:02"
-    },
-    {
-      "id": "cnyes_6686397",
-      "title": "營收速報  - 聰泰(5474)11月營收2.09億元年增率高達115.38％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686397",
-      "published_ts": 1796811781,
-      "published_str": "2026/12/09 18:23:01"
-    },
-    {
-      "id": "cnyes_6686396",
-      "title": "營收速報  - 富驊(5465)11月營收5.04億元年增率高達33.27％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686396",
-      "published_ts": 1796811780,
-      "published_str": "2026/12/09 18:23:00"
-    },
-    {
-      "id": "cnyes_6686395",
-      "title": "營收速報  - 建榮(5340)11月營收3.32億元年增率高達63.79％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686395",
-      "published_ts": 1796811779,
-      "published_str": "2026/12/09 18:22:59"
-    },
-    {
-      "id": "cnyes_6686394",
-      "title": "營收速報  - 榮科(4989)11月營收3.29億元年增率高達43.56％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686394",
-      "published_ts": 1796811777,
-      "published_str": "2026/12/09 18:22:57"
     }
   ]
 }

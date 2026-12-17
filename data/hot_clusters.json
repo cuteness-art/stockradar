@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026/12/16 23:45:56",
+  "updated_at": "2026/12/17 09:01:08",
   "retention_days": 90,
   "fetch_status": {
-    "富聯網": 103
+    "富聯網": 78
   },
   "failed_sources": [],
   "industry_stats": {
     "1w": [
       {
         "name": "低軌衛星 / 軍工",
-        "count": 12,
+        "count": 11,
         "latest": "12/16"
       },
       {
@@ -76,7 +76,7 @@
       },
       {
         "name": "千金股 / 高價股",
-        "count": 11,
+        "count": 12,
         "latest": "12/16"
       },
       {
@@ -123,12 +123,12 @@
       },
       {
         "name": "低軌衛星 / 軍工",
-        "count": 19,
+        "count": 20,
         "latest": "12/16"
       },
       {
         "name": "千金股 / 高價股",
-        "count": 15,
+        "count": 16,
         "latest": "12/16"
       },
       {
@@ -1814,6 +1814,21 @@
       "is_valid_theme": true
     },
     {
+      "id": "gn_b735d6aeaa46c407",
+      "title": "《熱門族群》行情點火！千金股掀漲停潮 10檔收盤亮燈",
+      "source": "富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcEtSWnotTFZLMjM1djR4a19TSzZteW1tN1FMS2x5WkZMS3k1cFY2bFFncGttaEJWdnVnTGU3d1ljaGoyZURuc1NkMVloaTI0cFdtQktoa0djRE1mQXhJbVNvV1FhaXh5N2pjSDM5Yy0waXVfaEVLYjFneUpta0lHN2FJLUhtUUJV?oc=5",
+      "published_ts": 1796112000,
+      "published_str": "2026/12/01 16:00:00",
+      "date_tag": "2026/12/01",
+      "industries": [
+        "千金股 / 高價股"
+      ],
+      "lead_codes": [],
+      "lead_stocks": [],
+      "is_valid_theme": true
+    },
+    {
       "id": "gn_b7c5b4a838c58939",
       "title": "《熱門族群》光通訊集體暴衝！光聖連2根漲停、族群掀亮燈潮",
       "source": "富聯網",
@@ -2607,6 +2622,21 @@
       "date_tag": "2026/11/05",
       "industries": [
         "重電 / 綠能"
+      ],
+      "lead_codes": [],
+      "lead_stocks": [],
+      "is_valid_theme": true
+    },
+    {
+      "id": "gn_b678acb6682f2a14",
+      "title": "《熱門族群》台股震不停！軍工股挺身 亞光等4檔攻頂捍疆土",
+      "source": "富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSEZsSC1WVVFVSnhUcFFydV9mS3piLTg4WnhLMkRCQXVvVm56cl9icEZxaUVCWlNFOEtSMTdFTmNZUUtZWUdJUzMwc0NCeEtpVnpFaXZ4RWU3ZFNaVjNPNzA5RUUyVjZaV0tEbVhYZ3BQMWJwUmg5Y3VydlNfX0ZGdm5GOHA1ay1a?oc=5",
+      "published_ts": 1793865600,
+      "published_str": "2026/11/05 16:00:00",
+      "date_tag": "2026/11/05",
+      "industries": [
+        "低軌衛星 / 軍工"
       ],
       "lead_codes": [],
       "lead_stocks": [],
