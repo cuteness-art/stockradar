@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/17 20:15:33",
+  "updated_at": "2026/12/17 20:45:35",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,22 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6697198",
+      "title": "明起3檔股票抓去關 這檔低軌衛星飆股處置到12/29",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697198",
+      "published_ts": 1797510801,
+      "published_str": "2026/12/17 20:33:21"
+    },
+    {
+      "id": "cnyes_6697168",
+      "title": "台灣未列美豁免名單！台積電晶背供電受衝擊？經部說話了",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697168",
+      "published_ts": 1797510050,
+      "published_str": "2026/12/17 20:20:50"
+    },
     {
       "id": "cnyes_6697165",
       "title": "許舒博：未管制移工仍高達9萬人 籲政府應兼顧本勞權益避免相對剝奪感",
@@ -2390,22 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6689317",
       "published_ts": 1796903546,
       "published_str": "2026/12/10 19:52:26"
-    },
-    {
-      "id": "cnyes_6689316",
-      "title": "營收速報  - 恩德(1528)11月營收3.14億元年增率高達56.48％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6689316",
-      "published_ts": 1796903543,
-      "published_str": "2026/12/10 19:52:23"
-    },
-    {
-      "id": "cnyes_6689315",
-      "title": "營收速報  - 華城(1519)11月營收26.35億元年增率高達33.36％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6689315",
-      "published_ts": 1796903542,
-      "published_str": "2026/12/10 19:52:22"
     }
   ]
 }
