@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/17 19:15:33",
+  "updated_at": "2026/12/17 19:45:35",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,46 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6697104",
+      "title": "貝森特：全球97%高價值晶片產自台灣 川普盼其中3至5成產量移美",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697104",
+      "published_ts": 1797507826,
+      "published_str": "2026/12/17 19:43:46"
+    },
+    {
+      "id": "cnyes_6697118",
+      "title": "〈央行理監事會〉鄉林賴正鎰：讓資金回歸正常流動並帶動經濟均衡成長",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697118",
+      "published_ts": 1797507619,
+      "published_str": "2026/12/17 19:40:19"
+    },
+    {
+      "id": "cnyes_6697116",
+      "title": "〈央行理監事會〉楊金龍：不能用過往經驗直覺判斷台幣",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697116",
+      "published_ts": 1797507545,
+      "published_str": "2026/12/17 19:39:05"
+    },
+    {
+      "id": "cnyes_6697053",
+      "title": "東台精機分割PCB鑽孔機事業、價值7.5億元 2027年6月轉予東締科技",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697053",
+      "published_ts": 1797507046,
+      "published_str": "2026/12/17 19:30:46"
+    },
+    {
+      "id": "cnyes_6697056",
+      "title": "鴻海旗下鴻佰爆近百片輝達晶片遭竊 集團：零容忍、涉案人員已解僱",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697056",
+      "published_ts": 1797506298,
+      "published_str": "2026/12/17 19:18:18"
+    },
     {
       "id": "cnyes_6697055",
       "title": "櫻花強化通路與智慧產品布局  AI Kitchen 銷售占比持續攀升",
@@ -2366,46 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6689276",
       "published_ts": 1796902206,
       "published_str": "2026/12/10 19:30:06"
-    },
-    {
-      "id": "cnyes_6684349",
-      "title": "〈電信三雄財報〉台灣大受惠精誠併表11月獲利28億元年增近1倍 EPS 0.9元登獲利王",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6684349",
-      "published_ts": 1796902163,
-      "published_str": "2026/12/10 19:29:23"
-    },
-    {
-      "id": "cnyes_6689224",
-      "title": "中鋼構訂單能見度達明年Q4 科技廠房擴建需求未來2-3年不停歇",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6689224",
-      "published_ts": 1796901680,
-      "published_str": "2026/12/10 19:21:20"
-    },
-    {
-      "id": "cnyes_6687370",
-      "title": "台塑：為擴展業務需求向台朔重工購置設備 預計斥資3.57億元",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6687370",
-      "published_ts": 1796901494,
-      "published_str": "2026/12/10 19:18:14"
-    },
-    {
-      "id": "cnyes_6687995",
-      "title": "〈焦點股〉馬斯克點名機器人喜迎商機 達明亮燈衝上漲停板",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6687995",
-      "published_ts": 1796880170,
-      "published_str": "2026/12/10 13:22:50"
-    },
-    {
-      "id": "cnyes_6687998",
-      "title": "盤中速報 - 櫃買市場加權指數上漲8.32點至310.45點，漲幅2.75%",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6687998",
-      "published_ts": 1796879974,
-      "published_str": "2026/12/10 13:19:34"
     }
   ]
 }
