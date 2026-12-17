@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/17 20:45:35",
+  "updated_at": "2026/12/17 21:15:34",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,14 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6697211",
+      "title": "〈房產〉房市信用管制鬆綁 北市房仲公會：房市將迎來理性調整契機",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697211",
+      "published_ts": 1797512104,
+      "published_str": "2026/12/17 20:55:04"
+    },
     {
       "id": "cnyes_6697198",
       "title": "明起3檔股票抓去關 這檔低軌衛星飆股處置到12/29",
@@ -2398,14 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6689318",
       "published_ts": 1796903549,
       "published_str": "2026/12/10 19:52:29"
-    },
-    {
-      "id": "cnyes_6689317",
-      "title": "營收速報  - 漢唐(2404)11月營收90.96億元年增率高達30.04％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6689317",
-      "published_ts": 1796903546,
-      "published_str": "2026/12/10 19:52:26"
     }
   ]
 }
