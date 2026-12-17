@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/17 15:45:36",
+  "updated_at": "2026/12/17 16:15:31",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,46 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6696741",
+      "title": "鉅亨速報 - Factset 最新調查：信邦(3023-TW)EPS預估上修至14.93元，預估目標價為350元",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696741",
+      "published_ts": 1797495034,
+      "published_str": "2026/12/17 16:10:34"
+    },
+    {
+      "id": "cnyes_6696740",
+      "title": "鉅亨速報 - Factset 最新調查：全新(2455-TW)目標價調降至460.5元，幅度約11.44%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696740",
+      "published_ts": 1797495021,
+      "published_str": "2026/12/17 16:10:21"
+    },
+    {
+      "id": "cnyes_6696739",
+      "title": "鉅亨速報 - Factset 最新調查：緯創(3231-TW)目標價調降至275元，幅度約4.35%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696739",
+      "published_ts": 1797495020,
+      "published_str": "2026/12/17 16:10:20"
+    },
+    {
+      "id": "cnyes_6696702",
+      "title": "〈房產〉華固與正大集團再合作 新店都市更新開發案估總銷550億元",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696702",
+      "published_ts": 1797494547,
+      "published_str": "2026/12/17 16:02:27"
+    },
+    {
+      "id": "cnyes_6684691",
+      "title": "緯創林憲銘：美國德州雖難以成為「美版竹科」德州政黨更替不影響後續發展",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6684691",
+      "published_ts": 1797494530,
+      "published_str": "2026/12/17 16:02:10"
+    },
     {
       "id": "cnyes_6696697",
       "title": "富邦媒進軍第三方物流市場 運輸版圖大到接企業單",
@@ -2366,46 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6687646",
       "published_ts": 1796862272,
       "published_str": "2026/12/10 08:24:32"
-    },
-    {
-      "id": "cnyes_6687645",
-      "title": "營收速報  - 訊達電腦(6140)11月營收4.24億元年增率高達181.81％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6687645",
-      "published_ts": 1796862269,
-      "published_str": "2026/12/10 08:24:29"
-    },
-    {
-      "id": "cnyes_6687644",
-      "title": "營收速報  - 萬達光電(5220)11月營收9,260萬元年增率高達120.72％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6687644",
-      "published_ts": 1796862263,
-      "published_str": "2026/12/10 08:24:23"
-    },
-    {
-      "id": "cnyes_6687643",
-      "title": "營收速報  - 川寶(1595)11月營收1.12億元年增率高達109.61％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6687643",
-      "published_ts": 1796862228,
-      "published_str": "2026/12/10 08:23:48"
-    },
-    {
-      "id": "cnyes_6687627",
-      "title": "鉅亨速報 - Factset 最新調查：新應材(4749-TW)目標價調升至950元，幅度約3.49%",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6687627",
-      "published_ts": 1796861422,
-      "published_str": "2026/12/10 08:10:22"
-    },
-    {
-      "id": "cnyes_6687610",
-      "title": "營收速報 - 2026年12月10日台股中小型公司11月營收一覽（新增1010家）",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6687610",
-      "published_ts": 1796860517,
-      "published_str": "2026/12/10 07:55:17"
     }
   ]
 }

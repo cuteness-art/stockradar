@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/17 15:45:55",
+  "updated_at": "2026/12/17 16:15:51",
   "retention_days": 90,
   "fetch_status": {
     "富聯網": 84
@@ -76,7 +76,7 @@
       },
       {
         "name": "千金股 / 高價股",
-        "count": 13,
+        "count": 12,
         "latest": "12/17"
       },
       {
@@ -101,7 +101,7 @@
       },
       {
         "name": "AI ASIC (客製化晶片)",
-        "count": 6,
+        "count": 5,
         "latest": "12/16"
       },
       {
