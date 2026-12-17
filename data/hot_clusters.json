@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026/12/17 11:01:22",
+  "updated_at": "2026/12/17 11:15:53",
   "retention_days": 90,
   "fetch_status": {
-    "富聯網": 100
+    "富聯網": 101
   },
   "failed_sources": [],
   "industry_stats": {
@@ -28,13 +28,13 @@
         "latest": "12/16"
       },
       {
-        "name": "千金股 / 高價股",
+        "name": "記憶體",
         "count": 4,
-        "latest": "12/16"
+        "latest": "12/17"
       },
       {
-        "name": "記憶體",
-        "count": 3,
+        "name": "千金股 / 高價股",
+        "count": 4,
         "latest": "12/16"
       },
       {
@@ -85,17 +85,17 @@
         "latest": "12/16"
       },
       {
+        "name": "記憶體",
+        "count": 6,
+        "latest": "12/17"
+      },
+      {
         "name": "AI ASIC (客製化晶片)",
         "count": 6,
         "latest": "12/16"
       },
       {
         "name": "被動元件",
-        "count": 5,
-        "latest": "12/16"
-      },
-      {
-        "name": "記憶體",
         "count": 5,
         "latest": "12/16"
       },
@@ -137,14 +137,14 @@
         "latest": "12/16"
       },
       {
-        "name": "矽光子 / CPO",
-        "count": 7,
+        "name": "記憶體",
+        "count": 8,
         "latest": "12/17"
       },
       {
-        "name": "記憶體",
+        "name": "矽光子 / CPO",
         "count": 7,
-        "latest": "12/16"
+        "latest": "12/17"
       },
       {
         "name": "AI ASIC (客製化晶片)",
@@ -237,15 +237,42 @@
       "count": 3
     },
     {
-      "name": "啟碁 (6285)",
+      "name": "南亞科 (2408)",
       "count": 2
     },
     {
-      "name": "昇達科 (3491)",
+      "name": "華邦電 (2344)",
       "count": 2
     }
   ],
   "items": [
+    {
+      "id": "ml_6394407001",
+      "title": "《熱門族群》美光財報登場前夕壓寶 威剛、創見喜獲00919納入成分股",
+      "source": "富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6394407001&PU=1002",
+      "published_ts": 1797476520,
+      "published_str": "2026/12/17 11:02:00",
+      "date_tag": "2026/12/17",
+      "industries": [
+        "記憶體"
+      ],
+      "lead_codes": [
+        "2408",
+        "2344",
+        "2451",
+        "3260",
+        "6770"
+      ],
+      "lead_stocks": [
+        "南亞科 (2408)",
+        "華邦電 (2344)",
+        "創見 (2451)",
+        "威剛 (3260)",
+        "力積電 (6770)"
+      ],
+      "is_valid_theme": true
+    },
     {
       "id": "ml_6394352001",
       "title": "《熱門族群》玻纖布重返主場 台玻、富喬、德宏亮燈漲停",

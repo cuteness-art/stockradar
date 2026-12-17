@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/17 11:01:00",
+  "updated_at": "2026/12/17 11:15:35",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,14 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6695142",
+      "title": "免費短劇App暗藏木馬！手機遭遠端操控恐半夜盜轉存款 數發部、金管會示警",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6695142",
+      "published_ts": 1797476681,
+      "published_str": "2026/12/17 11:04:41"
+    },
     {
       "id": "cnyes_6696402",
       "title": "〈焦點股〉結親股價兩樣情！安泰銀漲停鎖死26萬張買不到 中信金重挫逾5%",
@@ -2398,14 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6686496",
       "published_ts": 1796815288,
       "published_str": "2026/12/09 19:21:28"
-    },
-    {
-      "id": "cnyes_6686495",
-      "title": "營收速報  - 維熹(3501)11月營收5.81億元年增率高達33.12％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686495",
-      "published_ts": 1796815287,
-      "published_str": "2026/12/09 19:21:27"
     }
   ]
 }
