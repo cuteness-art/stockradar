@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/17 17:45:33",
+  "updated_at": "2026/12/17 18:15:34",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,30 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6696943",
+      "title": "三大未來攜手美琪瑪、名仁X佳龍 都爲搶占戰略金屬商機新藍海",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696943",
+      "published_ts": 1797502405,
+      "published_str": "2026/12/17 18:13:25"
+    },
+    {
+      "id": "cnyes_6684693",
+      "title": "永豐餘於華紙台東廠建置沼氣發電設施 年發電量達1200萬度",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6684693",
+      "published_ts": 1797502280,
+      "published_str": "2026/12/17 18:11:20"
+    },
+    {
+      "id": "cnyes_6696900",
+      "title": "記憶體價格持續高漲 2026全球智慧手機Q3生產總數年減19.9%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696900",
+      "published_ts": 1797501003,
+      "published_str": "2026/12/17 17:50:03"
+    },
     {
       "id": "cnyes_6696903",
       "title": "〈央行理監事會〉房市鬆綁較預期力道大 楊金龍：這樣的管制沒有必要了",
@@ -2382,30 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6687916",
       "published_ts": 1796875213,
       "published_str": "2026/12/10 12:00:13"
-    },
-    {
-      "id": "cnyes_6687914",
-      "title": "午盤精選｜台玻11月營收增58%創新高盤中攻漲停",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6687914",
-      "published_ts": 1796875212,
-      "published_str": "2026/12/10 12:00:12"
-    },
-    {
-      "id": "cnyes_6687910",
-      "title": "營收速報  - 雄順(2073)11月營收1.56億元年增率高達244.08％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6687910",
-      "published_ts": 1796874638,
-      "published_str": "2026/12/10 11:50:38"
-    },
-    {
-      "id": "cnyes_6687907",
-      "title": "台積電除息7元開盤秒填息 市值衝上56.01兆元、逾334萬股東同歡",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6687907",
-      "published_ts": 1796874581,
-      "published_str": "2026/12/10 11:49:41"
     }
   ]
 }
