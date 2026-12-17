@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/17 10:30:50",
+  "updated_at": "2026/12/17 10:45:37",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,14 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6696395",
+      "title": "告別黑工亂象！失聯移工7年來首度反轉大降23% 勞部揭防堵關鍵",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696395",
+      "published_ts": 1797475458,
+      "published_str": "2026/12/17 10:44:18"
+    },
     {
       "id": "cnyes_6684688",
       "title": "東元「輕稀土高功率電動車用直驅動力系統」、「極力一體智慧整合高扭矩關節模組」雙獲台灣精品銀質獎",
@@ -2398,14 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6686490",
       "published_ts": 1796815281,
       "published_str": "2026/12/09 19:21:21"
-    },
-    {
-      "id": "cnyes_6686489",
-      "title": "營收速報  - 夏都(2722)11月營收4,785萬元年增率高達36.12％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686489",
-      "published_ts": 1796815280,
-      "published_str": "2026/12/09 19:21:20"
     }
   ]
 }
