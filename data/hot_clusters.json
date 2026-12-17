@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026/12/17 11:45:53",
+  "updated_at": "2026/12/17 12:01:13",
   "retention_days": 90,
   "fetch_status": {
-    "富聯網": 3
+    "富聯網": 102
   },
   "failed_sources": [],
   "industry_stats": {
@@ -39,6 +39,11 @@
       },
       {
         "name": "矽光子 / CPO",
+        "count": 3,
+        "latest": "12/17"
+      },
+      {
+        "name": "被動元件",
         "count": 2,
         "latest": "12/17"
       },
@@ -50,11 +55,6 @@
       {
         "name": "液冷散熱",
         "count": 2,
-        "latest": "12/16"
-      },
-      {
-        "name": "被動元件",
-        "count": 1,
         "latest": "12/16"
       }
     ],
@@ -85,6 +85,11 @@
         "latest": "12/16"
       },
       {
+        "name": "被動元件",
+        "count": 6,
+        "latest": "12/17"
+      },
+      {
         "name": "記憶體",
         "count": 6,
         "latest": "12/17"
@@ -95,13 +100,8 @@
         "latest": "12/16"
       },
       {
-        "name": "被動元件",
-        "count": 5,
-        "latest": "12/16"
-      },
-      {
         "name": "矽光子 / CPO",
-        "count": 4,
+        "count": 5,
         "latest": "12/17"
       },
       {
@@ -137,23 +137,23 @@
         "latest": "12/16"
       },
       {
+        "name": "矽光子 / CPO",
+        "count": 8,
+        "latest": "12/17"
+      },
+      {
         "name": "記憶體",
         "count": 8,
         "latest": "12/17"
       },
       {
-        "name": "矽光子 / CPO",
-        "count": 7,
+        "name": "被動元件",
+        "count": 6,
         "latest": "12/17"
       },
       {
         "name": "AI ASIC (客製化晶片)",
         "count": 6,
-        "latest": "12/16"
-      },
-      {
-        "name": "被動元件",
-        "count": 5,
         "latest": "12/16"
       },
       {
@@ -237,15 +237,47 @@
       "count": 3
     },
     {
-      "name": "南亞科 (2408)",
+      "name": "國巨* (2327)",
       "count": 2
     },
     {
-      "name": "華邦電 (2344)",
+      "name": "南亞科 (2408)",
       "count": 2
     }
   ],
   "items": [
+    {
+      "id": "ml_6394457001",
+      "title": "《熱門族群》被動元件缺貨燒至明年Q3 國巨、華新科飆漲 禾伸堂亮燈",
+      "source": "富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6394457001&PU=1002",
+      "published_ts": 1797478920,
+      "published_str": "2026/12/17 11:42:00",
+      "date_tag": "2026/12/17",
+      "industries": [
+        "矽光子 / CPO",
+        "被動元件"
+      ],
+      "lead_codes": [
+        "2327",
+        "2492",
+        "3026",
+        "8043",
+        "6173",
+        "2472",
+        "8042"
+      ],
+      "lead_stocks": [
+        "國巨* (2327)",
+        "華新科 (2492)",
+        "禾伸堂 (3026)",
+        "蜜望實 (8043)",
+        "信昌電 (6173)",
+        "立隆電 (2472)",
+        "金山電 (8042)"
+      ],
+      "is_valid_theme": true
+    },
     {
       "id": "ml_6394407001",
       "title": "《熱門族群》美光財報登場前夕壓寶 威剛、創見喜獲00919納入成分股",
