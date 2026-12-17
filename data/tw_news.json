@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/17 21:45:38",
+  "updated_at": "2026/12/17 22:15:42",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,22 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6697275",
+      "title": "不必等降息！抗震首選非投等債 這檔第9次月配0.085元最後買進日曝光",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697275",
+      "published_ts": 1797516727,
+      "published_str": "2026/12/17 22:12:07"
+    },
+    {
+      "id": "cnyes_6697263",
+      "title": "大成投資25億元在台南設新營運總部今啟用 估明年營運成長",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697263",
+      "published_ts": 1797515864,
+      "published_str": "2026/12/17 21:57:44"
+    },
     {
       "id": "cnyes_6697211",
       "title": "〈房產〉房市信用管制鬆綁 北市房仲公會：房市將迎來理性調整契機",
@@ -2390,22 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6689320",
       "published_ts": 1796903552,
       "published_str": "2026/12/10 19:52:32"
-    },
-    {
-      "id": "cnyes_6689319",
-      "title": "營收速報  - 樂威科-KY(4154)11月營收452萬元年增率高達172.21％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6689319",
-      "published_ts": 1796903551,
-      "published_str": "2026/12/10 19:52:31"
-    },
-    {
-      "id": "cnyes_6689318",
-      "title": "營收速報  - 健和興(3003)11月營收6.00億元年增率高達72.06％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6689318",
-      "published_ts": 1796903549,
-      "published_str": "2026/12/10 19:52:29"
     }
   ]
 }

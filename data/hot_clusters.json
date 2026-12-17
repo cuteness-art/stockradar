@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/17 21:45:57",
+  "updated_at": "2026/12/17 22:16:02",
   "retention_days": 90,
   "fetch_status": {
     "富聯網": 104
@@ -143,7 +143,7 @@
       },
       {
         "name": "記憶體",
-        "count": 8,
+        "count": 9,
         "latest": "12/17"
       },
       {
@@ -2946,6 +2946,21 @@
       "date_tag": "2026/10/28",
       "industries": [
         "千金股 / 高價股"
+      ],
+      "lead_codes": [],
+      "lead_stocks": [],
+      "is_valid_theme": true
+    },
+    {
+      "id": "gn_13cd99deeac729c3",
+      "title": "《熱門族群》長鑫傳本土客戶優先 台廠受惠DRAM缺口",
+      "source": "富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUkZsQTE3NWRCek5kem9JVzRkWl81S1FyM2ZyTnJHajl4RHhlZnpVUDE5T0VzMmJHRW9BVW9RS0ZMU2JwMzB5c3RibWptRDBLUER5b2pwb3FzOGN2NWFiaU5QR0hfdUhycGZrQzhuSS1xeEtzSXhRQUs0RVRkTVBaWnRWUFhCR3Vu?oc=5",
+      "published_ts": 1793170800,
+      "published_str": "2026/10/28 15:00:00",
+      "date_tag": "2026/10/28",
+      "industries": [
+        "記憶體"
       ],
       "lead_codes": [],
       "lead_stocks": [],
