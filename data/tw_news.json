@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/17 19:45:35",
+  "updated_at": "2026/12/17 20:15:33",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,30 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6697165",
+      "title": "許舒博：未管制移工仍高達9萬人 籲政府應兼顧本勞權益避免相對剝奪感",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697165",
+      "published_ts": 1797509595,
+      "published_str": "2026/12/17 20:13:15"
+    },
+    {
+      "id": "cnyes_6697164",
+      "title": "六角給餐飲高福利 年終最高6個月 明年再調薪5-18%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697164",
+      "published_ts": 1797509290,
+      "published_str": "2026/12/17 20:08:10"
+    },
+    {
+      "id": "cnyes_6697123",
+      "title": "高雄港公司2026裝櫃估達878萬TEU 明年營收可增近5億元",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697123",
+      "published_ts": 1797508230,
+      "published_str": "2026/12/17 19:50:30"
+    },
     {
       "id": "cnyes_6697104",
       "title": "貝森特：全球97%高價值晶片產自台灣 川普盼其中3至5成產量移美",
@@ -2382,30 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6689315",
       "published_ts": 1796903542,
       "published_str": "2026/12/10 19:52:22"
-    },
-    {
-      "id": "cnyes_6689312",
-      "title": "信立11月營收連5個月改寫同期新高 受惠良好出貨動能年增達96.48%",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6689312",
-      "published_ts": 1796903471,
-      "published_str": "2026/12/10 19:51:11"
-    },
-    {
-      "id": "cnyes_6689273",
-      "title": "中鋼11月營收創31個月新高 美國資料中心、基建需求強勁",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6689273",
-      "published_ts": 1796902557,
-      "published_str": "2026/12/10 19:35:57"
-    },
-    {
-      "id": "cnyes_6689276",
-      "title": "輝達複查台灣出貨經濟部證實已聯繫",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6689276",
-      "published_ts": 1796902206,
-      "published_str": "2026/12/10 19:30:06"
     }
   ]
 }
