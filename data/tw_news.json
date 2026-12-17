@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/17 10:15:40",
+  "updated_at": "2026/12/17 10:30:50",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,22 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6684688",
+      "title": "東元「輕稀土高功率電動車用直驅動力系統」、「極力一體智慧整合高扭矩關節模組」雙獲台灣精品銀質獎",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6684688",
+      "published_ts": 1797474361,
+      "published_str": "2026/12/17 10:26:01"
+    },
+    {
+      "id": "cnyes_6696367",
+      "title": "國安基金放大至2兆也不夠？台股市值飆257倍 阮清華吐操盤辛酸",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696367",
+      "published_ts": 1797474081,
+      "published_str": "2026/12/17 10:21:21"
+    },
     {
       "id": "cnyes_6696340",
       "title": "2026全球百大SPA 雲品日月潭拿下全台唯一殊榮",
@@ -2390,22 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6686489",
       "published_ts": 1796815280,
       "published_str": "2026/12/09 19:21:20"
-    },
-    {
-      "id": "cnyes_6686488",
-      "title": "營收速報  - 陽明(2609)11月營收211.70億元年增率高達66.51％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686488",
-      "published_ts": 1796815278,
-      "published_str": "2026/12/09 19:21:18"
-    },
-    {
-      "id": "cnyes_6686487",
-      "title": "營收速報  - 日勝生(2547)11月營收9.37億元年增率高達79.69％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686487",
-      "published_ts": 1796815277,
-      "published_str": "2026/12/09 19:21:17"
     }
   ]
 }
