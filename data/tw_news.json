@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/17 16:15:31",
+  "updated_at": "2026/12/17 16:45:47",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,22 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6696794",
+      "title": "統一集團玲廊滿藝攜手太子文旅推出限量藝術迎賓禮",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696794",
+      "published_ts": 1797496225,
+      "published_str": "2026/12/17 16:30:25"
+    },
+    {
+      "id": "cnyes_6696743",
+      "title": "〈台幣〉量縮貶值2.2分收33.12元 等待央行利率決策",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696743",
+      "published_ts": 1797495371,
+      "published_str": "2026/12/17 16:16:11"
+    },
     {
       "id": "cnyes_6696741",
       "title": "鉅亨速報 - Factset 最新調查：信邦(3023-TW)EPS預估上修至14.93元，預估目標價為350元",
@@ -2390,22 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6687648",
       "published_ts": 1796862285,
       "published_str": "2026/12/10 08:24:45"
-    },
-    {
-      "id": "cnyes_6687647",
-      "title": "營收速報  - 洋基工程(6691)11月營收46.78億元年增率高達151.02％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6687647",
-      "published_ts": 1796862277,
-      "published_str": "2026/12/10 08:24:37"
-    },
-    {
-      "id": "cnyes_6687646",
-      "title": "營收速報  - 方土昶(6265)11月營收3.75億元年增率高達261.49％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6687646",
-      "published_ts": 1796862272,
-      "published_str": "2026/12/10 08:24:32"
     }
   ]
 }
