@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/17 15:15:38",
+  "updated_at": "2026/12/17 15:45:36",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,14 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6696697",
+      "title": "富邦媒進軍第三方物流市場 運輸版圖大到接企業單",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696697",
+      "published_ts": 1797493181,
+      "published_str": "2026/12/17 15:39:41"
+    },
     {
       "id": "cnyes_6696658",
       "title": "今年全台商用地產交易達3432億元創新高 半導體科技業成大買家",
@@ -2398,14 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6687610",
       "published_ts": 1796860517,
       "published_str": "2026/12/10 07:55:17"
-    },
-    {
-      "id": "cnyes_6687609",
-      "title": "營收速報 - 2026年12月10日台股大型公司11月營收一覽（新增108家）",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6687609",
-      "published_ts": 1796860516,
-      "published_str": "2026/12/10 07:55:16"
     }
   ]
 }
