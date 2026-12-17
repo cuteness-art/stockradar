@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/17 12:00:55",
+  "updated_at": "2026/12/17 12:15:37",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,30 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6696513",
+      "title": "告別蚊子館！公建達成率飆94.94% 國發會拚2030綠色經費達1600億",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696513",
+      "published_ts": 1797480828,
+      "published_str": "2026/12/17 12:13:48"
+    },
+    {
+      "id": "cnyes_6696516",
+      "title": "鉅亨速報 - Factset 最新調查：文曄(3036-TW)目標價調降至230元，幅度約3.36%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696516",
+      "published_ts": 1797480625,
+      "published_str": "2026/12/17 12:10:25"
+    },
+    {
+      "id": "cnyes_6696515",
+      "title": "鉅亨速報 - Factset 最新調查：環宇-KY(4991-TW)目標價調降至477.5元，幅度約12.39%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696515",
+      "published_ts": 1797480624,
+      "published_str": "2026/12/17 12:10:24"
+    },
     {
       "id": "cnyes_6684690",
       "title": "〈焦點股〉雙鴻ASIC產品本月貢獻升溫 高掛紅燈",
@@ -2382,30 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6686426",
       "published_ts": 1796817066,
       "published_str": "2026/12/09 19:51:06"
-    },
-    {
-      "id": "cnyes_6686492",
-      "title": "〈信邦法說〉機器人業務2028年迎大爆發 將推升營運新一波成長",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686492",
-      "published_ts": 1796816759,
-      "published_str": "2026/12/09 19:45:59"
-    },
-    {
-      "id": "cnyes_6686532",
-      "title": "山林水擴充台中外埔園區廚餘處理量能 明年達9萬公噸",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686532",
-      "published_ts": 1796816601,
-      "published_str": "2026/12/09 19:43:21"
-    },
-    {
-      "id": "cnyes_6686511",
-      "title": "IC通路｜記憶體漲勢放緩至上、擎亞11月營收月減逾三成",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686511",
-      "published_ts": 1796815836,
-      "published_str": "2026/12/09 19:30:36"
     }
   ]
 }
