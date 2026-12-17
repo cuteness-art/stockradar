@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/17 11:15:35",
+  "updated_at": "2026/12/17 11:30:48",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,46 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6696450",
+      "title": "《價值型投資 最新產業研究報告》聯茂 (6213-TW) 伺服器板材升級，銅箔基板營收創高",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696450",
+      "published_ts": 1797478113,
+      "published_str": "2026/12/17 11:28:33"
+    },
+    {
+      "id": "cnyes_6684689",
+      "title": "國邑*受惠兩大動能帶動 明年臨床試驗供藥訂單倍數成長",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6684689",
+      "published_ts": 1797477771,
+      "published_str": "2026/12/17 11:22:51"
+    },
+    {
+      "id": "cnyes_6696434",
+      "title": "野村投信最新台股看法--【台股操盤人筆記】 輝達「只租不賣」，議價能力成獲利分化關鍵",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696434",
+      "published_ts": 1797477702,
+      "published_str": "2026/12/17 11:21:42"
+    },
+    {
+      "id": "cnyes_6696435",
+      "title": "台北平均房貸破2000萬！高房貸時代的資產配置這樣做",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696435",
+      "published_ts": 1797477599,
+      "published_str": "2026/12/17 11:19:59"
+    },
+    {
+      "id": "cnyes_6696441",
+      "title": "盤中速報 - 櫃買市場加權指數上漲11.88點至302.8點，漲幅4.08%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696441",
+      "published_ts": 1797477520,
+      "published_str": "2026/12/17 11:18:40"
+    },
     {
       "id": "cnyes_6695142",
       "title": "免費短劇App暗藏木馬！手機遭遠端操控恐半夜盜轉存款 數發部、金管會示警",
@@ -2366,46 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6686501",
       "published_ts": 1796815300,
       "published_str": "2026/12/09 19:21:40"
-    },
-    {
-      "id": "cnyes_6686500",
-      "title": "營收速報  - 聖暉(5536)11月營收87.25億元年增率高達134.12％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686500",
-      "published_ts": 1796815292,
-      "published_str": "2026/12/09 19:21:32"
-    },
-    {
-      "id": "cnyes_6686499",
-      "title": "營收速報  - 凱衛(5201)11月營收4,245萬元年增率高達101.45％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686499",
-      "published_ts": 1796815291,
-      "published_str": "2026/12/09 19:21:31"
-    },
-    {
-      "id": "cnyes_6686498",
-      "title": "營收速報  - 眾達-KY(4977)11月營收2.21億元年增率高達118.78％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686498",
-      "published_ts": 1796815291,
-      "published_str": "2026/12/09 19:21:31"
-    },
-    {
-      "id": "cnyes_6686497",
-      "title": "營收速報  - 正文(4906)11月營收17.26億元年增率高達52.7％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686497",
-      "published_ts": 1796815290,
-      "published_str": "2026/12/09 19:21:30"
-    },
-    {
-      "id": "cnyes_6686496",
-      "title": "營收速報  - 日月光投控(3711)11月營收950.30億元年增率高達61.56％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686496",
-      "published_ts": 1796815288,
-      "published_str": "2026/12/09 19:21:28"
     }
   ]
 }
