@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/17 13:01:34",
+  "updated_at": "2026/12/17 13:15:49",
   "retention_days": 90,
   "fetch_status": {
     "富聯網": 102
@@ -9,12 +9,7 @@
     "1w": [
       {
         "name": "低軌衛星 / 軍工",
-        "count": 11,
-        "latest": "12/16"
-      },
-      {
-        "name": "PCB / 載板",
-        "count": 10,
+        "count": 9,
         "latest": "12/16"
       },
       {
@@ -23,8 +18,13 @@
         "latest": "12/16"
       },
       {
+        "name": "PCB / 載板",
+        "count": 8,
+        "latest": "12/16"
+      },
+      {
         "name": "機器人 / 自動化",
-        "count": 6,
+        "count": 5,
         "latest": "12/16"
       },
       {
@@ -39,7 +39,7 @@
       },
       {
         "name": "矽光子 / CPO",
-        "count": 3,
+        "count": 2,
         "latest": "12/17"
       },
       {
@@ -53,8 +53,8 @@
         "latest": "12/16"
       },
       {
-        "name": "液冷散熱",
-        "count": 2,
+        "name": "重電 / 綠能",
+        "count": 1,
         "latest": "12/16"
       }
     ],
