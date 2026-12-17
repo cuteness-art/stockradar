@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/17 16:45:47",
+  "updated_at": "2026/12/17 17:15:35",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,54 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6696793",
+      "title": "亞資AUM衝破500億元！凱基銀明年Q1推家辦、插旗新加坡 不排除任何併購可能",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696793",
+      "published_ts": 1797498791,
+      "published_str": "2026/12/17 17:13:11"
+    },
+    {
+      "id": "cnyes_6696827",
+      "title": "崇越策略參股台灣振鑫 布局半導體靜電吸盤商機",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696827",
+      "published_ts": 1797498787,
+      "published_str": "2026/12/17 17:13:07"
+    },
+    {
+      "id": "cnyes_6696826",
+      "title": "華興低溫照明業績年增66%衝主力 明年導入Flip Chip LED技術切入AI伺服器供應鏈",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696826",
+      "published_ts": 1797498471,
+      "published_str": "2026/12/17 17:07:51"
+    },
+    {
+      "id": "cnyes_6696805",
+      "title": "全球供應鏈大洗牌！瑞銀看好「這國」先進製造 同步警示地緣政治風險",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696805",
+      "published_ts": 1797498073,
+      "published_str": "2026/12/17 17:01:13"
+    },
+    {
+      "id": "cnyes_6696811",
+      "title": "〈央行理監事會〉2年半來首度升息半碼 憂心「恐有第二輪通膨效應」",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696811",
+      "published_ts": 1797497877,
+      "published_str": "2026/12/17 16:57:57"
+    },
+    {
+      "id": "cnyes_6696806",
+      "title": "今皓攜子公司研發AMR導覽型虛擬人 鎖定智慧導覽與國際機場商機",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696806",
+      "published_ts": 1797497834,
+      "published_str": "2026/12/17 16:57:14"
+    },
     {
       "id": "cnyes_6696794",
       "title": "統一集團玲廊滿藝攜手太子文旅推出限量藝術迎賓禮",
@@ -2358,54 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6687706",
       "published_ts": 1796864463,
       "published_str": "2026/12/10 09:01:03"
-    },
-    {
-      "id": "cnyes_6687705",
-      "title": "盤中速報 - 集中市場加權指數上漲785.2點至39418.49點，漲幅2.03%",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6687705",
-      "published_ts": 1796864458,
-      "published_str": "2026/12/10 09:00:58"
-    },
-    {
-      "id": "tf_8e852e21080472b3",
-      "title": "TrendForce: 先進製程新品放量、成熟製程漲價生效，3Q26全球前十大晶圓代工產值季增13.9%",
-      "source": "TrendForce",
-      "url": "https://www.trendforce.com.tw/presscenter/news/20261210-13348.html",
-      "published_ts": 1796864400,
-      "published_str": "2026/12/10 09:00:00"
-    },
-    {
-      "id": "cnyes_6687628",
-      "title": "比真人還好管？遠銀養出AI數位員工+設AI主管抓漏 過五關才准上線",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6687628",
-      "published_ts": 1796863373,
-      "published_str": "2026/12/10 08:42:53"
-    },
-    {
-      "id": "cnyes_6686592",
-      "title": "物聯智慧引進印度安防龍頭 Aditya Infotech為策略股東",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686592",
-      "published_ts": 1796863208,
-      "published_str": "2026/12/10 08:40:08"
-    },
-    {
-      "id": "cnyes_6685938",
-      "title": "微軟縮手、新雲端資本支出遭砍40%！AI股別亂接刀，『三大訊號』帶你安全進場！",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6685938",
-      "published_ts": 1796862605,
-      "published_str": "2026/12/10 08:30:05"
-    },
-    {
-      "id": "cnyes_6687648",
-      "title": "營收速報  - 萊德光電-KY(7717)11月營收1.22億元年增率高達104.42％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6687648",
-      "published_ts": 1796862285,
-      "published_str": "2026/12/10 08:24:45"
     }
   ]
 }

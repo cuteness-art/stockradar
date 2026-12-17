@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026/12/17 16:46:06",
+  "updated_at": "2026/12/17 17:15:55",
   "retention_days": 90,
   "fetch_status": {
-    "富聯網": 84
+    "富聯網": 104
   },
   "failed_sources": [],
   "industry_stats": {
@@ -390,7 +390,7 @@
       "id": "ml_6394331001",
       "title": "《熱門族群》台鋼集團打造AI光通訊一條龍 聯光通領軍衝鋒、四檔齊揚",
       "source": "富聯網",
-      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6394331001&PU=1002",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6394331001&PU=0031",
       "published_ts": 1797473040,
       "published_str": "2026/12/17 10:04:00",
       "date_tag": "2026/12/17",
