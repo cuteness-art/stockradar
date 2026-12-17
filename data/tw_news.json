@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/17 09:00:51",
+  "updated_at": "2026/12/17 09:15:40",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,22 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6696253",
+      "title": "盤中速報 - 集中市場加權指數上漲1141.7點至38008.22點，漲幅3.1%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696253",
+      "published_ts": 1797469981,
+      "published_str": "2026/12/17 09:13:01"
+    },
+    {
+      "id": "cnyes_6696211",
+      "title": "盤中速報 - 櫃買市場加權指數上漲8.72點至299.64點，漲幅3%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696211",
+      "published_ts": 1797469350,
+      "published_str": "2026/12/17 09:02:30"
+    },
     {
       "id": "cnyes_6696202",
       "title": "盤中速報 - 櫃買市場加權指數上漲7.31點至298.23點，漲幅2.51%",
@@ -2390,22 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6686478",
       "published_ts": 1796815265,
       "published_str": "2026/12/09 19:21:05"
-    },
-    {
-      "id": "cnyes_6686453",
-      "title": "汎瑋受惠AI伺服器與機器人新單放量 前11月營收創近4年新高",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686453",
-      "published_ts": 1796814716,
-      "published_str": "2026/12/09 19:11:56"
-    },
-    {
-      "id": "cnyes_6685937",
-      "title": "彰銀前11月獲利破200億元創歷史新高 每股賺1.7元",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6685937",
-      "published_ts": 1796813660,
-      "published_str": "2026/12/09 18:54:20"
     }
   ]
 }
