@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/17 12:45:33",
+  "updated_at": "2026/12/17 13:01:16",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,14 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6696532",
+      "title": "〈焦點股〉Lumentum受惠AI擴產發酵上揚 激勵7檔光通訊族群亮燈漲停板",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696532",
+      "published_ts": 1797482813,
+      "published_str": "2026/12/17 12:46:53"
+    },
     {
       "id": "cnyes_6696528",
       "title": "盤中速報 - 集中市場加權指數上漲1474.39點至38340.91點，漲幅4%",
@@ -2398,14 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6686593",
       "published_ts": 1796818979,
       "published_str": "2026/12/09 20:22:59"
-    },
-    {
-      "id": "cnyes_6686588",
-      "title": "台達電11月營收719.59億元 寫同期新高、單月次高",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686588",
-      "published_ts": 1796818744,
-      "published_str": "2026/12/09 20:19:04"
     }
   ]
 }
