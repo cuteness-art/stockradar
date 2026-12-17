@@ -1,10 +1,11 @@
 {
-  "updated_at": "2026/12/17 15:51:03",
+  "updated_at": "2026/12/17 16:51:20",
   "data_as_of": "2026/12/17",
   "coverage": [
-    "上市"
+    "上市",
+    "上櫃"
   ],
-  "coverage_note": "上櫃資料抓取失敗，本次僅含上市股票。",
+  "coverage_note": "",
   "stale_sections": [],
   "tw": [
     {
@@ -138,6 +139,16 @@
       "volume_lots": 120457
     },
     {
+      "code": "3105",
+      "name": "穩懋",
+      "market": "上櫃",
+      "price": 585.0,
+      "change": 53.0,
+      "change_pct": 9.96,
+      "turnover_yi": 128.7,
+      "volume_lots": 22367
+    },
+    {
       "code": "3189",
       "name": "景碩",
       "market": "上市",
@@ -196,16 +207,6 @@
       "change_pct": 9.95,
       "turnover_yi": 106.9,
       "volume_lots": 15355
-    },
-    {
-      "code": "2891",
-      "name": "中信金",
-      "market": "上市",
-      "price": 54.6,
-      "change": 0.0,
-      "change_pct": 0.0,
-      "turnover_yi": 104.0,
-      "volume_lots": 195443
     }
   ],
   "jp": [
@@ -297,9 +298,9 @@
       "market": "韓股",
       "price": 179000.0,
       "change_pct": 2.87,
-      "turnover_yi": 33314.4,
+      "turnover_yi": 33556.4,
       "turnover_unit": "億韓元",
-      "volume_lots": 18611409
+      "volume_lots": 18746576
     },
     {
       "code": "000660",
@@ -307,9 +308,9 @@
       "market": "韓股",
       "price": 1224000.0,
       "change_pct": 4.08,
-      "turnover_yi": 31466.1,
+      "turnover_yi": 31590.3,
       "turnover_unit": "億韓元",
-      "volume_lots": 2570761
+      "volume_lots": 2580906
     },
     {
       "code": "035420",
@@ -317,9 +318,9 @@
       "market": "韓股",
       "price": 149200.0,
       "change_pct": 1.02,
-      "turnover_yi": 1282.8,
+      "turnover_yi": 1290.1,
       "turnover_unit": "億韓元",
-      "volume_lots": 859767
+      "volume_lots": 864690
     },
     {
       "code": "005380",
@@ -327,9 +328,9 @@
       "market": "韓股",
       "price": 265000.0,
       "change_pct": -0.38,
-      "turnover_yi": 1034.1,
+      "turnover_yi": 1041.4,
       "turnover_unit": "億韓元",
-      "volume_lots": 390242
+      "volume_lots": 392970
     },
     {
       "code": "373220",
@@ -337,9 +338,9 @@
       "market": "韓股",
       "price": 358500.0,
       "change_pct": -0.28,
-      "turnover_yi": 681.8,
+      "turnover_yi": 774.3,
       "turnover_unit": "億韓元",
-      "volume_lots": 190173
+      "volume_lots": 215974
     },
     {
       "code": "068270",
@@ -347,9 +348,9 @@
       "market": "韓股",
       "price": 213500.0,
       "change_pct": 0.47,
-      "turnover_yi": 574.9,
+      "turnover_yi": 575.1,
       "turnover_unit": "億韓元",
-      "volume_lots": 269294
+      "volume_lots": 269348
     }
   ],
   "watch_next_day": [
@@ -464,6 +465,16 @@
       "volume_lots": 120457
     },
     {
+      "code": "3105",
+      "name": "穩懋",
+      "market": "上櫃",
+      "price": 585.0,
+      "change": 53.0,
+      "change_pct": 9.96,
+      "turnover_yi": 128.7,
+      "volume_lots": 22367
+    },
+    {
       "code": "3189",
       "name": "景碩",
       "market": "上市",
@@ -492,16 +503,6 @@
       "change_pct": 3.99,
       "turnover_yi": 112.9,
       "volume_lots": 126605
-    },
-    {
-      "code": "00631L",
-      "name": "元大台灣50正2",
-      "market": "上市",
-      "price": 23.74,
-      "change": 1.74,
-      "change_pct": 7.91,
-      "turnover_yi": 112.7,
-      "volume_lots": 482831
     }
   ],
   "rs_rank": [
@@ -516,6 +517,16 @@
       "volume_lots": 11296
     },
     {
+      "code": "6274",
+      "name": "台燿",
+      "market": "上櫃",
+      "price": 627.0,
+      "change": 57.0,
+      "change_pct": 10.0,
+      "turnover_yi": 23.8,
+      "volume_lots": 3851
+    },
+    {
       "code": "3653",
       "name": "健策",
       "market": "上市",
@@ -524,6 +535,16 @@
       "change_pct": 9.99,
       "turnover_yi": 108.7,
       "volume_lots": 2012
+    },
+    {
+      "code": "5274",
+      "name": "信驊",
+      "market": "上櫃",
+      "price": 12825.0,
+      "change": 1165.0,
+      "change_pct": 9.99,
+      "turnover_yi": 51.1,
+      "volume_lots": 403
     },
     {
       "code": "3189",
@@ -556,6 +577,16 @@
       "volume_lots": 5169
     },
     {
+      "code": "6690",
+      "name": "安碁資訊",
+      "market": "上櫃",
+      "price": 347.0,
+      "change": 31.5,
+      "change_pct": 9.98,
+      "turnover_yi": 19.9,
+      "volume_lots": 6133
+    },
+    {
       "code": "1519",
       "name": "華城",
       "market": "上市",
@@ -566,14 +597,14 @@
       "volume_lots": 2857
     },
     {
-      "code": "2451",
-      "name": "創見",
-      "market": "上市",
+      "code": "4979",
+      "name": "華星光",
+      "market": "上櫃",
       "price": 264.5,
       "change": 24.0,
       "change_pct": 9.98,
-      "turnover_yi": 6.9,
-      "volume_lots": 2623
+      "turnover_yi": 13.6,
+      "volume_lots": 5180
     },
     {
       "code": "6614",
@@ -584,6 +615,16 @@
       "change_pct": 9.97,
       "turnover_yi": 26.1,
       "volume_lots": 33280
+    },
+    {
+      "code": "3105",
+      "name": "穩懋",
+      "market": "上櫃",
+      "price": 585.0,
+      "change": 53.0,
+      "change_pct": 9.96,
+      "turnover_yi": 128.7,
+      "volume_lots": 22367
     },
     {
       "code": "1303",
@@ -614,46 +655,6 @@
       "change_pct": 9.95,
       "turnover_yi": 20.0,
       "volume_lots": 6322
-    },
-    {
-      "code": "1802",
-      "name": "台玻",
-      "market": "上市",
-      "price": 58.6,
-      "change": 5.3,
-      "change_pct": 9.94,
-      "turnover_yi": 32.8,
-      "volume_lots": 56749
-    },
-    {
-      "code": "3406",
-      "name": "玉晶光",
-      "market": "上市",
-      "price": 686.0,
-      "change": 62.0,
-      "change_pct": 9.94,
-      "turnover_yi": 13.7,
-      "volume_lots": 2024
-    },
-    {
-      "code": "7610",
-      "name": "聯友金屬-創",
-      "market": "上市",
-      "price": 786.0,
-      "change": 71.0,
-      "change_pct": 9.93,
-      "turnover_yi": 8.7,
-      "volume_lots": 1118
-    },
-    {
-      "code": "6919",
-      "name": "康霈*",
-      "market": "上市",
-      "price": 82.0,
-      "change": 7.4,
-      "change_pct": 9.92,
-      "turnover_yi": 6.7,
-      "volume_lots": 8312
     }
   ]
 }
