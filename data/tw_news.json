@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/17 12:30:47",
+  "updated_at": "2026/12/17 12:45:33",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,14 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6696528",
+      "title": "盤中速報 - 集中市場加權指數上漲1474.39點至38340.91點，漲幅4%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696528",
+      "published_ts": 1797482055,
+      "published_str": "2026/12/17 12:34:15"
+    },
     {
       "id": "cnyes_6696513",
       "title": "告別蚊子館！公建達成率飆94.94% 國發會拚2030綠色經費達1600億",
@@ -2398,14 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6686588",
       "published_ts": 1796818744,
       "published_str": "2026/12/09 20:19:04"
-    },
-    {
-      "id": "cnyes_6686426",
-      "title": "聯準會決策牽動金價 貝萊德：若未如預期鷹派 黃金將迎關鍵轉折",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6686426",
-      "published_ts": 1796817066,
-      "published_str": "2026/12/09 19:51:06"
     }
   ]
 }
