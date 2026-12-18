@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/18 10:30:59",
+  "updated_at": "2026/12/18 10:45:53",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,22 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6697864",
+      "title": "緯創林憲銘：資金取得與AI發展速度有落差 NeoCloud未來1至2年進入整頓期",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697864",
+      "published_ts": 1797561632,
+      "published_str": "2026/12/18 10:40:32"
+    },
+    {
+      "id": "cnyes_6697850",
+      "title": "2026尾牙舉辦率創14年新高！員工最愛抽現金汽車 最怕老闆「這件事」",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697850",
+      "published_ts": 1797561103,
+      "published_str": "2026/12/18 10:31:43"
+    },
     {
       "id": "cnyes_6697813",
       "title": "王品全台大展店 在竹北開包棟複合店、多品牌進駐車站",
@@ -2390,22 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6689561",
       "published_ts": 1796911823,
       "published_str": "2026/12/10 22:10:23"
-    },
-    {
-      "id": "cnyes_6689515",
-      "title": "AI伺服器帶動營收近翻倍緯創、廣達獲利走勢卻大不同",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6689515",
-      "published_ts": 1796911252,
-      "published_str": "2026/12/10 22:00:52"
-    },
-    {
-      "id": "cnyes_6675578",
-      "title": "純網銀誰最賺？惠譽點名LINE Bank市佔最強 樂天銀、將來銀突圍關鍵曝光",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6675578",
-      "published_ts": 1796907831,
-      "published_str": "2026/12/10 21:03:51"
     }
   ]
 }
