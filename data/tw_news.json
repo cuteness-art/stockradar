@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/18 20:45:39",
+  "updated_at": "2026/12/18 21:15:45",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,14 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6698626",
+      "title": "科技股暴力反彈！台股連3紅衝上39409點 野村：股市迎F3時代",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698626",
+      "published_ts": 1797598548,
+      "published_str": "2026/12/18 20:55:48"
+    },
     {
       "id": "cnyes_6698625",
       "title": "蕭美琴：AI新十大建設仰賴電機工程界 期盼持續投入維持高度競爭力",
@@ -2398,14 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6693078",
       "published_ts": 1797246800,
       "published_str": "2026/12/14 19:13:20"
-    },
-    {
-      "id": "cnyes_6693068",
-      "title": "幫台廠擋下華為權利金追殺！智慧局SEP平台助中小企打國際盃 明年聚焦全景分析",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6693068",
-      "published_ts": 1797246783,
-      "published_str": "2026/12/14 19:13:03"
     }
   ]
 }
