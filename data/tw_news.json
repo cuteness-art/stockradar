@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/18 19:15:44",
+  "updated_at": "2026/12/18 19:45:52",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,22 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6698548",
+      "title": "核電重啟再推進！台電送交核二廠再運轉計畫 曝5大審查重點",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698548",
+      "published_ts": 1797594305,
+      "published_str": "2026/12/18 19:45:05"
+    },
+    {
+      "id": "cnyes_6698461",
+      "title": "華電網明年成長動能增強 PQC需求升溫導入多家金融機構",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698461",
+      "published_ts": 1797593946,
+      "published_str": "2026/12/18 19:39:06"
+    },
     {
       "id": "cnyes_6698473",
       "title": "台灣高鐵車隊將汰舊換新 與JR東海簽MOU 2033年起交車",
@@ -2390,22 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6693007",
       "published_ts": 1797243340,
       "published_str": "2026/12/14 18:15:40"
-    },
-    {
-      "id": "cnyes_6693008",
-      "title": "凱基金控表揚資深同仁 聖誕感恩月傳遞企業暖實力",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6693008",
-      "published_ts": 1797243314,
-      "published_str": "2026/12/14 18:15:14"
-    },
-    {
-      "id": "cnyes_6693005",
-      "title": "〈國際醫療展〉2027國際醫療暨健康照護展啟動徵展 首次規劃智慧復健及醫療穿戴新商機",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6693005",
-      "published_ts": 1797243312,
-      "published_str": "2026/12/14 18:15:12"
     }
   ]
 }
