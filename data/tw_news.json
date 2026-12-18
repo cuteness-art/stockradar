@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/18 11:45:50",
+  "updated_at": "2026/12/18 12:00:49",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,14 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6697916",
+      "title": "2026台北金融科技展  台新新光金攜子公司展現AI創新成果",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697916",
+      "published_ts": 1797565779,
+      "published_str": "2026/12/18 11:49:39"
+    },
     {
       "id": "cnyes_6697889",
       "title": "超秦IPO案敲定1/8掛牌交易 朝供應餐飲、家庭即食市場大力開發",
@@ -2398,14 +2406,6 @@
       "url": "https://www.trendforce.com.tw/presscenter/news/20261211-13351.html",
       "published_ts": 1796950800,
       "published_str": "2026/12/11 09:00:00"
-    },
-    {
-      "id": "cnyes_6684487",
-      "title": "〈台股盤前要聞〉台積電11月營收5619億元寫同期高、技嘉回應AI伺服器轉運風波：合法合規、違規依法追究",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6684487",
-      "published_ts": 1796937003,
-      "published_str": "2026/12/11 05:10:03"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026/12/18 11:46:07",
+  "updated_at": "2026/12/18 12:01:07",
   "retention_days": 90,
   "fetch_status": {
-    "富聯網": 101
+    "富聯網": 102
   },
   "failed_sources": [],
   "industry_stats": {
@@ -23,12 +23,12 @@
         "latest": "12/16"
       },
       {
-        "name": "記憶體",
-        "count": 5,
+        "name": "機器人 / 自動化",
+        "count": 6,
         "latest": "12/18"
       },
       {
-        "name": "機器人 / 自動化",
+        "name": "記憶體",
         "count": 5,
         "latest": "12/18"
       },
@@ -53,7 +53,7 @@
         "latest": "12/16"
       },
       {
-        "name": "先進封裝 / CoWoS",
+        "name": "邊緣 AI (Edge AI)",
         "count": 1,
         "latest": "12/18"
       }
@@ -81,7 +81,7 @@
       },
       {
         "name": "機器人 / 自動化",
-        "count": 10,
+        "count": 11,
         "latest": "12/18"
       },
       {
@@ -105,9 +105,9 @@
         "latest": "12/16"
       },
       {
-        "name": "液冷散熱",
+        "name": "邊緣 AI (Edge AI)",
         "count": 3,
-        "latest": "12/16"
+        "latest": "12/18"
       }
     ],
     "3m": [
@@ -133,7 +133,7 @@
       },
       {
         "name": "機器人 / 自動化",
-        "count": 11,
+        "count": 12,
         "latest": "12/18"
       },
       {
@@ -157,9 +157,9 @@
         "latest": "12/16"
       },
       {
-        "name": "重電 / 綠能",
+        "name": "邊緣 AI (Edge AI)",
         "count": 3,
-        "latest": "12/16"
+        "latest": "12/18"
       }
     ]
   },
@@ -246,6 +246,40 @@
     }
   ],
   "items": [
+    {
+      "id": "ml_6395575001",
+      "title": "《熱門族群》Edge AI點火！研華漲停創天價 帶旺工業電腦",
+      "source": "富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6395575001&PU=1002",
+      "published_ts": 1797565260,
+      "published_str": "2026/12/18 11:41:00",
+      "date_tag": "2026/12/18",
+      "industries": [
+        "機器人 / 自動化",
+        "邊緣 AI (Edge AI)"
+      ],
+      "lead_codes": [
+        "2395",
+        "6414",
+        "8050",
+        "6206",
+        "8114",
+        "3088",
+        "3479",
+        "3022"
+      ],
+      "lead_stocks": [
+        "研華 (2395)",
+        "樺漢 (6414)",
+        "廣積 (8050)",
+        "飛捷 (6206)",
+        "振樺電 (8114)",
+        "艾訊 (3088)",
+        "安勤 (3479)",
+        "威強電 (3022)"
+      ],
+      "is_valid_theme": true
+    },
     {
       "id": "ml_6395445001",
       "title": "《熱門族群》美光財報亮眼盤後卻重挫 台系記憶體股被施累",
