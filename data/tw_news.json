@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/18 20:15:31",
+  "updated_at": "2026/12/18 20:45:39",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,22 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6698625",
+      "title": "蕭美琴：AI新十大建設仰賴電機工程界 期盼持續投入維持高度競爭力",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698625",
+      "published_ts": 1797597430,
+      "published_str": "2026/12/18 20:37:10"
+    },
+    {
+      "id": "cnyes_6698587",
+      "title": "台塑化加碼再增持台橡持股達6.8萬張 深化上下游產業整合",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698587",
+      "published_ts": 1797596286,
+      "published_str": "2026/12/18 20:18:06"
+    },
     {
       "id": "cnyes_6698555",
       "title": "振樺電明年上半年訂單能見度佳 大型專案及新品相繼發酵",
@@ -2390,22 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6693068",
       "published_ts": 1797246783,
       "published_str": "2026/12/14 19:13:03"
-    },
-    {
-      "id": "cnyes_6693063",
-      "title": "〈滙豐經濟展望〉看好2027是固收回歸年 AI投資同步轉向中下游應用變現",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6693063",
-      "published_ts": 1797246722,
-      "published_str": "2026/12/14 19:12:02"
-    },
-    {
-      "id": "cnyes_6693067",
-      "title": "外資終止連6賣轉買249億元 敲進台塑化、友達 調節金融及PCB族群",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6693067",
-      "published_ts": 1797246127,
-      "published_str": "2026/12/14 19:02:07"
     }
   ]
 }
