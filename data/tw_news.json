@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/18 15:15:54",
+  "updated_at": "2026/12/18 15:45:38",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,14 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6698122",
+      "title": "PCB上游銅箔廠金居明年首季啟動百億元大馬建廠計畫",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698122",
+      "published_ts": 1797579565,
+      "published_str": "2026/12/18 15:39:25"
+    },
     {
       "id": "cnyes_6698057",
       "title": "匯率避險策略 老手如何應對台幣升貶值風險",
@@ -33,7 +41,7 @@
     },
     {
       "id": "cnyes_6698036",
-      "title": "〈台北金融科技展〉戴上AI眼鏡秒懂房產鑑價！臺企銀未來列車4月台秀AI與數位金融應用",
+      "title": "〈台北金融科技展〉戴上AI眼鏡秒懂房產鑑價！臺企銀「未來列車」秀AI與數位金融應用",
       "source": "鉅亨網",
       "url": "https://news.cnyes.com/news/id/6698036",
       "published_ts": 1797574729,
@@ -2398,14 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6690841",
       "published_ts": 1796980363,
       "published_str": "2026/12/11 17:12:43"
-    },
-    {
-      "id": "cnyes_6690830",
-      "title": "2026年誰打敗0050？台股ETF績效前10強出爐，連高息與ESG市值型也入榜",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6690830",
-      "published_ts": 1796979751,
-      "published_str": "2026/12/11 17:02:31"
     }
   ]
 }
