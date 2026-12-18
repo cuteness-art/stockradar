@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/18 17:45:40",
+  "updated_at": "2026/12/18 18:15:39",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -8,8 +8,48 @@
   "failed_sources": [],
   "items": [
     {
+      "id": "cnyes_6698335",
+      "title": "外資翻多買超207億 敲進中信金14.5萬張 台指期空單卻增至10.4萬口",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698335",
+      "published_ts": 1797588009,
+      "published_str": "2026/12/18 18:00:09"
+    },
+    {
+      "id": "cnyes_6698338",
+      "title": "大大寬頻以每股成交價53.17元掛牌小漲收紅 啟動雙引擎攻AI商機",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698338",
+      "published_ts": 1797587804,
+      "published_str": "2026/12/18 17:56:44"
+    },
+    {
+      "id": "cnyes_6698337",
+      "title": "攸泰科技明年展望樂觀拚轉盈 北美子公司開案量倍增",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698337",
+      "published_ts": 1797587790,
+      "published_str": "2026/12/18 17:56:30"
+    },
+    {
+      "id": "cnyes_6698332",
+      "title": "別讓AI Everywhere變Problem Everywhere！電支公會劉美玲倡金融業建構「供應鏈資安聯防」",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698332",
+      "published_ts": 1797587445,
+      "published_str": "2026/12/18 17:50:45"
+    },
+    {
+      "id": "cnyes_6698328",
+      "title": "中磊北美急單湧現看旺Q4營運 Cable與5G FWA成長雙破 100%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698328",
+      "published_ts": 1797587222,
+      "published_str": "2026/12/18 17:47:02"
+    },
+    {
       "id": "cnyes_6698327",
-      "title": "〈台北金融科技展〉黃金「上鍊」了！臺銀領軍打造黃金RWA實現跨行同步交付 獲共創典範獎",
+      "title": "〈台北金融科技展〉黃金「上鍊」了！臺銀領軍黃金RWA實現跨行同步交付 獲共創典範獎",
       "source": "鉅亨網",
       "url": "https://news.cnyes.com/news/id/6698327",
       "published_ts": 1797587029,
@@ -2366,46 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6692899",
       "published_ts": 1797239856,
       "published_str": "2026/12/14 17:17:36"
-    },
-    {
-      "id": "cnyes_6692900",
-      "title": "承啟回歸本業看2027年顯卡量縮價揚 新設AI部門瞄準地端AI",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6692900",
-      "published_ts": 1797239735,
-      "published_str": "2026/12/14 17:15:35"
-    },
-    {
-      "id": "cnyes_6692876",
-      "title": "友勁推100G與400G企業級交換機 攜手台鋼集團與友訊布局高速光通訊機櫃",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6692876",
-      "published_ts": 1797239074,
-      "published_str": "2026/12/14 17:04:34"
-    },
-    {
-      "id": "cnyes_6692869",
-      "title": "國泰金前11月賺1184億元 對保留盈餘影響數2582億元續創歷史新高",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6692869",
-      "published_ts": 1797238592,
-      "published_str": "2026/12/14 16:56:32"
-    },
-    {
-      "id": "cnyes_6692854",
-      "title": "友達出售華亞廠剩餘土地予元太 處分利益估17.53億元",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6692854",
-      "published_ts": 1797237439,
-      "published_str": "2026/12/14 16:37:19"
-    },
-    {
-      "id": "cnyes_6692858",
-      "title": "台灣主動ETF淨流入占近4成贏全球！聯博「美國隊長」直接操盤雙主動ETF",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6692858",
-      "published_ts": 1797237042,
-      "published_str": "2026/12/14 16:30:42"
     }
   ]
 }
