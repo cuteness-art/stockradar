@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/18 09:15:54",
+  "updated_at": "2026/12/18 09:30:38",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,22 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6697718",
+      "title": "新光三越拚擴張會員生態圈 加入新光影城",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697718",
+      "published_ts": 1797556901,
+      "published_str": "2026/12/18 09:21:41"
+    },
+    {
+      "id": "cnyes_6697721",
+      "title": "〈台北金融科技展〉直擊AI即時換臉！華南金攜4大子公司大秀Deepfake防偽與智慧理財",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697721",
+      "published_ts": 1797556602,
+      "published_str": "2026/12/18 09:16:42"
+    },
     {
       "id": "cnyes_6697701",
       "title": "森森燒肉登錄興櫃交易 參考價50元 早盤漲10%開出",
@@ -2390,22 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6689410",
       "published_ts": 1796906660,
       "published_str": "2026/12/10 20:44:20"
-    },
-    {
-      "id": "cnyes_6689397",
-      "title": "Fed升息1碼不夠將加碼！台股恐再探底？野村曝3大築底訊號 點名AI「新主角」",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6689397",
-      "published_ts": 1796906177,
-      "published_str": "2026/12/10 20:36:17"
-    },
-    {
-      "id": "cnyes_6689314",
-      "title": "中信金傳併安泰銀 駱怡君：驚訝、祝福 王道銀不怕競爭也不急著賣",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6689314",
-      "published_ts": 1796905260,
-      "published_str": "2026/12/10 20:21:00"
     }
   ]
 }
