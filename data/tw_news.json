@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/18 19:45:52",
+  "updated_at": "2026/12/18 20:15:31",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,22 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6698555",
+      "title": "振樺電明年上半年訂單能見度佳 大型專案及新品相繼發酵",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698555",
+      "published_ts": 1797596038,
+      "published_str": "2026/12/18 20:13:58"
+    },
+    {
+      "id": "cnyes_6698553",
+      "title": "華星光自結公告11月獲利年增19.6% 訂單能見度已看到2028年底",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698553",
+      "published_ts": 1797594647,
+      "published_str": "2026/12/18 19:50:47"
+    },
     {
       "id": "cnyes_6698548",
       "title": "核電重啟再推進！台電送交核二廠再運轉計畫 曝5大審查重點",
@@ -2390,22 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6693067",
       "published_ts": 1797246127,
       "published_str": "2026/12/14 19:02:07"
-    },
-    {
-      "id": "cnyes_6693061",
-      "title": "〈滙豐經濟展望〉通膨黏性與K型失衡並存 估美明年3月最後一升、日銀再升2碼",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6693061",
-      "published_ts": 1797244891,
-      "published_str": "2026/12/14 18:41:31"
-    },
-    {
-      "id": "cnyes_6693007",
-      "title": "台股變盤警報響起！PQC資金大轉向，下一檔鑽石股即將浮現？",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6693007",
-      "published_ts": 1797243340,
-      "published_str": "2026/12/14 18:15:40"
     }
   ]
 }
