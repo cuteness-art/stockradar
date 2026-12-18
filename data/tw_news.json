@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/18 23:15:41",
+  "updated_at": "2026/12/18 23:45:45",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,14 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6698781",
+      "title": "產險業唯一「A+」！新安東京海上財務績效穩健 信用評等雙升",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698781",
+      "published_ts": 1797607238,
+      "published_str": "2026/12/18 23:20:38"
+    },
     {
       "id": "cnyes_6698236",
       "title": "AI Agent、刷臉防詐、RWA齊發 台北金融科技展八大民營金控秀亮點",
@@ -2398,14 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6693128",
       "published_ts": 1797247376,
       "published_str": "2026/12/14 19:22:56"
-    },
-    {
-      "id": "cnyes_6693049",
-      "title": "中信銀行獲頒「2026國家人才發展獎」 推動「AI驅動職系重構」",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6693049",
-      "published_ts": 1797247082,
-      "published_str": "2026/12/14 19:18:02"
     }
   ]
 }
