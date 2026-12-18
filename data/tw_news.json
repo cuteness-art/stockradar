@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/18 17:15:38",
+  "updated_at": "2026/12/18 17:45:40",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,102 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6698327",
+      "title": "〈台北金融科技展〉黃金「上鍊」了！臺銀領軍打造黃金RWA實現跨行同步交付 獲共創典範獎",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698327",
+      "published_ts": 1797587029,
+      "published_str": "2026/12/18 17:43:49"
+    },
+    {
+      "id": "cnyes_6698330",
+      "title": "馬斯克點名機器人投入清潔計畫 和椿、達明聯袂鎖停板",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698330",
+      "published_ts": 1797586943,
+      "published_str": "2026/12/18 17:42:23"
+    },
+    {
+      "id": "cnyes_6698329",
+      "title": "敬鵬20年來首度進行市場籌資逾28億元 將挹注泰國新廠營運",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698329",
+      "published_ts": 1797586888,
+      "published_str": "2026/12/18 17:41:28"
+    },
+    {
+      "id": "cnyes_6698316",
+      "title": "升息邊際效應有限，台幣貶值是果、外資賣股才是因",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698316",
+      "published_ts": 1797586525,
+      "published_str": "2026/12/18 17:35:25"
+    },
+    {
+      "id": "cnyes_6698317",
+      "title": "〈台北金融科技展〉漏洞修補期從1年壓縮至1天 金融業「以AI對抗AI」全面升級防禦",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698317",
+      "published_ts": 1797586382,
+      "published_str": "2026/12/18 17:33:02"
+    },
+    {
+      "id": "cnyes_6698313",
+      "title": "台股V轉後還有大行情？王牌主流換誰做?",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698313",
+      "published_ts": 1797585843,
+      "published_str": "2026/12/18 17:24:03"
+    },
+    {
+      "id": "cnyes_6698315",
+      "title": "集邦：AI助攻2026中國AR眼鏡出貨破百萬台，四大品牌瓜分68%市場",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698315",
+      "published_ts": 1797585757,
+      "published_str": "2026/12/18 17:22:37"
+    },
+    {
+      "id": "cnyes_6698261",
+      "title": "【盤後贏指標】衝上3萬9又被打下來！外資大買207億，贏指標突破2日，月線保衛戰還沒結束！",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698261",
+      "published_ts": 1797585690,
+      "published_str": "2026/12/18 17:21:30"
+    },
+    {
+      "id": "cnyes_6698260",
+      "title": "華碩胡書賓重申遵守BIS合法合規 領軍逾300家台廠搶攻實體AI機器人商機",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698260",
+      "published_ts": 1797585437,
+      "published_str": "2026/12/18 17:17:17"
+    },
+    {
+      "id": "cnyes_6698258",
+      "title": "開高走低不是壞事？40000點修復路靠兩大底氣，資金正悄悄轉向這兩條路",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698258",
+      "published_ts": 1797585437,
+      "published_str": "2026/12/18 17:17:17"
+    },
+    {
+      "id": "cnyes_6698256",
+      "title": "凌華、虹堡漲停⊕！雙族群點火、鎖定被錯殺的成長飆股",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698256",
+      "published_ts": 1797585424,
+      "published_str": "2026/12/18 17:17:04"
+    },
+    {
+      "id": "cnyes_6698257",
+      "title": "〈航運指數〉SCFI連4漲 美國線運價農曆年前的報價續漲",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698257",
+      "published_ts": 1797585311,
+      "published_str": "2026/12/18 17:15:11"
+    },
     {
       "id": "cnyes_6698241",
       "title": "台股千點大怒神，洗盤還是變盤？",
@@ -17,7 +113,7 @@
     },
     {
       "id": "cnyes_6698158",
-      "title": "〈台北金融科技展〉「金色大腦」搏眼球！一銀「第一智在生活」沉浸式體驗有溫度的金融",
+      "title": "〈台北金融科技展〉「金色大腦」搏眼球！一銀「第一智在生活」沉浸體驗有溫度的金融",
       "source": "鉅亨網",
       "url": "https://news.cnyes.com/news/id/6698158",
       "published_ts": 1797584358,
@@ -2310,102 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6692858",
       "published_ts": 1797237042,
       "published_str": "2026/12/14 16:30:42"
-    },
-    {
-      "id": "cnyes_6692856",
-      "title": "股災照妖鏡 ETF誰最抗跌?",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6692856",
-      "published_ts": 1797236625,
-      "published_str": "2026/12/14 16:23:45"
-    },
-    {
-      "id": "cnyes_6692819",
-      "title": "國際利多齊發卻見量縮開高走低？看懂台股背後觀望賣壓，把握資金轉向的「雙主軸策略」",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6692819",
-      "published_ts": 1797236001,
-      "published_str": "2026/12/14 16:13:21"
-    },
-    {
-      "id": "cnyes_6692760",
-      "title": "〈房產〉全台1-11月個人房地合一稅475.3億元持平 新北以127.6億元居冠",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6692760",
-      "published_ts": 1797232103,
-      "published_str": "2026/12/14 15:08:23"
-    },
-    {
-      "id": "cnyes_6690982",
-      "title": "智慧創新算力中心預計2029年啟用 國科會：為台灣下階段AI發展奠定基礎",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6690982",
-      "published_ts": 1796992421,
-      "published_str": "2026/12/11 20:33:41"
-    },
-    {
-      "id": "cnyes_6691089",
-      "title": "〈鑫科法說〉FOPLP載板明年放量、產能倍增 新合金材料切入國際大廠",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6691089",
-      "published_ts": 1796991799,
-      "published_str": "2026/12/11 20:23:19"
-    },
-    {
-      "id": "cnyes_6691043",
-      "title": "公股龍頭報喜！兆豐金前11月大賺355億EPS 2.4元改寫同期新高 非銀行獲利暴增逾4成",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6691043",
-      "published_ts": 1796991183,
-      "published_str": "2026/12/11 20:13:03"
-    },
-    {
-      "id": "cnyes_6690983",
-      "title": "碳交所ETS試行平台啟動 2027將規劃台積電等19家企業試行拍賣",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6690983",
-      "published_ts": 1796990197,
-      "published_str": "2026/12/11 19:56:37"
-    },
-    {
-      "id": "cnyes_6690985",
-      "title": "〈麗臺法說〉前11月營收、獲利雙破歷年新高 明年衝刺自有AI方案與海外SI布局",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6690985",
-      "published_ts": 1796988749,
-      "published_str": "2026/12/11 19:32:29"
-    },
-    {
-      "id": "cnyes_6690960",
-      "title": "〈麗臺法說〉美BIS新令卡關出口 麗臺：聚焦企業端受影響極小、遭市場錯殺",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6690960",
-      "published_ts": 1796988666,
-      "published_str": "2026/12/11 19:31:06"
-    },
-    {
-      "id": "cnyes_6690995",
-      "title": "智慧算力中心動土 賴清德：10年內帶動千億美元公司投資、建置2GW算力設備",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6690995",
-      "published_ts": 1796986785,
-      "published_str": "2026/12/11 18:59:45"
-    },
-    {
-      "id": "cnyes_6684551",
-      "title": "晟德旗下寶濟藥業新藥授權復星醫藥 總授權金額達新台幣55億元",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6684551",
-      "published_ts": 1796986728,
-      "published_str": "2026/12/11 18:58:48"
-    },
-    {
-      "id": "cnyes_6691014",
-      "title": "永捷前11月營收20.89億元、年增57.35％  單月、前11月營收雙雙創新高",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6691014",
-      "published_ts": 1796986530,
-      "published_str": "2026/12/11 18:55:30"
     }
   ]
 }
