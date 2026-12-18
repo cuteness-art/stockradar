@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/18 11:00:58",
+  "updated_at": "2026/12/18 11:15:31",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,14 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6697877",
+      "title": "微星智慧能源布局報捷 Hyper 80 Dual快充樁奪第35屆台灣精品銀質獎",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697877",
+      "published_ts": 1797562800,
+      "published_str": "2026/12/18 11:00:00"
+    },
     {
       "id": "cnyes_6697864",
       "title": "緯創林憲銘：資金取得與AI發展速度有落差 NeoCloud未來1至2年進入整頓期",
@@ -2398,14 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6689573",
       "published_ts": 1796918069,
       "published_str": "2026/12/10 23:54:29"
-    },
-    {
-      "id": "cnyes_6689561",
-      "title": "鉅亨速報 - Factset 最新調查：玉山金(2884-TW)目標價調降至45.5元，幅度約3.19%",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6689561",
-      "published_ts": 1796911823,
-      "published_str": "2026/12/10 22:10:23"
     }
   ]
 }
