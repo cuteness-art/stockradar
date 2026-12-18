@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/18 10:15:58",
+  "updated_at": "2026/12/18 10:31:15",
   "retention_days": 90,
   "fetch_status": {
     "富聯網": 101
@@ -19,7 +19,7 @@
       },
       {
         "name": "PCB / 載板",
-        "count": 8,
+        "count": 7,
         "latest": "12/16"
       },
       {
