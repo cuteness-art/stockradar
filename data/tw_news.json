@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/18 09:00:58",
+  "updated_at": "2026/12/18 09:15:54",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,30 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6697701",
+      "title": "森森燒肉登錄興櫃交易 參考價50元 早盤漲10%開出",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697701",
+      "published_ts": 1797556036,
+      "published_str": "2026/12/18 09:07:16"
+    },
+    {
+      "id": "cnyes_6697696",
+      "title": "盤中速報 - 櫃買市場加權指數上漲7.74點至311.36點，漲幅2.55%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697696",
+      "published_ts": 1797555650,
+      "published_str": "2026/12/18 09:00:50"
+    },
+    {
+      "id": "cnyes_6697688",
+      "title": "盤中速報 - 集中市場加權指數上漲1010.55點至39277.78點，漲幅2.64%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697688",
+      "published_ts": 1797555625,
+      "published_str": "2026/12/18 09:00:25"
+    },
     {
       "id": "cnyes_6696703",
       "title": "【股市焦點】AI供應鏈獲利大洗牌！新光證券：南亞科、鴻海、廣達明年獲利關鍵看這件事",
@@ -2382,30 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6689314",
       "published_ts": 1796905260,
       "published_str": "2026/12/10 20:21:00"
-    },
-    {
-      "id": "cnyes_6689371",
-      "title": "北基11月受去年基期較高影響年月雙減 前11月營收118億創同期新高",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6689371",
-      "published_ts": 1796904628,
-      "published_str": "2026/12/10 20:10:28"
-    },
-    {
-      "id": "cnyes_6689313",
-      "title": "華南金前11月獲利首破300億年增23%創3大新高！EPS 2.14元",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6689313",
-      "published_ts": 1796903838,
-      "published_str": "2026/12/10 19:57:18"
-    },
-    {
-      "id": "cnyes_6689286",
-      "title": "系統電11月營收暴衝年增9成 首破5億元創新高",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6689286",
-      "published_ts": 1796903591,
-      "published_str": "2026/12/10 19:53:11"
     }
   ]
 }
