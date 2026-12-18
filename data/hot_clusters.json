@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/18 15:45:59",
+  "updated_at": "2026/12/18 16:16:01",
   "retention_days": 90,
   "fetch_status": {
     "富聯網": 104
@@ -23,17 +23,17 @@
         "latest": "12/16"
       },
       {
+        "name": "記憶體",
+        "count": 6,
+        "latest": "12/18"
+      },
+      {
         "name": "機器人 / 自動化",
         "count": 6,
         "latest": "12/18"
       },
       {
         "name": "千金股 / 高價股",
-        "count": 5,
-        "latest": "12/18"
-      },
-      {
-        "name": "記憶體",
         "count": 5,
         "latest": "12/18"
       },
@@ -61,17 +61,17 @@
     "1m": [
       {
         "name": "低軌衛星 / 軍工",
-        "count": 20,
-        "latest": "12/18"
-      },
-      {
-        "name": "PCB / 載板",
         "count": 19,
-        "latest": "12/16"
+        "latest": "12/18"
       },
       {
         "name": "資安 / 軟體",
         "count": 18,
+        "latest": "12/16"
+      },
+      {
+        "name": "PCB / 載板",
+        "count": 17,
         "latest": "12/16"
       },
       {
@@ -86,7 +86,7 @@
       },
       {
         "name": "記憶體",
-        "count": 7,
+        "count": 8,
         "latest": "12/18"
       },
       {
@@ -138,7 +138,7 @@
       },
       {
         "name": "記憶體",
-        "count": 10,
+        "count": 11,
         "latest": "12/18"
       },
       {
@@ -246,6 +246,27 @@
     }
   ],
   "items": [
+    {
+      "id": "ml_6395885001",
+      "title": "《熱門族群》手機市況不佳！光學雙王大立光、玉晶光雙雙慘崩",
+      "source": "富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6395885001&PU=1002",
+      "published_ts": 1797581220,
+      "published_str": "2026/12/18 16:07:00",
+      "date_tag": "2026/12/18",
+      "industries": [
+        "記憶體"
+      ],
+      "lead_codes": [
+        "3008",
+        "3406"
+      ],
+      "lead_stocks": [
+        "大立光 (3008)",
+        "玉晶光 (3406)"
+      ],
+      "is_valid_theme": true
+    },
     {
       "id": "ml_6395706001",
       "title": "《熱門族群》五大高價股衝高變臉 信驊收跌3%最傷、世芯-KY獨撐紅盤",

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/18 15:45:38",
+  "updated_at": "2026/12/18 16:15:41",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,22 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6698121",
+      "title": "鴻海攜手樂天醫藥開發AI治療規劃軟體 推進頭頸癌光免疫療法精準化",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698121",
+      "published_ts": 1797581691,
+      "published_str": "2026/12/18 16:14:51"
+    },
+    {
+      "id": "cnyes_6698138",
+      "title": "永豐金控參與2026年台北金融科技展 打造「24/7 WITH YOU」沉浸式金融體驗",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698138",
+      "published_ts": 1797581445,
+      "published_str": "2026/12/18 16:10:45"
+    },
     {
       "id": "cnyes_6698122",
       "title": "PCB上游銅箔廠金居明年首季啟動百億元大馬建廠計畫",
@@ -2390,22 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6690846",
       "published_ts": 1796980725,
       "published_str": "2026/12/11 17:18:45"
-    },
-    {
-      "id": "cnyes_6673179",
-      "title": "〈台幣〉股匯雙殺！外資提款逾501億落跑 央行阻貶力守33.1元防線收33.096元",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6673179",
-      "published_ts": 1796980446,
-      "published_str": "2026/12/11 17:14:06"
-    },
-    {
-      "id": "cnyes_6690841",
-      "title": "三大法人聯手賣超台股707.9億元 但外資回補期貨空單3386口",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6690841",
-      "published_ts": 1796980363,
-      "published_str": "2026/12/11 17:12:43"
     }
   ]
 }
