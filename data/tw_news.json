@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/18 12:00:49",
+  "updated_at": "2026/12/18 12:15:36",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,14 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6697935",
+      "title": "盤中速報 - 櫃買市場加權指數下跌-6.06點至297.56點，跌幅2%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697935",
+      "published_ts": 1797566527,
+      "published_str": "2026/12/18 12:02:07"
+    },
     {
       "id": "cnyes_6697916",
       "title": "2026台北金融科技展  台新新光金攜子公司展現AI創新成果",
@@ -2398,14 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6673180",
       "published_ts": 1796971188,
       "published_str": "2026/12/11 14:39:48"
-    },
-    {
-      "id": "tf_a0fb28fc804b0f43",
-      "title": "TrendForce: 美國將加速轉向後量子密碼，催化全球網通、記憶體升級",
-      "source": "TrendForce",
-      "url": "https://www.trendforce.com.tw/presscenter/news/20261211-13351.html",
-      "published_ts": 1796950800,
-      "published_str": "2026/12/11 09:00:00"
     }
   ]
 }
