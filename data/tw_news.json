@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/18 13:30:55",
+  "updated_at": "2026/12/18 13:45:36",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,14 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6698009",
+      "title": "〈台股盤後〉漲逾千點後收斂 終場僅漲170點失守3萬9 營建、工業電腦族群走強",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698009",
+      "published_ts": 1797572597,
+      "published_str": "2026/12/18 13:43:17"
+    },
     {
       "id": "cnyes_6697992",
       "title": "00919填息達陣！162萬人息利雙收 連15季年化配息率逾10%",
@@ -2398,14 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6690764",
       "published_ts": 1796976639,
       "published_str": "2026/12/11 16:10:39"
-    },
-    {
-      "id": "cnyes_6690763",
-      "title": "欣興護盤急  執行買回庫藏3天來已砸6.56億元買回1050張執行率35%",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6690763",
-      "published_ts": 1796976616,
-      "published_str": "2026/12/11 16:10:16"
     }
   ]
 }
