@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/18 18:45:41",
+  "updated_at": "2026/12/18 19:15:44",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,30 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6698473",
+      "title": "台灣高鐵車隊將汰舊換新 與JR東海簽MOU 2033年起交車",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698473",
+      "published_ts": 1797592173,
+      "published_str": "2026/12/18 19:09:33"
+    },
+    {
+      "id": "cnyes_6698459",
+      "title": "立院通過普發1萬元預算 賴清德：國人可在年前領紅包、行政團隊將做好準備",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698459",
+      "published_ts": 1797591095,
+      "published_str": "2026/12/18 18:51:35"
+    },
+    {
+      "id": "cnyes_6698453",
+      "title": "雷科明年半導體設備出貨續強 營收估增3成",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698453",
+      "published_ts": 1797590964,
+      "published_str": "2026/12/18 18:49:24"
+    },
     {
       "id": "cnyes_6698452",
       "title": "管理戶數增逾3成！租服全聯會：73%續約租金持平 欠租成最大痛點",
@@ -17,7 +41,7 @@
     },
     {
       "id": "cnyes_6698451",
-      "title": "公股銀行開第一槍！土銀調升存款牌告利率 臺銀等國銀下周跟進",
+      "title": "公股銀行開第一槍！土銀調升存款牌告利率半碼 臺銀等國銀下周跟進",
       "source": "鉅亨網",
       "url": "https://news.cnyes.com/news/id/6698451",
       "published_ts": 1797590168,
@@ -2382,30 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6693005",
       "published_ts": 1797243312,
       "published_str": "2026/12/14 18:15:12"
-    },
-    {
-      "id": "cnyes_6692970",
-      "title": "研調：前三季全球電信營運商CPE出貨量年增3.4% 中磊出貨量年增16%",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6692970",
-      "published_ts": 1797242431,
-      "published_str": "2026/12/14 18:00:31"
-    },
-    {
-      "id": "cnyes_6692968",
-      "title": "超秦朝供應餐飲、家庭即食市場大力開發 下月IPO上市",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6692968",
-      "published_ts": 1797242383,
-      "published_str": "2026/12/14 17:59:43"
-    },
-    {
-      "id": "cnyes_6692947",
-      "title": "亞泥加入綠色成長聯盟參與ETS試行 迎接碳交易新制",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6692947",
-      "published_ts": 1797241622,
-      "published_str": "2026/12/14 17:47:02"
     }
   ]
 }
