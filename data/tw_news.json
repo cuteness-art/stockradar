@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/18 18:15:39",
+  "updated_at": "2026/12/18 18:45:41",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,38 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6698452",
+      "title": "管理戶數增逾3成！租服全聯會：73%續約租金持平 欠租成最大痛點",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698452",
+      "published_ts": 1797590465,
+      "published_str": "2026/12/18 18:41:05"
+    },
+    {
+      "id": "cnyes_6698451",
+      "title": "公股銀行開第一槍！土銀調升存款牌告利率 臺銀等國銀下周跟進",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698451",
+      "published_ts": 1797590168,
+      "published_str": "2026/12/18 18:36:08"
+    },
+    {
+      "id": "cnyes_6698437",
+      "title": "在台投資增加 尖點獲納入經濟部擴大投資台灣方案企業",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698437",
+      "published_ts": 1797589619,
+      "published_str": "2026/12/18 18:26:59"
+    },
+    {
+      "id": "cnyes_6698377",
+      "title": "緯創再擴大投資 斥資逾223億元同步擴充AI與網通產品產能",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698377",
+      "published_ts": 1797588965,
+      "published_str": "2026/12/18 18:16:05"
+    },
     {
       "id": "cnyes_6698335",
       "title": "外資翻多買超207億 敲進中信金14.5萬張 台指期空單卻增至10.4萬口",
@@ -2374,38 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6692947",
       "published_ts": 1797241622,
       "published_str": "2026/12/14 17:47:02"
-    },
-    {
-      "id": "cnyes_6692962",
-      "title": "〈台幣〉觀望超級央行周各國最新決策 收升5.6分至33.04元",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6692962",
-      "published_ts": 1797241576,
-      "published_str": "2026/12/14 17:46:16"
-    },
-    {
-      "id": "cnyes_6692963",
-      "title": "研調：全球智慧型手機SoC出貨量預估年減20% 旗艦晶片價格持續上升",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6692963",
-      "published_ts": 1797241348,
-      "published_str": "2026/12/14 17:42:28"
-    },
-    {
-      "id": "cnyes_6692948",
-      "title": "AI長線需求從未消失、就待市場信心恢復、台積電、同亨、立端⊕",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6692948",
-      "published_ts": 1797241290,
-      "published_str": "2026/12/14 17:41:30"
-    },
-    {
-      "id": "cnyes_6692899",
-      "title": "燿華完成發行CB募集10.05億元 按下來還有華通、金像電籌資案",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6692899",
-      "published_ts": 1797239856,
-      "published_str": "2026/12/14 17:17:36"
     }
   ]
 }
