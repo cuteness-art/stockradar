@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/18 13:45:56",
+  "updated_at": "2026/12/18 14:15:52",
   "retention_days": 90,
   "fetch_status": {
     "富聯網": 103
@@ -28,14 +28,14 @@
         "latest": "12/18"
       },
       {
-        "name": "記憶體",
+        "name": "千金股 / 高價股",
         "count": 5,
         "latest": "12/18"
       },
       {
-        "name": "千金股 / 高價股",
+        "name": "記憶體",
         "count": 5,
-        "latest": "12/17"
+        "latest": "12/18"
       },
       {
         "name": "矽光子 / CPO",
@@ -43,14 +43,14 @@
         "latest": "12/18"
       },
       {
+        "name": "AI ASIC (客製化晶片)",
+        "count": 3,
+        "latest": "12/18"
+      },
+      {
         "name": "被動元件",
         "count": 2,
         "latest": "12/17"
-      },
-      {
-        "name": "AI ASIC (客製化晶片)",
-        "count": 2,
-        "latest": "12/16"
       },
       {
         "name": "邊緣 AI (Edge AI)",
@@ -76,8 +76,8 @@
       },
       {
         "name": "千金股 / 高價股",
-        "count": 12,
-        "latest": "12/17"
+        "count": 13,
+        "latest": "12/18"
       },
       {
         "name": "機器人 / 自動化",
@@ -95,14 +95,14 @@
         "latest": "12/18"
       },
       {
+        "name": "AI ASIC (客製化晶片)",
+        "count": 6,
+        "latest": "12/18"
+      },
+      {
         "name": "被動元件",
         "count": 6,
         "latest": "12/17"
-      },
-      {
-        "name": "AI ASIC (客製化晶片)",
-        "count": 5,
-        "latest": "12/16"
       },
       {
         "name": "邊緣 AI (Edge AI)",
@@ -128,8 +128,8 @@
       },
       {
         "name": "千金股 / 高價股",
-        "count": 17,
-        "latest": "12/17"
+        "count": 18,
+        "latest": "12/18"
       },
       {
         "name": "機器人 / 自動化",
@@ -147,14 +147,14 @@
         "latest": "12/18"
       },
       {
+        "name": "AI ASIC (客製化晶片)",
+        "count": 7,
+        "latest": "12/18"
+      },
+      {
         "name": "被動元件",
         "count": 6,
         "latest": "12/17"
-      },
-      {
-        "name": "AI ASIC (客製化晶片)",
-        "count": 6,
-        "latest": "12/16"
       },
       {
         "name": "邊緣 AI (Edge AI)",
@@ -191,6 +191,14 @@
     {
       "name": "台積電 (2330)",
       "count": 4
+    },
+    {
+      "name": "信驊 (5274)",
+      "count": 3
+    },
+    {
+      "name": "健策 (3653)",
+      "count": 3
     },
     {
       "name": "華邦電 (2344)",
@@ -235,17 +243,37 @@
     {
       "name": "華航 (2610)",
       "count": 3
-    },
-    {
-      "name": "長榮航 (2618)",
-      "count": 3
-    },
-    {
-      "name": "星宇航空 (2646)",
-      "count": 3
     }
   ],
   "items": [
+    {
+      "id": "ml_6395706001",
+      "title": "《熱門族群》五大高價股衝高變臉 信驊收跌3%最傷、世芯-KY獨撐紅盤",
+      "source": "富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6395706001&PU=1002",
+      "published_ts": 1797573240,
+      "published_str": "2026/12/18 13:54:00",
+      "date_tag": "2026/12/18",
+      "industries": [
+        "AI ASIC (客製化晶片)",
+        "千金股 / 高價股"
+      ],
+      "lead_codes": [
+        "5274",
+        "3443",
+        "2059",
+        "3653",
+        "3661"
+      ],
+      "lead_stocks": [
+        "信驊 (5274)",
+        "創意 (3443)",
+        "川湖 (2059)",
+        "健策 (3653)",
+        "世芯-KY (3661)"
+      ],
+      "is_valid_theme": true
+    },
     {
       "id": "ml_6395639001",
       "title": "《熱門族群》台塑、華夏、聯成迎利多！油價跌PVC、HDPE、PP逆勢持穩",
