@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/18 13:16:00",
+  "updated_at": "2026/12/18 13:30:55",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,14 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6697992",
+      "title": "00919填息達陣！162萬人息利雙收 連15季年化配息率逾10%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697992",
+      "published_ts": 1797571299,
+      "published_str": "2026/12/18 13:21:39"
+    },
     {
       "id": "cnyes_6697978",
       "title": "當沖與飆股利多！櫃買中心處置新制今上路 3大核心變革一次看懂",
@@ -2398,14 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6690763",
       "published_ts": 1796976616,
       "published_str": "2026/12/11 16:10:16"
-    },
-    {
-      "id": "cnyes_6690738",
-      "title": "台化、南亞攜手富邦斥資300億 合推AIDC建置估吸引上千億算力投資",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6690738",
-      "published_ts": 1796976583,
-      "published_str": "2026/12/11 16:09:43"
     }
   ]
 }
