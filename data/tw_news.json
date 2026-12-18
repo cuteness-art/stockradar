@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/18 11:15:31",
+  "updated_at": "2026/12/18 11:30:38",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,14 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6697889",
+      "title": "超秦IPO案敲定1/8掛牌交易 朝供應餐飲、家庭即食市場大力開發",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697889",
+      "published_ts": 1797563839,
+      "published_str": "2026/12/18 11:17:19"
+    },
     {
       "id": "cnyes_6697877",
       "title": "微星智慧能源布局報捷 Hyper 80 Dual快充樁奪第35屆台灣精品銀質獎",
@@ -2398,14 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6684487",
       "published_ts": 1796937003,
       "published_str": "2026/12/11 05:10:03"
-    },
-    {
-      "id": "cnyes_6689573",
-      "title": "接軌全球金融不打烊！元大期貨攜Cboe推美股周選 晚間7點半起即可下單",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6689573",
-      "published_ts": 1796918069,
-      "published_str": "2026/12/10 23:54:29"
     }
   ]
 }
