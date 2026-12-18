@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/18 14:15:35",
+  "updated_at": "2026/12/18 14:45:41",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,30 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6698044",
+      "title": "升息半碼台股免驚？劉宗聖看後市「審慎樂觀」 2027年現金股利上看4.8兆元",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698044",
+      "published_ts": 1797576271,
+      "published_str": "2026/12/18 14:44:31"
+    },
+    {
+      "id": "cnyes_6697990",
+      "title": "川普政府打起新算盤？美財長：可賣低階AI晶片給中國  賺取利潤研發更先進晶片",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697990",
+      "published_ts": 1797575405,
+      "published_str": "2026/12/18 14:30:05"
+    },
+    {
+      "id": "cnyes_6698036",
+      "title": "〈台北金融科技展〉戴上AI眼鏡秒懂房產鑑價！臺企銀未來列車4月台秀AI與數位金融應用",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698036",
+      "published_ts": 1797574729,
+      "published_str": "2026/12/18 14:18:49"
+    },
     {
       "id": "cnyes_6698025",
       "title": "南山人壽「未來智慧生活圈」亮相2026台北金融科技展",
@@ -180,6 +204,14 @@
       "title": "TrendForce：2026年中國AR眼鏡品牌出貨有望突破百萬台，LEDoS與OLEDoS 技術分庭抗禮",
       "source": "TrendForce",
       "url": "https://www.trendforce.com.tw/presscenter/news/20261218-13361.html",
+      "published_ts": 1797555600,
+      "published_str": "2026/12/18 09:00:00"
+    },
+    {
+      "id": "tf_9a342d79e824427b",
+      "title": "TrendForce: 3Q26全球前十大IC設計業者營收年增81%，客製化業務助Broadcom增長居冠",
+      "source": "TrendForce",
+      "url": "https://www.trendforce.com.tw/presscenter/news/20261218-13364.html",
       "published_ts": 1797555600,
       "published_str": "2026/12/18 09:00:00"
     },
@@ -2374,38 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6690794",
       "published_ts": 1796979551,
       "published_str": "2026/12/11 16:59:11"
-    },
-    {
-      "id": "cnyes_6690770",
-      "title": "記憶體漲價推升頂規舊機殘值 11月二手機回收價排行vivo稱霸、華碩ROG電競機雙雙進榜",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6690770",
-      "published_ts": 1796979005,
-      "published_str": "2026/12/11 16:50:05"
-    },
-    {
-      "id": "cnyes_6690792",
-      "title": "美元高檔爆量洩漏大資金底牌！從防禦轉向進攻的關鍵時刻，看懂「籌碼與量能」才不會錯過反轉第一槍",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6690792",
-      "published_ts": 1796978351,
-      "published_str": "2026/12/11 16:39:11"
-    },
-    {
-      "id": "cnyes_6690790",
-      "title": "2026高股息ETF績效與配息雙榜揭曉！5檔跑贏大盤，這檔ETF全年殖利率衝破17%",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6690790",
-      "published_ts": 1796978256,
-      "published_str": "2026/12/11 16:37:36"
-    },
-    {
-      "id": "cnyes_6690791",
-      "title": "紅海復航近7成 陽明：明年歐美線長約價仍有望高於今年",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6690791",
-      "published_ts": 1796978147,
-      "published_str": "2026/12/11 16:35:47"
     }
   ]
 }
