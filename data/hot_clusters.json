@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026/12/18 13:01:40",
+  "updated_at": "2026/12/18 13:16:23",
   "retention_days": 90,
   "fetch_status": {
-    "富聯網": 3
+    "富聯網": 103
   },
   "failed_sources": [],
   "industry_stats": {
@@ -246,6 +246,27 @@
     }
   ],
   "items": [
+    {
+      "id": "ml_6395639001",
+      "title": "《熱門族群》台塑、華夏、聯成迎利多！油價跌PVC、HDPE、PP逆勢持穩",
+      "source": "富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6395639001&PU=1002",
+      "published_ts": 1797570060,
+      "published_str": "2026/12/18 13:01:00",
+      "date_tag": "2026/12/18",
+      "industries": [],
+      "lead_codes": [
+        "1301",
+        "1305",
+        "1313"
+      ],
+      "lead_stocks": [
+        "台塑 (1301)",
+        "華夏 (1305)",
+        "聯成 (1313)"
+      ],
+      "is_valid_theme": true
+    },
     {
       "id": "ml_6395575001",
       "title": "《熱門族群》Edge AI點火！研華漲停創天價 帶旺工業電腦",
