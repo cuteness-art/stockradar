@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/18 22:15:36",
+  "updated_at": "2026/12/18 22:45:53",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,22 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6698236",
+      "title": "AI Agent、刷臉防詐、RWA齊發 台北金融科技展八大民營金控秀亮點",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698236",
+      "published_ts": 1797605103,
+      "published_str": "2026/12/18 22:45:03"
+    },
+    {
+      "id": "cnyes_6698716",
+      "title": "006208分割案過關了！擬採1拆6 入手1張從20萬元降至3.4萬元",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698716",
+      "published_ts": 1797604055,
+      "published_str": "2026/12/18 22:27:35"
+    },
     {
       "id": "cnyes_6698626",
       "title": "科技股暴力反彈！台股連3紅衝上39409點 野村：股市迎F3時代",
@@ -2390,22 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6693049",
       "published_ts": 1797247082,
       "published_str": "2026/12/14 19:18:02"
-    },
-    {
-      "id": "cnyes_6693081",
-      "title": "仲琦向光寶科出售越南子公司 交易金額預估不低於14.4億元",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6693081",
-      "published_ts": 1797246818,
-      "published_str": "2026/12/14 19:13:38"
-    },
-    {
-      "id": "cnyes_6693078",
-      "title": "市場行情走弱、盤商壓價 豐興鋼筋盤價下跌",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6693078",
-      "published_ts": 1797246800,
-      "published_str": "2026/12/14 19:13:20"
     }
   ]
 }
