@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/18 10:00:59",
+  "updated_at": "2026/12/18 10:15:41",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,14 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6697813",
+      "title": "王品全台大展店 在竹北開包棟複合店、多品牌進駐車站",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697813",
+      "published_ts": 1797559675,
+      "published_str": "2026/12/18 10:07:55"
+    },
     {
       "id": "cnyes_6697737",
       "title": "〈台北金融科技展〉逛展領好康！合庫祭展期限定50元數位券吸客 數帳綁定再送紀念品",
@@ -2398,14 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6675578",
       "published_ts": 1796907831,
       "published_str": "2026/12/10 21:03:51"
-    },
-    {
-      "id": "cnyes_6684350",
-      "title": "大同11月營收35.98億元年減 電力事業群營收月增逾3成表現突出",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6684350",
-      "published_ts": 1796907631,
-      "published_str": "2026/12/10 21:00:31"
     }
   ]
 }
