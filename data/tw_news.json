@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/18 12:31:04",
+  "updated_at": "2026/12/18 12:45:52",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,14 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6697973",
+      "title": "高價餐飲風向變了？高端燒肉品牌老乾杯曝1-2家店想轉型做定食店",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697973",
+      "published_ts": 1797568975,
+      "published_str": "2026/12/18 12:42:55"
+    },
     {
       "id": "cnyes_6697935",
       "title": "盤中速報 - 櫃買市場加權指數下跌-6.06點至297.56點，跌幅2%",
@@ -2398,14 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6690675",
       "published_ts": 1796974389,
       "published_str": "2026/12/11 15:33:09"
-    },
-    {
-      "id": "cnyes_6673180",
-      "title": "Fed利率點陣圖「洩密」！2027年恐再升3碼 聯博與貝萊德點名2大債券抗震策略",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6673180",
-      "published_ts": 1796971188,
-      "published_str": "2026/12/11 14:39:48"
     }
   ]
 }
