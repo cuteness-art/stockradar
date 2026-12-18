@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/18 09:45:44",
+  "updated_at": "2026/12/18 10:00:59",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,14 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6697737",
+      "title": "〈台北金融科技展〉逛展領好康！合庫祭展期限定50元數位券吸客 數帳綁定再送紀念品",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697737",
+      "published_ts": 1797558478,
+      "published_str": "2026/12/18 09:47:58"
+    },
     {
       "id": "cnyes_6697736",
       "title": "〈台股開盤〉權值股走升+營建股雀躍吸人氣 大盤一度譜千點漲點",
@@ -2398,14 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6684350",
       "published_ts": 1796907631,
       "published_str": "2026/12/10 21:00:31"
-    },
-    {
-      "id": "cnyes_6689396",
-      "title": "王道銀搶進高雄專區！駱怡君揭明年啟動「Value Up」計畫、拚雙位數成長",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6689396",
-      "published_ts": 1796907233,
-      "published_str": "2026/12/10 20:53:53"
     }
   ]
 }
