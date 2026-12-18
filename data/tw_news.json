@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/18 16:15:41",
+  "updated_at": "2026/12/18 16:45:31",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,22 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6698231",
+      "title": "國光生CDMO業務帶動全年有望轉盈 明年東南亞市場可期",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698231",
+      "published_ts": 1797583316,
+      "published_str": "2026/12/18 16:41:56"
+    },
+    {
+      "id": "cnyes_6698159",
+      "title": "〈房產〉全台豪宅線調高千萬元 房仲：中高總價住宅交易量有望受惠回升",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698159",
+      "published_ts": 1797581802,
+      "published_str": "2026/12/18 16:16:42"
+    },
     {
       "id": "cnyes_6698121",
       "title": "鴻海攜手樂天醫藥開發AI治療規劃軟體 推進頭頸癌光免疫療法精準化",
@@ -2390,22 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6690848",
       "published_ts": 1796981384,
       "published_str": "2026/12/11 17:29:44"
-    },
-    {
-      "id": "cnyes_6690849",
-      "title": "〈航運指數〉SCFI連3漲 歐洲線運價彈升約1成 拚談出長約好價",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6690849",
-      "published_ts": 1796981314,
-      "published_str": "2026/12/11 17:28:34"
-    },
-    {
-      "id": "cnyes_6690846",
-      "title": "攸泰衛星應用營收倍增 深化邊緣AI技術拓新興應用",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6690846",
-      "published_ts": 1796980725,
-      "published_str": "2026/12/11 17:18:45"
     }
   ]
 }
