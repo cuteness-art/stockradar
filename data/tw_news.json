@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/18 16:45:31",
+  "updated_at": "2026/12/18 17:15:38",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,30 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6698241",
+      "title": "台股千點大怒神，洗盤還是變盤？",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698241",
+      "published_ts": 1797584626,
+      "published_str": "2026/12/18 17:03:46"
+    },
+    {
+      "id": "cnyes_6698158",
+      "title": "〈台北金融科技展〉「金色大腦」搏眼球！一銀「第一智在生活」沉浸式體驗有溫度的金融",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698158",
+      "published_ts": 1797584358,
+      "published_str": "2026/12/18 16:59:18"
+    },
+    {
+      "id": "cnyes_6698237",
+      "title": "〈台幣〉升息半碼暫無顯著影響 升值1.5分收33.105元",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698237",
+      "published_ts": 1797584332,
+      "published_str": "2026/12/18 16:58:52"
+    },
     {
       "id": "cnyes_6698231",
       "title": "國光生CDMO業務帶動全年有望轉盈 明年東南亞市場可期",
@@ -2382,30 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6691014",
       "published_ts": 1796986530,
       "published_str": "2026/12/11 18:55:30"
-    },
-    {
-      "id": "cnyes_6691013",
-      "title": "AI債務風暴來襲！大盤崩跌，資金避風港?!",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6691013",
-      "published_ts": 1796986392,
-      "published_str": "2026/12/11 18:53:12"
-    },
-    {
-      "id": "cnyes_6684550",
-      "title": "吉晟生技今起競拍、12月16日開始申購 預計12月29日掛牌上櫃",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6684550",
-      "published_ts": 1796984640,
-      "published_str": "2026/12/11 18:24:00"
-    },
-    {
-      "id": "cnyes_6690848",
-      "title": "這週盤面震盪這麼大、很多人抱股睡不好、該買、該賣、還是該等待？",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6690848",
-      "published_ts": 1796981384,
-      "published_str": "2026/12/11 17:29:44"
     }
   ]
 }
