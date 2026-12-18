@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/17 23:45:38",
+  "updated_at": "2026/12/18 09:00:58",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,54 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6696703",
+      "title": "【股市焦點】AI供應鏈獲利大洗牌！新光證券：南亞科、鴻海、廣達明年獲利關鍵看這件事",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696703",
+      "published_ts": 1797554403,
+      "published_str": "2026/12/18 08:40:03"
+    },
+    {
+      "id": "cnyes_6697647",
+      "title": "【美股又噴了！】費半、OTC率先表態！AI大復活？下一波誰先噴？",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697647",
+      "published_ts": 1797552965,
+      "published_str": "2026/12/18 08:16:05"
+    },
+    {
+      "id": "cnyes_6697624",
+      "title": "營收速報 - 2026年12月18日台股中小型公司11月營收一覽（新增5家）",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697624",
+      "published_ts": 1797551712,
+      "published_str": "2026/12/18 07:55:12"
+    },
+    {
+      "id": "cnyes_6697623",
+      "title": "營收速報 - 2026年12月18日台股大型公司11月營收一覽（新增6家）",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697623",
+      "published_ts": 1797551711,
+      "published_str": "2026/12/18 07:55:11"
+    },
+    {
+      "id": "cnyes_6697553",
+      "title": "盧特尼克聽證多次點名台灣：中國若攻台 美國就麻煩大了",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697553",
+      "published_ts": 1797542155,
+      "published_str": "2026/12/18 05:15:55"
+    },
+    {
+      "id": "cnyes_6684814",
+      "title": "〈台股盤前要聞〉央行兩年半來首度升息半碼、房市管制再鬆綁、鴻海旗下鴻佰驚傳進百片輝達晶片遭竊",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6684814",
+      "published_ts": 1797541802,
+      "published_str": "2026/12/18 05:10:02"
+    },
     {
       "id": "cnyes_6697275",
       "title": "不必等降息！抗震首選非投等債 這檔第9次月配0.085元最後買進日曝光",
@@ -2358,54 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6689286",
       "published_ts": 1796903591,
       "published_str": "2026/12/10 19:53:11"
-    },
-    {
-      "id": "cnyes_6689325",
-      "title": "營收速報  - 安普新(6743)11月營收8.33億元年增率高達97.01％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6689325",
-      "published_ts": 1796903559,
-      "published_str": "2026/12/10 19:52:39"
-    },
-    {
-      "id": "cnyes_6689324",
-      "title": "營收速報  - 高端疫苗(6547)11月營收1.02億元年增率高達191.45％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6689324",
-      "published_ts": 1796903557,
-      "published_str": "2026/12/10 19:52:37"
-    },
-    {
-      "id": "cnyes_6689323",
-      "title": "營收速報  - 聚和(6509)11月營收4.79億元年增率高達42.7％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6689323",
-      "published_ts": 1796903556,
-      "published_str": "2026/12/10 19:52:36"
-    },
-    {
-      "id": "cnyes_6689322",
-      "title": "營收速報  - 康舒(6282)11月營收43.52億元年增率高達35.92％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6689322",
-      "published_ts": 1796903556,
-      "published_str": "2026/12/10 19:52:36"
-    },
-    {
-      "id": "cnyes_6689321",
-      "title": "營收速報  - 新鼎(5209)11月營收10.66億元年增率高達119.04％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6689321",
-      "published_ts": 1796903553,
-      "published_str": "2026/12/10 19:52:33"
-    },
-    {
-      "id": "cnyes_6689320",
-      "title": "營收速報  - 永彰(4523)11月營收1.52億元年增率高達325.79％",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6689320",
-      "published_ts": 1796903552,
-      "published_str": "2026/12/10 19:52:32"
     }
   ]
 }

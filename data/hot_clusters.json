@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026/12/17 23:45:56",
+  "updated_at": "2026/12/18 09:01:16",
   "retention_days": 90,
   "fetch_status": {
-    "富聯網": 104
+    "富聯網": 101
   },
   "failed_sources": [],
   "industry_stats": {
     "1w": [
       {
         "name": "低軌衛星 / 軍工",
-        "count": 9,
-        "latest": "12/16"
+        "count": 10,
+        "latest": "12/18"
       },
       {
         "name": "資安 / 軟體",
@@ -23,23 +23,23 @@
         "latest": "12/16"
       },
       {
+        "name": "機器人 / 自動化",
+        "count": 6,
+        "latest": "12/18"
+      },
+      {
         "name": "千金股 / 高價股",
         "count": 5,
         "latest": "12/17"
       },
       {
-        "name": "機器人 / 自動化",
-        "count": 5,
-        "latest": "12/16"
+        "name": "矽光子 / CPO",
+        "count": 4,
+        "latest": "12/18"
       },
       {
         "name": "記憶體",
         "count": 4,
-        "latest": "12/17"
-      },
-      {
-        "name": "矽光子 / CPO",
-        "count": 3,
         "latest": "12/17"
       },
       {
@@ -61,8 +61,8 @@
     "1m": [
       {
         "name": "低軌衛星 / 軍工",
-        "count": 19,
-        "latest": "12/16"
+        "count": 20,
+        "latest": "12/18"
       },
       {
         "name": "PCB / 載板",
@@ -81,13 +81,13 @@
       },
       {
         "name": "機器人 / 自動化",
-        "count": 9,
-        "latest": "12/16"
+        "count": 10,
+        "latest": "12/18"
       },
       {
         "name": "矽光子 / CPO",
-        "count": 6,
-        "latest": "12/17"
+        "count": 7,
+        "latest": "12/18"
       },
       {
         "name": "被動元件",
@@ -123,8 +123,8 @@
       },
       {
         "name": "低軌衛星 / 軍工",
-        "count": 20,
-        "latest": "12/16"
+        "count": 21,
+        "latest": "12/18"
       },
       {
         "name": "千金股 / 高價股",
@@ -133,13 +133,13 @@
       },
       {
         "name": "機器人 / 自動化",
-        "count": 10,
-        "latest": "12/16"
+        "count": 11,
+        "latest": "12/18"
       },
       {
         "name": "矽光子 / CPO",
-        "count": 9,
-        "latest": "12/17"
+        "count": 10,
+        "latest": "12/18"
       },
       {
         "name": "記憶體",
@@ -247,6 +247,23 @@
   ],
   "items": [
     {
+      "id": "ml_6395309001",
+      "title": "《熱門族群》傳動系統三雄 明年訂單旺",
+      "source": "富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6395309001&PU=1002",
+      "published_ts": 1797552900,
+      "published_str": "2026/12/18 08:15:00",
+      "date_tag": "2026/12/18",
+      "industries": [
+        "矽光子 / CPO",
+        "機器人 / 自動化",
+        "低軌衛星 / 軍工"
+      ],
+      "lead_codes": [],
+      "lead_stocks": [],
+      "is_valid_theme": true
+    },
+    {
       "id": "ml_6394597001",
       "title": "《熱門族群》多頭回歸！股王信驊衝漲停 台達電、致茂重返千金股",
       "source": "富聯網",
@@ -273,7 +290,7 @@
       "id": "ml_6394572001",
       "title": "《熱門族群》光通訊大復活！聯亞、波若威、光聖等7檔齊飆漲停",
       "source": "富聯網",
-      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6394572001&PU=1002",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6394572001&PU=0031",
       "published_ts": 1797485520,
       "published_str": "2026/12/17 13:32:00",
       "date_tag": "2026/12/17",
