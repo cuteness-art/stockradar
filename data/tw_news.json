@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/18 09:30:38",
+  "updated_at": "2026/12/18 09:45:44",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,14 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6697736",
+      "title": "〈台股開盤〉權值股走升+營建股雀躍吸人氣 大盤一度譜千點漲點",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697736",
+      "published_ts": 1797557498,
+      "published_str": "2026/12/18 09:31:38"
+    },
     {
       "id": "cnyes_6697718",
       "title": "新光三越拚擴張會員生態圈 加入新光影城",
@@ -2398,14 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6689396",
       "published_ts": 1796907233,
       "published_str": "2026/12/10 20:53:53"
-    },
-    {
-      "id": "cnyes_6689410",
-      "title": "台玻11月營收56億創同期新高 年月雙增+外資轉買今股價鎖漲停",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6689410",
-      "published_ts": 1796906660,
-      "published_str": "2026/12/10 20:44:20"
     }
   ]
 }
