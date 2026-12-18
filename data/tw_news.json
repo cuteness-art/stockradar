@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/18 12:45:52",
+  "updated_at": "2026/12/18 13:01:15",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,22 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6697978",
+      "title": "當沖與飆股利多！櫃買中心處置新制今上路 3大核心變革一次看懂",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697978",
+      "published_ts": 1797569783,
+      "published_str": "2026/12/18 12:56:23"
+    },
+    {
+      "id": "cnyes_6697979",
+      "title": "〈焦點股〉喬山本月迎銷售高峰全年營收戰新高 漲逾半根停板",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6697979",
+      "published_ts": 1797569671,
+      "published_str": "2026/12/18 12:54:31"
+    },
     {
       "id": "cnyes_6697973",
       "title": "高價餐飲風向變了？高端燒肉品牌老乾杯曝1-2家店想轉型做定食店",
@@ -2390,22 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6690738",
       "published_ts": 1796976583,
       "published_str": "2026/12/11 16:09:43"
-    },
-    {
-      "id": "cnyes_6690688",
-      "title": "〈台北國際建材展〉環泥擴大產品陣容 新增代理AICA中空水泥板明年出貨",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6690688",
-      "published_ts": 1796975842,
-      "published_str": "2026/12/11 15:57:22"
-    },
-    {
-      "id": "cnyes_6690675",
-      "title": "〈台股盤後〉大盤收跌2065.73點創史上單日第6大跌點 周線譜長黑K棒",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6690675",
-      "published_ts": 1796974389,
-      "published_str": "2026/12/11 15:33:09"
     }
   ]
 }
