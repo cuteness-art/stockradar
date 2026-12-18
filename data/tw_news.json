@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/18 14:45:41",
+  "updated_at": "2026/12/18 15:15:54",
   "retention_days": 15,
   "fetch_status": {
     "鉅亨網": 30,
@@ -7,6 +7,14 @@
   },
   "failed_sources": [],
   "items": [
+    {
+      "id": "cnyes_6698057",
+      "title": "匯率避險策略 老手如何應對台幣升貶值風險",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698057",
+      "published_ts": 1797577006,
+      "published_str": "2026/12/18 14:56:46"
+    },
     {
       "id": "cnyes_6698044",
       "title": "升息半碼台股免驚？劉宗聖看後市「審慎樂觀」 2027年現金股利上看4.8兆元",
@@ -2398,14 +2406,6 @@
       "url": "https://news.cnyes.com/news/id/6690830",
       "published_ts": 1796979751,
       "published_str": "2026/12/11 17:02:31"
-    },
-    {
-      "id": "cnyes_6690794",
-      "title": "〈稅收統計〉日均量破兆助攻！證交稅連16紅 前11月總稅收近4.5兆年增25.6%",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6690794",
-      "published_ts": 1796979551,
-      "published_str": "2026/12/11 16:59:11"
     }
   ]
 }
